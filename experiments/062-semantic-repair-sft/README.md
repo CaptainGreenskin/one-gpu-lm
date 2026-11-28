@@ -9,3 +9,5 @@
 从同一固定 27B 底座初始化 LoRA，保留 060 的 471 条训练记录、标签和 52 次更新。通过验证的新样本分配到原有更新窗口，后续同预算开发对照会检查这组数据改动能否增加完整通过数。最终测试继续封存。[冻结设计](design.json) · [训练登记](training-registration.json)
 
 [训练曲线与硬件指标](results/2026-11-29-training)
+
+正式仓库开发对照已冻结。底座和 062 方案各运行 60 道题，每题重复 3 次，沿用相同预算和六个仓库的开发门槛。[仓库开发对照设计](development-design.json) · [仓库开发登记](development-registration.json)
