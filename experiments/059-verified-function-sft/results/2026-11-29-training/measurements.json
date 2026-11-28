@@ -1,0 +1,4352 @@
+{
+  "protocol_sha256": "5ce9f0e34028b2fd3ea865a7a47947d95caa2423c1a926cc9741e9a83d304d20",
+  "integrity_sha256": "f421658d397f931913ec8f0e0ddbe713eb6a3656cb50ad65193e19a08a783b87",
+  "metrics": {
+    "started_epoch": 1795893957.774992,
+    "finished_epoch": 1795895266.6239605,
+    "training_seconds": 1161.512488583001,
+    "trainable_parameters": 58363904,
+    "input_tokens": 1212325,
+    "supervised_tokens": 89024,
+    "optimizer_steps": 52,
+    "action_records_consumed": 436,
+    "peak_allocated_bytes": 84513738240,
+    "peak_reserved_bytes": 100017373184,
+    "telemetry": {
+      "samples": 260,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "saved_reload_greedy_ids_equal": true,
+    "frozen_sample_unchanged": true,
+    "frozen_gradients_absent": true,
+    "all_selected_records_consumed": true,
+    "frozen_files_unchanged": true
+  },
+  "records": [
+    {
+      "record": 1,
+      "update": 1,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3373,
+      "supervised_tokens": 34,
+      "loss": 0.020040418952703476,
+      "seconds": 4.630636296002194
+    },
+    {
+      "record": 2,
+      "update": 1,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1714,
+      "supervised_tokens": 34,
+      "loss": 0.01665544882416725,
+      "seconds": 1.4757454429927748
+    },
+    {
+      "record": 3,
+      "update": 1,
+      "record_group_kind": "final_verification",
+      "tokens": 2311,
+      "supervised_tokens": 63,
+      "loss": 0.010178624652326107,
+      "seconds": 2.1738438769971253
+    },
+    {
+      "record": 4,
+      "update": 1,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3531,
+      "supervised_tokens": 429,
+      "loss": 0.06323277950286865,
+      "seconds": 3.173927637995803
+    },
+    {
+      "record": 5,
+      "update": 1,
+      "record_group_kind": "final_verification",
+      "tokens": 2157,
+      "supervised_tokens": 55,
+      "loss": 0.024513138458132744,
+      "seconds": 1.8604811260011047
+    },
+    {
+      "record": 6,
+      "update": 1,
+      "record_group_kind": "reference_edit",
+      "tokens": 2458,
+      "supervised_tokens": 446,
+      "loss": 0.2713627517223358,
+      "seconds": 2.154018443005043
+    },
+    {
+      "record": 7,
+      "update": 1,
+      "record_group_kind": "reference_edit",
+      "tokens": 2100,
+      "supervised_tokens": 446,
+      "loss": 0.2884202301502228,
+      "seconds": 1.810713418002706
+    },
+    {
+      "record": 8,
+      "update": 1,
+      "record_group_kind": "reference_edit",
+      "tokens": 2418,
+      "supervised_tokens": 297,
+      "loss": 0.13642749190330505,
+      "seconds": 2.0857682149944594
+    },
+    {
+      "record": 9,
+      "update": 2,
+      "record_group_kind": "final_verification",
+      "tokens": 4437,
+      "supervised_tokens": 162,
+      "loss": 0.0016725427703931928,
+      "seconds": 4.163381496997317
+    },
+    {
+      "record": 10,
+      "update": 2,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2803,
+      "supervised_tokens": 34,
+      "loss": 0.01646655984222889,
+      "seconds": 2.4778776099992683
+    },
+    {
+      "record": 11,
+      "update": 2,
+      "record_group_kind": "reference_edit",
+      "tokens": 1486,
+      "supervised_tokens": 316,
+      "loss": 0.49495938420295715,
+      "seconds": 1.4454297390038846
+    },
+    {
+      "record": 12,
+      "update": 2,
+      "record_group_kind": "final_verification",
+      "tokens": 2298,
+      "supervised_tokens": 55,
+      "loss": 0.023860206827521324,
+      "seconds": 1.9817999419901753
+    },
+    {
+      "record": 13,
+      "update": 2,
+      "record_group_kind": "reference_edit",
+      "tokens": 2946,
+      "supervised_tokens": 495,
+      "loss": 0.4356827437877655,
+      "seconds": 2.6706442040012917
+    },
+    {
+      "record": 14,
+      "update": 2,
+      "record_group_kind": "reference_edit",
+      "tokens": 2312,
+      "supervised_tokens": 325,
+      "loss": 0.584560751914978,
+      "seconds": 2.0631672859890386
+    },
+    {
+      "record": 15,
+      "update": 2,
+      "record_group_kind": "final_verification",
+      "tokens": 1710,
+      "supervised_tokens": 52,
+      "loss": 0.014656992629170418,
+      "seconds": 1.4778073439956643
+    },
+    {
+      "record": 16,
+      "update": 2,
+      "record_group_kind": "reference_edit",
+      "tokens": 2644,
+      "supervised_tokens": 498,
+      "loss": 0.22114309668540955,
+      "seconds": 2.3403275849996135
+    },
+    {
+      "record": 17,
+      "update": 3,
+      "record_group_kind": "reference_edit",
+      "tokens": 2365,
+      "supervised_tokens": 437,
+      "loss": 0.310533732175827,
+      "seconds": 2.1280575840064557
+    },
+    {
+      "record": 18,
+      "update": 3,
+      "record_group_kind": "reference_edit",
+      "tokens": 2644,
+      "supervised_tokens": 328,
+      "loss": 0.4960615038871765,
+      "seconds": 2.3463462320069084
+    },
+    {
+      "record": 19,
+      "update": 3,
+      "record_group_kind": "final_verification",
+      "tokens": 1571,
+      "supervised_tokens": 52,
+      "loss": 0.017357679083943367,
+      "seconds": 1.5825358039874118
+    },
+    {
+      "record": 20,
+      "update": 3,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2537,
+      "supervised_tokens": 56,
+      "loss": 0.02471134252846241,
+      "seconds": 2.298535975991399
+    },
+    {
+      "record": 21,
+      "update": 3,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 3092,
+      "supervised_tokens": 56,
+      "loss": 0.05160125344991684,
+      "seconds": 2.8453132800059393
+    },
+    {
+      "record": 22,
+      "update": 3,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2703,
+      "supervised_tokens": 95,
+      "loss": 0.04856066778302193,
+      "seconds": 2.4623326690052636
+    },
+    {
+      "record": 23,
+      "update": 3,
+      "record_group_kind": "reference_edit",
+      "tokens": 2501,
+      "supervised_tokens": 455,
+      "loss": 0.6812725067138672,
+      "seconds": 2.287458805993083
+    },
+    {
+      "record": 24,
+      "update": 3,
+      "record_group_kind": "explicit_submission",
+      "tokens": 5054,
+      "supervised_tokens": 34,
+      "loss": 0.01765773631632328,
+      "seconds": 4.964349861998926
+    },
+    {
+      "record": 25,
+      "update": 3,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 404,
+      "supervised_tokens": 63,
+      "loss": 0.8159644603729248,
+      "seconds": 0.9233114929957082
+    },
+    {
+      "record": 26,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 1946,
+      "supervised_tokens": 246,
+      "loss": 1.0886253118515015,
+      "seconds": 1.839770952006802
+    },
+    {
+      "record": 27,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 5405,
+      "supervised_tokens": 321,
+      "loss": 0.16724319756031036,
+      "seconds": 5.374097347987117
+    },
+    {
+      "record": 28,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 3655,
+      "supervised_tokens": 188,
+      "loss": 0.15630508959293365,
+      "seconds": 3.474529362996691
+    },
+    {
+      "record": 29,
+      "update": 4,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3753,
+      "supervised_tokens": 34,
+      "loss": 0.013374456204473972,
+      "seconds": 3.575047527003335
+    },
+    {
+      "record": 30,
+      "update": 4,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3023,
+      "supervised_tokens": 34,
+      "loss": 0.017075560986995697,
+      "seconds": 2.8201306349947117
+    },
+    {
+      "record": 31,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 2891,
+      "supervised_tokens": 396,
+      "loss": 0.5611221790313721,
+      "seconds": 2.677401121996809
+    },
+    {
+      "record": 32,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 3825,
+      "supervised_tokens": 462,
+      "loss": 0.5082131624221802,
+      "seconds": 3.638104935991578
+    },
+    {
+      "record": 33,
+      "update": 4,
+      "record_group_kind": "reference_edit",
+      "tokens": 3015,
+      "supervised_tokens": 455,
+      "loss": 1.0432751178741455,
+      "seconds": 2.924167502002092
+    },
+    {
+      "record": 34,
+      "update": 5,
+      "record_group_kind": "final_verification",
+      "tokens": 1677,
+      "supervised_tokens": 71,
+      "loss": 0.03899085894227028,
+      "seconds": 1.5103604400064796
+    },
+    {
+      "record": 35,
+      "update": 5,
+      "record_group_kind": "explicit_submission",
+      "tokens": 5645,
+      "supervised_tokens": 34,
+      "loss": 0.02773846685886383,
+      "seconds": 5.773886776994914
+    },
+    {
+      "record": 36,
+      "update": 5,
+      "record_group_kind": "explicit_submission",
+      "tokens": 5591,
+      "supervised_tokens": 34,
+      "loss": 0.011948004364967346,
+      "seconds": 5.642203882991453
+    },
+    {
+      "record": 37,
+      "update": 5,
+      "record_group_kind": "reference_edit",
+      "tokens": 2777,
+      "supervised_tokens": 477,
+      "loss": 0.48042869567871094,
+      "seconds": 2.564886968000792
+    },
+    {
+      "record": 38,
+      "update": 5,
+      "record_group_kind": "final_verification",
+      "tokens": 2593,
+      "supervised_tokens": 71,
+      "loss": 0.02575291320681572,
+      "seconds": 2.411660762008978
+    },
+    {
+      "record": 39,
+      "update": 5,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2202,
+      "supervised_tokens": 52,
+      "loss": 0.01500230934470892,
+      "seconds": 1.9993987979978556
+    },
+    {
+      "record": 40,
+      "update": 5,
+      "record_group_kind": "reference_edit",
+      "tokens": 1950,
+      "supervised_tokens": 194,
+      "loss": 0.7870798707008362,
+      "seconds": 1.8782255739934044
+    },
+    {
+      "record": 41,
+      "update": 5,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3722,
+      "supervised_tokens": 494,
+      "loss": 0.3874756395816803,
+      "seconds": 3.552636000997154
+    },
+    {
+      "record": 42,
+      "update": 5,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 423,
+      "supervised_tokens": 139,
+      "loss": 0.8484275341033936,
+      "seconds": 0.9038129459950142
+    },
+    {
+      "record": 43,
+      "update": 6,
+      "record_group_kind": "final_verification",
+      "tokens": 3382,
+      "supervised_tokens": 52,
+      "loss": 0.03414740040898323,
+      "seconds": 3.1576356130099157
+    },
+    {
+      "record": 44,
+      "update": 6,
+      "record_group_kind": "reference_edit",
+      "tokens": 3383,
+      "supervised_tokens": 197,
+      "loss": 0.07378693670034409,
+      "seconds": 3.2122731400013436
+    },
+    {
+      "record": 45,
+      "update": 6,
+      "record_group_kind": "reference_edit",
+      "tokens": 2331,
+      "supervised_tokens": 377,
+      "loss": 0.6361013650894165,
+      "seconds": 2.1706029609922552
+    },
+    {
+      "record": 46,
+      "update": 6,
+      "record_group_kind": "reference_edit",
+      "tokens": 1422,
+      "supervised_tokens": 297,
+      "loss": 0.5120137929916382,
+      "seconds": 1.26455459499266
+    },
+    {
+      "record": 47,
+      "update": 6,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3414,
+      "supervised_tokens": 34,
+      "loss": 0.017619572579860687,
+      "seconds": 3.2688867609977024
+    },
+    {
+      "record": 48,
+      "update": 6,
+      "record_group_kind": "reference_edit",
+      "tokens": 2371,
+      "supervised_tokens": 432,
+      "loss": 0.5926266312599182,
+      "seconds": 2.1929298210015986
+    },
+    {
+      "record": 49,
+      "update": 6,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4510,
+      "supervised_tokens": 34,
+      "loss": 0.04847176745533943,
+      "seconds": 4.383188551000785
+    },
+    {
+      "record": 50,
+      "update": 6,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4381,
+      "supervised_tokens": 34,
+      "loss": 0.029645785689353943,
+      "seconds": 4.280449573008809
+    },
+    {
+      "record": 51,
+      "update": 7,
+      "record_group_kind": "reference_edit",
+      "tokens": 2887,
+      "supervised_tokens": 286,
+      "loss": 0.20720885694026947,
+      "seconds": 2.67245360200468
+    },
+    {
+      "record": 52,
+      "update": 7,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3008,
+      "supervised_tokens": 34,
+      "loss": 0.012004300020635128,
+      "seconds": 2.7776483820052817
+    },
+    {
+      "record": 53,
+      "update": 7,
+      "record_group_kind": "reference_edit",
+      "tokens": 2173,
+      "supervised_tokens": 370,
+      "loss": 0.7977176308631897,
+      "seconds": 1.9719858720054617
+    },
+    {
+      "record": 54,
+      "update": 7,
+      "record_group_kind": "reference_edit",
+      "tokens": 3328,
+      "supervised_tokens": 272,
+      "loss": 0.15735909342765808,
+      "seconds": 3.153781708999304
+    },
+    {
+      "record": 55,
+      "update": 7,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3615,
+      "supervised_tokens": 34,
+      "loss": 0.011788946576416492,
+      "seconds": 3.4747729130031075
+    },
+    {
+      "record": 56,
+      "update": 7,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1892,
+      "supervised_tokens": 34,
+      "loss": 0.03714057803153992,
+      "seconds": 1.6552077509986702
+    },
+    {
+      "record": 57,
+      "update": 7,
+      "record_group_kind": "reference_edit",
+      "tokens": 2097,
+      "supervised_tokens": 448,
+      "loss": 0.9791874289512634,
+      "seconds": 1.9290132379974239
+    },
+    {
+      "record": 58,
+      "update": 7,
+      "record_group_kind": "reference_edit",
+      "tokens": 1824,
+      "supervised_tokens": 328,
+      "loss": 0.47962236404418945,
+      "seconds": 1.6147994650091277
+    },
+    {
+      "record": 59,
+      "update": 7,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 234,
+      "supervised_tokens": 160,
+      "loss": 0.652006983757019,
+      "seconds": 0.9479388979962096
+    },
+    {
+      "record": 60,
+      "update": 8,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3263,
+      "supervised_tokens": 236,
+      "loss": 0.19894224405288696,
+      "seconds": 3.070065521998913
+    },
+    {
+      "record": 61,
+      "update": 8,
+      "record_group_kind": "reference_edit",
+      "tokens": 5795,
+      "supervised_tokens": 265,
+      "loss": 0.31473514437675476,
+      "seconds": 5.826203966003959
+    },
+    {
+      "record": 62,
+      "update": 8,
+      "record_group_kind": "reference_edit",
+      "tokens": 3162,
+      "supervised_tokens": 250,
+      "loss": 0.2200872004032135,
+      "seconds": 2.9382512439915445
+    },
+    {
+      "record": 63,
+      "update": 8,
+      "record_group_kind": "reference_edit",
+      "tokens": 2230,
+      "supervised_tokens": 445,
+      "loss": 0.2589704990386963,
+      "seconds": 2.0016585280100117
+    },
+    {
+      "record": 64,
+      "update": 8,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2660,
+      "supervised_tokens": 34,
+      "loss": 0.007234636694192886,
+      "seconds": 2.403370569998515
+    },
+    {
+      "record": 65,
+      "update": 8,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3381,
+      "supervised_tokens": 224,
+      "loss": 0.3399990200996399,
+      "seconds": 3.199737806993653
+    },
+    {
+      "record": 66,
+      "update": 8,
+      "record_group_kind": "reference_edit",
+      "tokens": 1498,
+      "supervised_tokens": 318,
+      "loss": 0.39152470231056213,
+      "seconds": 1.3027763930003857
+    },
+    {
+      "record": 67,
+      "update": 8,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2528,
+      "supervised_tokens": 34,
+      "loss": 0.010483701713383198,
+      "seconds": 2.298211873989203
+    },
+    {
+      "record": 68,
+      "update": 9,
+      "record_group_kind": "explicit_submission",
+      "tokens": 5859,
+      "supervised_tokens": 34,
+      "loss": 0.052778154611587524,
+      "seconds": 5.922771839002962
+    },
+    {
+      "record": 69,
+      "update": 9,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3796,
+      "supervised_tokens": 34,
+      "loss": 0.03679332882165909,
+      "seconds": 3.574760087998584
+    },
+    {
+      "record": 70,
+      "update": 9,
+      "record_group_kind": "final_verification",
+      "tokens": 5771,
+      "supervised_tokens": 81,
+      "loss": 0.010364454239606857,
+      "seconds": 5.81103827500192
+    },
+    {
+      "record": 71,
+      "update": 9,
+      "record_group_kind": "final_verification",
+      "tokens": 1853,
+      "supervised_tokens": 86,
+      "loss": 0.026491988450288773,
+      "seconds": 1.6490353060071357
+    },
+    {
+      "record": 72,
+      "update": 9,
+      "record_group_kind": "reference_edit",
+      "tokens": 2475,
+      "supervised_tokens": 280,
+      "loss": 0.4409126937389374,
+      "seconds": 2.3030193550075637
+    },
+    {
+      "record": 73,
+      "update": 9,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2705,
+      "supervised_tokens": 34,
+      "loss": 0.005471430253237486,
+      "seconds": 2.503647795005236
+    },
+    {
+      "record": 74,
+      "update": 9,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4296,
+      "supervised_tokens": 34,
+      "loss": 0.10595384240150452,
+      "seconds": 4.12171253800625
+    },
+    {
+      "record": 75,
+      "update": 9,
+      "record_group_kind": "reference_edit",
+      "tokens": 2034,
+      "supervised_tokens": 442,
+      "loss": 0.2844921350479126,
+      "seconds": 1.903639354990446
+    },
+    {
+      "record": 76,
+      "update": 9,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 207,
+      "supervised_tokens": 103,
+      "loss": 0.5634394884109497,
+      "seconds": 0.91480079300527
+    },
+    {
+      "record": 77,
+      "update": 10,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1853,
+      "supervised_tokens": 34,
+      "loss": 0.005595213733613491,
+      "seconds": 1.6357902500021737
+    },
+    {
+      "record": 78,
+      "update": 10,
+      "record_group_kind": "reference_edit",
+      "tokens": 3079,
+      "supervised_tokens": 225,
+      "loss": 0.4360935091972351,
+      "seconds": 2.9229410009866115
+    },
+    {
+      "record": 79,
+      "update": 10,
+      "record_group_kind": "reference_edit",
+      "tokens": 3868,
+      "supervised_tokens": 228,
+      "loss": 0.32488250732421875,
+      "seconds": 3.675092391000362
+    },
+    {
+      "record": 80,
+      "update": 10,
+      "record_group_kind": "reference_edit",
+      "tokens": 2222,
+      "supervised_tokens": 251,
+      "loss": 0.6276398301124573,
+      "seconds": 1.9924476480082376
+    },
+    {
+      "record": 81,
+      "update": 10,
+      "record_group_kind": "final_verification",
+      "tokens": 1954,
+      "supervised_tokens": 71,
+      "loss": 0.02686782367527485,
+      "seconds": 1.740845881999121
+    },
+    {
+      "record": 82,
+      "update": 10,
+      "record_group_kind": "reference_edit",
+      "tokens": 3560,
+      "supervised_tokens": 211,
+      "loss": 0.184614360332489,
+      "seconds": 3.380015198010369
+    },
+    {
+      "record": 83,
+      "update": 10,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4095,
+      "supervised_tokens": 478,
+      "loss": 0.2555990517139435,
+      "seconds": 3.9215912360086804
+    },
+    {
+      "record": 84,
+      "update": 10,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2017,
+      "supervised_tokens": 34,
+      "loss": 0.014144343324005604,
+      "seconds": 1.798432209994644
+    },
+    {
+      "record": 85,
+      "update": 11,
+      "record_group_kind": "reference_edit",
+      "tokens": 2539,
+      "supervised_tokens": 229,
+      "loss": 0.6260849237442017,
+      "seconds": 2.32730050200189
+    },
+    {
+      "record": 86,
+      "update": 11,
+      "record_group_kind": "reference_edit",
+      "tokens": 4536,
+      "supervised_tokens": 460,
+      "loss": 0.2210269719362259,
+      "seconds": 4.388331242997083
+    },
+    {
+      "record": 87,
+      "update": 11,
+      "record_group_kind": "reference_edit",
+      "tokens": 2279,
+      "supervised_tokens": 488,
+      "loss": 0.6572677493095398,
+      "seconds": 2.0527725749998353
+    },
+    {
+      "record": 88,
+      "update": 11,
+      "record_group_kind": "final_verification",
+      "tokens": 3019,
+      "supervised_tokens": 52,
+      "loss": 0.013948128558695316,
+      "seconds": 2.827873741000076
+    },
+    {
+      "record": 89,
+      "update": 11,
+      "record_group_kind": "final_verification",
+      "tokens": 3114,
+      "supervised_tokens": 55,
+      "loss": 0.028152931481599808,
+      "seconds": 2.9777134530013427
+    },
+    {
+      "record": 90,
+      "update": 11,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2277,
+      "supervised_tokens": 139,
+      "loss": 0.006532454397529364,
+      "seconds": 2.0541882169927703
+    },
+    {
+      "record": 91,
+      "update": 11,
+      "record_group_kind": "final_verification",
+      "tokens": 1625,
+      "supervised_tokens": 56,
+      "loss": 0.014013516716659069,
+      "seconds": 1.4302206810098141
+    },
+    {
+      "record": 92,
+      "update": 11,
+      "record_group_kind": "reference_edit",
+      "tokens": 4531,
+      "supervised_tokens": 509,
+      "loss": 0.7717792987823486,
+      "seconds": 4.451366223001969
+    },
+    {
+      "record": 93,
+      "update": 11,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 670,
+      "supervised_tokens": 146,
+      "loss": 0.773295521736145,
+      "seconds": 0.9498143160017207
+    },
+    {
+      "record": 94,
+      "update": 12,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3554,
+      "supervised_tokens": 492,
+      "loss": 0.3466731011867523,
+      "seconds": 3.312096637993818
+    },
+    {
+      "record": 95,
+      "update": 12,
+      "record_group_kind": "reference_edit",
+      "tokens": 1814,
+      "supervised_tokens": 282,
+      "loss": 0.9282492995262146,
+      "seconds": 1.610254678002093
+    },
+    {
+      "record": 96,
+      "update": 12,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2282,
+      "supervised_tokens": 34,
+      "loss": 0.013772398233413696,
+      "seconds": 2.1414629890059587
+    },
+    {
+      "record": 97,
+      "update": 12,
+      "record_group_kind": "reference_edit",
+      "tokens": 2598,
+      "supervised_tokens": 300,
+      "loss": 0.6919373869895935,
+      "seconds": 2.364794791006716
+    },
+    {
+      "record": 98,
+      "update": 12,
+      "record_group_kind": "explicit_submission",
+      "tokens": 6879,
+      "supervised_tokens": 34,
+      "loss": 0.01666247844696045,
+      "seconds": 7.049248894996708
+    },
+    {
+      "record": 99,
+      "update": 12,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2299,
+      "supervised_tokens": 59,
+      "loss": 0.016232969239354134,
+      "seconds": 2.0614651259966195
+    },
+    {
+      "record": 100,
+      "update": 12,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2236,
+      "supervised_tokens": 120,
+      "loss": 0.022674646228551865,
+      "seconds": 2.004083260006155
+    },
+    {
+      "record": 101,
+      "update": 12,
+      "record_group_kind": "reference_edit",
+      "tokens": 4095,
+      "supervised_tokens": 249,
+      "loss": 0.2798190116882324,
+      "seconds": 3.924438290996477
+    },
+    {
+      "record": 102,
+      "update": 13,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2411,
+      "supervised_tokens": 34,
+      "loss": 0.004889908712357283,
+      "seconds": 2.1974867129902123
+    },
+    {
+      "record": 103,
+      "update": 13,
+      "record_group_kind": "final_verification",
+      "tokens": 3708,
+      "supervised_tokens": 106,
+      "loss": 0.0016749703790992498,
+      "seconds": 3.5443229119991884
+    },
+    {
+      "record": 104,
+      "update": 13,
+      "record_group_kind": "reference_edit",
+      "tokens": 3545,
+      "supervised_tokens": 509,
+      "loss": 0.5201075077056885,
+      "seconds": 3.3654710330010857
+    },
+    {
+      "record": 105,
+      "update": 13,
+      "record_group_kind": "reference_edit",
+      "tokens": 2821,
+      "supervised_tokens": 429,
+      "loss": 0.06633485853672028,
+      "seconds": 2.639160441001877
+    },
+    {
+      "record": 106,
+      "update": 13,
+      "record_group_kind": "final_verification",
+      "tokens": 4999,
+      "supervised_tokens": 65,
+      "loss": 0.001935365842655301,
+      "seconds": 4.99182250299782
+    },
+    {
+      "record": 107,
+      "update": 13,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2105,
+      "supervised_tokens": 34,
+      "loss": 0.004104419145733118,
+      "seconds": 1.9265111819986487
+    },
+    {
+      "record": 108,
+      "update": 13,
+      "record_group_kind": "reference_edit",
+      "tokens": 1585,
+      "supervised_tokens": 238,
+      "loss": 0.5841071009635925,
+      "seconds": 1.409620525999344
+    },
+    {
+      "record": 109,
+      "update": 13,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4913,
+      "supervised_tokens": 489,
+      "loss": 0.12882623076438904,
+      "seconds": 4.886393174005207
+    },
+    {
+      "record": 110,
+      "update": 13,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 469,
+      "supervised_tokens": 229,
+      "loss": 0.3095318377017975,
+      "seconds": 0.9327766619971953
+    },
+    {
+      "record": 111,
+      "update": 14,
+      "record_group_kind": "reference_edit",
+      "tokens": 3746,
+      "supervised_tokens": 448,
+      "loss": 0.5368260741233826,
+      "seconds": 3.5780700159957632
+    },
+    {
+      "record": 112,
+      "update": 14,
+      "record_group_kind": "reference_edit",
+      "tokens": 1682,
+      "supervised_tokens": 211,
+      "loss": 0.6356328725814819,
+      "seconds": 1.5018912920058938
+    },
+    {
+      "record": 113,
+      "update": 14,
+      "record_group_kind": "final_verification",
+      "tokens": 2606,
+      "supervised_tokens": 62,
+      "loss": 0.014065132476389408,
+      "seconds": 2.369753728999058
+    },
+    {
+      "record": 114,
+      "update": 14,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3105,
+      "supervised_tokens": 297,
+      "loss": 0.14636600017547607,
+      "seconds": 2.944273624001653
+    },
+    {
+      "record": 115,
+      "update": 14,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 1911,
+      "supervised_tokens": 52,
+      "loss": 0.011289621703326702,
+      "seconds": 1.6842030420084484
+    },
+    {
+      "record": 116,
+      "update": 14,
+      "record_group_kind": "final_verification",
+      "tokens": 4453,
+      "supervised_tokens": 95,
+      "loss": 0.0063876742497086525,
+      "seconds": 4.332060404994991
+    },
+    {
+      "record": 117,
+      "update": 14,
+      "record_group_kind": "reference_edit",
+      "tokens": 2219,
+      "supervised_tokens": 436,
+      "loss": 0.42883777618408203,
+      "seconds": 2.021065662993351
+    },
+    {
+      "record": 118,
+      "update": 14,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2065,
+      "supervised_tokens": 34,
+      "loss": 0.0034175082109868526,
+      "seconds": 2.0270475410070503
+    },
+    {
+      "record": 119,
+      "update": 15,
+      "record_group_kind": "reference_edit",
+      "tokens": 4075,
+      "supervised_tokens": 509,
+      "loss": 0.4796479046344757,
+      "seconds": 3.9094473169971025
+    },
+    {
+      "record": 120,
+      "update": 15,
+      "record_group_kind": "reference_edit",
+      "tokens": 4069,
+      "supervised_tokens": 482,
+      "loss": 0.06407926231622696,
+      "seconds": 3.9147856599884108
+    },
+    {
+      "record": 121,
+      "update": 15,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2332,
+      "supervised_tokens": 34,
+      "loss": 0.023773254826664925,
+      "seconds": 2.131885440001497
+    },
+    {
+      "record": 122,
+      "update": 15,
+      "record_group_kind": "reference_edit",
+      "tokens": 2536,
+      "supervised_tokens": 416,
+      "loss": 0.4103722870349884,
+      "seconds": 2.303873156008194
+    },
+    {
+      "record": 123,
+      "update": 15,
+      "record_group_kind": "final_verification",
+      "tokens": 2171,
+      "supervised_tokens": 55,
+      "loss": 0.013451668433845043,
+      "seconds": 1.9698109029995976
+    },
+    {
+      "record": 124,
+      "update": 15,
+      "record_group_kind": "reference_edit",
+      "tokens": 2331,
+      "supervised_tokens": 370,
+      "loss": 0.4935872554779053,
+      "seconds": 2.164762371001416
+    },
+    {
+      "record": 125,
+      "update": 15,
+      "record_group_kind": "final_verification",
+      "tokens": 2452,
+      "supervised_tokens": 155,
+      "loss": 0.005586926359683275,
+      "seconds": 2.2586960150074447
+    },
+    {
+      "record": 126,
+      "update": 15,
+      "record_group_kind": "final_verification",
+      "tokens": 3360,
+      "supervised_tokens": 94,
+      "loss": 0.008784718811511993,
+      "seconds": 3.212632979004411
+    },
+    {
+      "record": 127,
+      "update": 15,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 743,
+      "supervised_tokens": 242,
+      "loss": 0.6212531924247742,
+      "seconds": 0.9343898689985508
+    },
+    {
+      "record": 128,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 2249,
+      "supervised_tokens": 456,
+      "loss": 0.31807348132133484,
+      "seconds": 2.0315620559995295
+    },
+    {
+      "record": 129,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 2171,
+      "supervised_tokens": 288,
+      "loss": 0.5986868739128113,
+      "seconds": 1.9708401820098516
+    },
+    {
+      "record": 130,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 4055,
+      "supervised_tokens": 508,
+      "loss": 0.23082207143306732,
+      "seconds": 3.9085579120001057
+    },
+    {
+      "record": 131,
+      "update": 16,
+      "record_group_kind": "final_verification",
+      "tokens": 2963,
+      "supervised_tokens": 55,
+      "loss": 0.04964030906558037,
+      "seconds": 2.792421744990861
+    },
+    {
+      "record": 132,
+      "update": 16,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2587,
+      "supervised_tokens": 34,
+      "loss": 0.06781844794750214,
+      "seconds": 2.3910396410065005
+    },
+    {
+      "record": 133,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 2372,
+      "supervised_tokens": 180,
+      "loss": 0.33588698506355286,
+      "seconds": 2.16071990999626
+    },
+    {
+      "record": 134,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 3310,
+      "supervised_tokens": 149,
+      "loss": 0.08532959222793579,
+      "seconds": 3.139035022002645
+    },
+    {
+      "record": 135,
+      "update": 16,
+      "record_group_kind": "reference_edit",
+      "tokens": 3061,
+      "supervised_tokens": 482,
+      "loss": 0.3091256022453308,
+      "seconds": 2.853445057000499
+    },
+    {
+      "record": 136,
+      "update": 17,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2588,
+      "supervised_tokens": 34,
+      "loss": 0.007927335798740387,
+      "seconds": 2.347774173002108
+    },
+    {
+      "record": 137,
+      "update": 17,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2612,
+      "supervised_tokens": 55,
+      "loss": 0.02926057204604149,
+      "seconds": 2.3715042519907
+    },
+    {
+      "record": 138,
+      "update": 17,
+      "record_group_kind": "reference_edit",
+      "tokens": 1755,
+      "supervised_tokens": 201,
+      "loss": 0.5448108315467834,
+      "seconds": 1.5651568049943307
+    },
+    {
+      "record": 139,
+      "update": 17,
+      "record_group_kind": "final_verification",
+      "tokens": 1987,
+      "supervised_tokens": 63,
+      "loss": 0.013869884423911572,
+      "seconds": 1.786363054998219
+    },
+    {
+      "record": 140,
+      "update": 17,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2471,
+      "supervised_tokens": 34,
+      "loss": 0.0035798540338873863,
+      "seconds": 2.3016535799979465
+    },
+    {
+      "record": 141,
+      "update": 17,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3539,
+      "supervised_tokens": 34,
+      "loss": 0.005853613372892141,
+      "seconds": 3.4398296309955185
+    },
+    {
+      "record": 142,
+      "update": 17,
+      "record_group_kind": "reference_edit",
+      "tokens": 3245,
+      "supervised_tokens": 145,
+      "loss": 0.11526082456111908,
+      "seconds": 3.0728708879905753
+    },
+    {
+      "record": 143,
+      "update": 17,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2632,
+      "supervised_tokens": 72,
+      "loss": 0.017527326941490173,
+      "seconds": 2.3798416479985463
+    },
+    {
+      "record": 144,
+      "update": 17,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 233,
+      "supervised_tokens": 103,
+      "loss": 0.7350145578384399,
+      "seconds": 0.9337806370022008
+    },
+    {
+      "record": 145,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 1637,
+      "supervised_tokens": 305,
+      "loss": 0.768757700920105,
+      "seconds": 1.4207819040020695
+    },
+    {
+      "record": 146,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 2350,
+      "supervised_tokens": 403,
+      "loss": 0.3321995139122009,
+      "seconds": 2.143790280999383
+    },
+    {
+      "record": 147,
+      "update": 18,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2508,
+      "supervised_tokens": 34,
+      "loss": 0.008772538974881172,
+      "seconds": 2.2886427500052378
+    },
+    {
+      "record": 148,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 3409,
+      "supervised_tokens": 504,
+      "loss": 0.262323796749115,
+      "seconds": 3.217487911009812
+    },
+    {
+      "record": 149,
+      "update": 18,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2447,
+      "supervised_tokens": 55,
+      "loss": 0.02826213650405407,
+      "seconds": 2.393428325012792
+    },
+    {
+      "record": 150,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 2277,
+      "supervised_tokens": 154,
+      "loss": 0.24044552445411682,
+      "seconds": 2.055073388997698
+    },
+    {
+      "record": 151,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 4450,
+      "supervised_tokens": 169,
+      "loss": 0.0809156745672226,
+      "seconds": 4.27470454100694
+    },
+    {
+      "record": 152,
+      "update": 18,
+      "record_group_kind": "reference_edit",
+      "tokens": 3052,
+      "supervised_tokens": 500,
+      "loss": 0.48292601108551025,
+      "seconds": 2.8065325760107953
+    },
+    {
+      "record": 153,
+      "update": 19,
+      "record_group_kind": "final_verification",
+      "tokens": 3464,
+      "supervised_tokens": 62,
+      "loss": 0.0036578187718987465,
+      "seconds": 3.250675248011248
+    },
+    {
+      "record": 154,
+      "update": 19,
+      "record_group_kind": "reference_edit",
+      "tokens": 2084,
+      "supervised_tokens": 157,
+      "loss": 0.6316567063331604,
+      "seconds": 1.8885968899994623
+    },
+    {
+      "record": 155,
+      "update": 19,
+      "record_group_kind": "reference_edit",
+      "tokens": 3526,
+      "supervised_tokens": 473,
+      "loss": 0.42675599455833435,
+      "seconds": 3.309491374006029
+    },
+    {
+      "record": 156,
+      "update": 19,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2783,
+      "supervised_tokens": 34,
+      "loss": 0.007892862893640995,
+      "seconds": 2.5471170819946565
+    },
+    {
+      "record": 157,
+      "update": 19,
+      "record_group_kind": "final_verification",
+      "tokens": 4204,
+      "supervised_tokens": 88,
+      "loss": 0.003728792304173112,
+      "seconds": 4.1043511949974345
+    },
+    {
+      "record": 158,
+      "update": 19,
+      "record_group_kind": "reference_edit",
+      "tokens": 2081,
+      "supervised_tokens": 265,
+      "loss": 0.603623628616333,
+      "seconds": 1.9141796399926534
+    },
+    {
+      "record": 159,
+      "update": 19,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2872,
+      "supervised_tokens": 34,
+      "loss": 0.0028407068457454443,
+      "seconds": 2.6306632490013726
+    },
+    {
+      "record": 160,
+      "update": 19,
+      "record_group_kind": "reference_edit",
+      "tokens": 4197,
+      "supervised_tokens": 262,
+      "loss": 0.3236311078071594,
+      "seconds": 4.056828760003555
+    },
+    {
+      "record": 161,
+      "update": 19,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 229,
+      "supervised_tokens": 132,
+      "loss": 0.9822787642478943,
+      "seconds": 0.9091456899914192
+    },
+    {
+      "record": 162,
+      "update": 20,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2565,
+      "supervised_tokens": 64,
+      "loss": 0.029321903362870216,
+      "seconds": 2.358966514992062
+    },
+    {
+      "record": 163,
+      "update": 20,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4396,
+      "supervised_tokens": 197,
+      "loss": 0.21625840663909912,
+      "seconds": 4.231770706013776
+    },
+    {
+      "record": 164,
+      "update": 20,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4695,
+      "supervised_tokens": 250,
+      "loss": 0.22838059067726135,
+      "seconds": 4.594433849008055
+    },
+    {
+      "record": 165,
+      "update": 20,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2699,
+      "supervised_tokens": 34,
+      "loss": 0.001783355139195919,
+      "seconds": 2.5916771659976803
+    },
+    {
+      "record": 166,
+      "update": 20,
+      "record_group_kind": "reference_edit",
+      "tokens": 2531,
+      "supervised_tokens": 381,
+      "loss": 0.2370479702949524,
+      "seconds": 2.335613942996133
+    },
+    {
+      "record": 167,
+      "update": 20,
+      "record_group_kind": "reference_edit",
+      "tokens": 3160,
+      "supervised_tokens": 161,
+      "loss": 0.2817833125591278,
+      "seconds": 2.936757874995237
+    },
+    {
+      "record": 168,
+      "update": 20,
+      "record_group_kind": "final_verification",
+      "tokens": 2322,
+      "supervised_tokens": 71,
+      "loss": 0.012286023236811161,
+      "seconds": 2.1311808620084776
+    },
+    {
+      "record": 169,
+      "update": 20,
+      "record_group_kind": "reference_edit",
+      "tokens": 2670,
+      "supervised_tokens": 284,
+      "loss": 0.3269449770450592,
+      "seconds": 2.4078980199992657
+    },
+    {
+      "record": 170,
+      "update": 21,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2053,
+      "supervised_tokens": 139,
+      "loss": 0.005785928573459387,
+      "seconds": 1.8871420499926899
+    },
+    {
+      "record": 171,
+      "update": 21,
+      "record_group_kind": "final_verification",
+      "tokens": 1904,
+      "supervised_tokens": 55,
+      "loss": 0.01644677110016346,
+      "seconds": 1.6581606959953206
+    },
+    {
+      "record": 172,
+      "update": 21,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2105,
+      "supervised_tokens": 34,
+      "loss": 0.0026479288935661316,
+      "seconds": 1.9318569900060538
+    },
+    {
+      "record": 173,
+      "update": 21,
+      "record_group_kind": "reference_edit",
+      "tokens": 2027,
+      "supervised_tokens": 446,
+      "loss": 0.3057924509048462,
+      "seconds": 1.9335695920017315
+    },
+    {
+      "record": 174,
+      "update": 21,
+      "record_group_kind": "reference_edit",
+      "tokens": 1775,
+      "supervised_tokens": 241,
+      "loss": 0.5088387727737427,
+      "seconds": 1.5783325410011457
+    },
+    {
+      "record": 175,
+      "update": 21,
+      "record_group_kind": "reference_edit",
+      "tokens": 1746,
+      "supervised_tokens": 234,
+      "loss": 0.9259496331214905,
+      "seconds": 1.5389283179974882
+    },
+    {
+      "record": 176,
+      "update": 21,
+      "record_group_kind": "reference_edit",
+      "tokens": 1563,
+      "supervised_tokens": 168,
+      "loss": 0.527296245098114,
+      "seconds": 1.3994470620091306
+    },
+    {
+      "record": 177,
+      "update": 21,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3939,
+      "supervised_tokens": 34,
+      "loss": 0.004429010674357414,
+      "seconds": 3.7733342870051274
+    },
+    {
+      "record": 178,
+      "update": 21,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 382,
+      "supervised_tokens": 116,
+      "loss": 0.7229404449462891,
+      "seconds": 0.9068874960066751
+    },
+    {
+      "record": 179,
+      "update": 22,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1945,
+      "supervised_tokens": 34,
+      "loss": 0.026452437043190002,
+      "seconds": 1.7438657770107966
+    },
+    {
+      "record": 180,
+      "update": 22,
+      "record_group_kind": "final_verification",
+      "tokens": 1900,
+      "supervised_tokens": 55,
+      "loss": 0.01505957916378975,
+      "seconds": 1.657969530991977
+    },
+    {
+      "record": 181,
+      "update": 22,
+      "record_group_kind": "reference_edit",
+      "tokens": 3688,
+      "supervised_tokens": 359,
+      "loss": 0.15516731142997742,
+      "seconds": 3.5273035940044792
+    },
+    {
+      "record": 182,
+      "update": 22,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2114,
+      "supervised_tokens": 34,
+      "loss": 0.002345874672755599,
+      "seconds": 1.9047078659932595
+    },
+    {
+      "record": 183,
+      "update": 22,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2707,
+      "supervised_tokens": 88,
+      "loss": 0.031045574694871902,
+      "seconds": 2.505568826003582
+    },
+    {
+      "record": 184,
+      "update": 22,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2168,
+      "supervised_tokens": 34,
+      "loss": 0.0374034084379673,
+      "seconds": 1.9354110330023104
+    },
+    {
+      "record": 185,
+      "update": 22,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1596,
+      "supervised_tokens": 34,
+      "loss": 0.0012760624522343278,
+      "seconds": 1.396895248995861
+    },
+    {
+      "record": 186,
+      "update": 22,
+      "record_group_kind": "final_verification",
+      "tokens": 2495,
+      "supervised_tokens": 120,
+      "loss": 0.012813027948141098,
+      "seconds": 2.31284854299156
+    },
+    {
+      "record": 187,
+      "update": 23,
+      "record_group_kind": "final_verification",
+      "tokens": 2535,
+      "supervised_tokens": 142,
+      "loss": 0.006076443009078503,
+      "seconds": 2.3273453419969883
+    },
+    {
+      "record": 188,
+      "update": 23,
+      "record_group_kind": "reference_edit",
+      "tokens": 3698,
+      "supervised_tokens": 479,
+      "loss": 0.8659448623657227,
+      "seconds": 3.4876379119959893
+    },
+    {
+      "record": 189,
+      "update": 23,
+      "record_group_kind": "reference_edit",
+      "tokens": 1693,
+      "supervised_tokens": 150,
+      "loss": 0.5941657423973083,
+      "seconds": 1.6624450590024935
+    },
+    {
+      "record": 190,
+      "update": 23,
+      "record_group_kind": "final_verification",
+      "tokens": 2437,
+      "supervised_tokens": 139,
+      "loss": 0.0041291858069598675,
+      "seconds": 2.2824692680005683
+    },
+    {
+      "record": 191,
+      "update": 23,
+      "record_group_kind": "final_verification",
+      "tokens": 3636,
+      "supervised_tokens": 55,
+      "loss": 0.01629638671875,
+      "seconds": 3.44293135299813
+    },
+    {
+      "record": 192,
+      "update": 23,
+      "record_group_kind": "reference_edit",
+      "tokens": 2276,
+      "supervised_tokens": 171,
+      "loss": 0.4218251705169678,
+      "seconds": 2.026466576004168
+    },
+    {
+      "record": 193,
+      "update": 23,
+      "record_group_kind": "final_verification",
+      "tokens": 1964,
+      "supervised_tokens": 71,
+      "loss": 0.01588832028210163,
+      "seconds": 1.7462390069995308
+    },
+    {
+      "record": 194,
+      "update": 23,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4903,
+      "supervised_tokens": 34,
+      "loss": 0.019036293029785156,
+      "seconds": 4.8801812549936585
+    },
+    {
+      "record": 195,
+      "update": 23,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 752,
+      "supervised_tokens": 374,
+      "loss": 0.2746942639350891,
+      "seconds": 0.9186634350044187
+    },
+    {
+      "record": 196,
+      "update": 24,
+      "record_group_kind": "final_verification",
+      "tokens": 3386,
+      "supervised_tokens": 55,
+      "loss": 0.01652528904378414,
+      "seconds": 3.1495272959873546
+    },
+    {
+      "record": 197,
+      "update": 24,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3935,
+      "supervised_tokens": 225,
+      "loss": 0.41823476552963257,
+      "seconds": 3.764786750994972
+    },
+    {
+      "record": 198,
+      "update": 24,
+      "record_group_kind": "reference_edit",
+      "tokens": 1548,
+      "supervised_tokens": 202,
+      "loss": 0.6926991939544678,
+      "seconds": 1.526987512013875
+    },
+    {
+      "record": 199,
+      "update": 24,
+      "record_group_kind": "reference_edit",
+      "tokens": 3038,
+      "supervised_tokens": 144,
+      "loss": 0.12306087464094162,
+      "seconds": 2.80393084899697
+    },
+    {
+      "record": 200,
+      "update": 24,
+      "record_group_kind": "final_verification",
+      "tokens": 3181,
+      "supervised_tokens": 55,
+      "loss": 0.019899897277355194,
+      "seconds": 2.984646757002338
+    },
+    {
+      "record": 201,
+      "update": 24,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4708,
+      "supervised_tokens": 34,
+      "loss": 0.00760113587602973,
+      "seconds": 4.551753583000391
+    },
+    {
+      "record": 202,
+      "update": 24,
+      "record_group_kind": "final_verification",
+      "tokens": 1800,
+      "supervised_tokens": 86,
+      "loss": 0.007284767460078001,
+      "seconds": 1.598475207996671
+    },
+    {
+      "record": 203,
+      "update": 24,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 3829,
+      "supervised_tokens": 62,
+      "loss": 0.035322412848472595,
+      "seconds": 3.647383155999705
+    },
+    {
+      "record": 204,
+      "update": 25,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1609,
+      "supervised_tokens": 34,
+      "loss": 0.0009718866203911602,
+      "seconds": 1.4101558330003172
+    },
+    {
+      "record": 205,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 4135,
+      "supervised_tokens": 406,
+      "loss": 0.48625844717025757,
+      "seconds": 4.0178934180003125
+    },
+    {
+      "record": 206,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 3165,
+      "supervised_tokens": 500,
+      "loss": 0.06359340250492096,
+      "seconds": 3.2387582569936058
+    },
+    {
+      "record": 207,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 2227,
+      "supervised_tokens": 443,
+      "loss": 0.3260933458805084,
+      "seconds": 2.026551802002359
+    },
+    {
+      "record": 208,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 2060,
+      "supervised_tokens": 488,
+      "loss": 0.4672492742538452,
+      "seconds": 1.8779229810024844
+    },
+    {
+      "record": 209,
+      "update": 25,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2378,
+      "supervised_tokens": 34,
+      "loss": 0.0014862909447401762,
+      "seconds": 2.163008268995327
+    },
+    {
+      "record": 210,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 3035,
+      "supervised_tokens": 478,
+      "loss": 0.26063016057014465,
+      "seconds": 2.8404550879931776
+    },
+    {
+      "record": 211,
+      "update": 25,
+      "record_group_kind": "reference_edit",
+      "tokens": 1903,
+      "supervised_tokens": 241,
+      "loss": 0.6391711831092834,
+      "seconds": 1.6808008969965158
+    },
+    {
+      "record": 212,
+      "update": 25,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 281,
+      "supervised_tokens": 142,
+      "loss": 0.49443182349205017,
+      "seconds": 0.9154077020066325
+    },
+    {
+      "record": 213,
+      "update": 26,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2113,
+      "supervised_tokens": 34,
+      "loss": 0.0012061410816386342,
+      "seconds": 1.9212630170077318
+    },
+    {
+      "record": 214,
+      "update": 26,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2325,
+      "supervised_tokens": 55,
+      "loss": 0.007584205362945795,
+      "seconds": 2.4400273760111304
+    },
+    {
+      "record": 215,
+      "update": 26,
+      "record_group_kind": "reference_edit",
+      "tokens": 2975,
+      "supervised_tokens": 474,
+      "loss": 0.22415223717689514,
+      "seconds": 2.797429975005798
+    },
+    {
+      "record": 216,
+      "update": 26,
+      "record_group_kind": "final_verification",
+      "tokens": 2295,
+      "supervised_tokens": 139,
+      "loss": 0.006379564758390188,
+      "seconds": 2.062202321991208
+    },
+    {
+      "record": 217,
+      "update": 26,
+      "record_group_kind": "final_verification",
+      "tokens": 3855,
+      "supervised_tokens": 52,
+      "loss": 0.03926321491599083,
+      "seconds": 3.706469377997564
+    },
+    {
+      "record": 218,
+      "update": 26,
+      "record_group_kind": "reference_edit",
+      "tokens": 1700,
+      "supervised_tokens": 398,
+      "loss": 0.9267542362213135,
+      "seconds": 1.508566720993258
+    },
+    {
+      "record": 219,
+      "update": 26,
+      "record_group_kind": "reference_edit",
+      "tokens": 1893,
+      "supervised_tokens": 165,
+      "loss": 0.7062460780143738,
+      "seconds": 1.6763008330017328
+    },
+    {
+      "record": 220,
+      "update": 26,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3621,
+      "supervised_tokens": 428,
+      "loss": 0.2590430676937103,
+      "seconds": 3.4786721489945194
+    },
+    {
+      "record": 221,
+      "update": 27,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1754,
+      "supervised_tokens": 34,
+      "loss": 0.00724524213001132,
+      "seconds": 1.7736262590042315
+    },
+    {
+      "record": 222,
+      "update": 27,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3450,
+      "supervised_tokens": 34,
+      "loss": 0.016279831528663635,
+      "seconds": 3.197052358998917
+    },
+    {
+      "record": 223,
+      "update": 27,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4541,
+      "supervised_tokens": 34,
+      "loss": 0.04457250237464905,
+      "seconds": 4.450799083992024
+    },
+    {
+      "record": 224,
+      "update": 27,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2500,
+      "supervised_tokens": 63,
+      "loss": 0.01815246231853962,
+      "seconds": 2.2826434210001025
+    },
+    {
+      "record": 225,
+      "update": 27,
+      "record_group_kind": "reference_edit",
+      "tokens": 3277,
+      "supervised_tokens": 459,
+      "loss": 0.3167233169078827,
+      "seconds": 3.0937299630022608
+    },
+    {
+      "record": 226,
+      "update": 27,
+      "record_group_kind": "final_verification",
+      "tokens": 2112,
+      "supervised_tokens": 55,
+      "loss": 0.012112509459257126,
+      "seconds": 1.898181302996818
+    },
+    {
+      "record": 227,
+      "update": 27,
+      "record_group_kind": "final_verification",
+      "tokens": 3924,
+      "supervised_tokens": 63,
+      "loss": 0.012726054526865482,
+      "seconds": 3.720565080991946
+    },
+    {
+      "record": 228,
+      "update": 27,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2366,
+      "supervised_tokens": 34,
+      "loss": 0.008481909520924091,
+      "seconds": 2.359906180994585
+    },
+    {
+      "record": 229,
+      "update": 28,
+      "record_group_kind": "reference_edit",
+      "tokens": 2833,
+      "supervised_tokens": 502,
+      "loss": 0.4045989513397217,
+      "seconds": 2.6351250689913286
+    },
+    {
+      "record": 230,
+      "update": 28,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3483,
+      "supervised_tokens": 34,
+      "loss": 0.0021255246829241514,
+      "seconds": 3.3235556470026495
+    },
+    {
+      "record": 231,
+      "update": 28,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2610,
+      "supervised_tokens": 34,
+      "loss": 0.005655256565660238,
+      "seconds": 2.367499284009682
+    },
+    {
+      "record": 232,
+      "update": 28,
+      "record_group_kind": "reference_edit",
+      "tokens": 3840,
+      "supervised_tokens": 410,
+      "loss": 0.27678167819976807,
+      "seconds": 3.5981771220103838
+    },
+    {
+      "record": 233,
+      "update": 28,
+      "record_group_kind": "reference_edit",
+      "tokens": 2347,
+      "supervised_tokens": 164,
+      "loss": 0.14260633289813995,
+      "seconds": 2.1707895650033606
+    },
+    {
+      "record": 234,
+      "update": 28,
+      "record_group_kind": "reference_edit",
+      "tokens": 3209,
+      "supervised_tokens": 485,
+      "loss": 0.348295658826828,
+      "seconds": 3.05310938799812
+    },
+    {
+      "record": 235,
+      "update": 28,
+      "record_group_kind": "reference_edit",
+      "tokens": 1657,
+      "supervised_tokens": 457,
+      "loss": 0.3504270017147064,
+      "seconds": 1.6772988949960563
+    },
+    {
+      "record": 236,
+      "update": 28,
+      "record_group_kind": "final_verification",
+      "tokens": 2554,
+      "supervised_tokens": 58,
+      "loss": 0.008321190252900124,
+      "seconds": 2.31697834499937
+    },
+    {
+      "record": 237,
+      "update": 28,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 495,
+      "supervised_tokens": 173,
+      "loss": 0.7586278915405273,
+      "seconds": 0.9188804840086959
+    },
+    {
+      "record": 238,
+      "update": 29,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2672,
+      "supervised_tokens": 52,
+      "loss": 0.019311122596263885,
+      "seconds": 2.388829008996254
+    },
+    {
+      "record": 239,
+      "update": 29,
+      "record_group_kind": "reference_edit",
+      "tokens": 4943,
+      "supervised_tokens": 386,
+      "loss": 0.6925895810127258,
+      "seconds": 4.908178651006892
+    },
+    {
+      "record": 240,
+      "update": 29,
+      "record_group_kind": "reference_edit",
+      "tokens": 2025,
+      "supervised_tokens": 169,
+      "loss": 0.344696044921875,
+      "seconds": 1.8023701830097707
+    },
+    {
+      "record": 241,
+      "update": 29,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3166,
+      "supervised_tokens": 34,
+      "loss": 0.0015621217899024487,
+      "seconds": 2.941968885003007
+    },
+    {
+      "record": 242,
+      "update": 29,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2299,
+      "supervised_tokens": 34,
+      "loss": 0.0019010769901797175,
+      "seconds": 2.266819458993268
+    },
+    {
+      "record": 243,
+      "update": 29,
+      "record_group_kind": "reference_edit",
+      "tokens": 5330,
+      "supervised_tokens": 366,
+      "loss": 0.37906959652900696,
+      "seconds": 5.26221768000687
+    },
+    {
+      "record": 244,
+      "update": 29,
+      "record_group_kind": "reference_edit",
+      "tokens": 2701,
+      "supervised_tokens": 368,
+      "loss": 0.244310662150383,
+      "seconds": 2.498043860992766
+    },
+    {
+      "record": 245,
+      "update": 29,
+      "record_group_kind": "reference_edit",
+      "tokens": 4574,
+      "supervised_tokens": 484,
+      "loss": 0.0446372926235199,
+      "seconds": 4.4193964149890235
+    },
+    {
+      "record": 246,
+      "update": 30,
+      "record_group_kind": "reference_edit",
+      "tokens": 2125,
+      "supervised_tokens": 509,
+      "loss": 0.5269886255264282,
+      "seconds": 1.930457804002799
+    },
+    {
+      "record": 247,
+      "update": 30,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2298,
+      "supervised_tokens": 291,
+      "loss": 0.0014212803216651082,
+      "seconds": 2.0382198709994555
+    },
+    {
+      "record": 248,
+      "update": 30,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2075,
+      "supervised_tokens": 63,
+      "loss": 0.01661597192287445,
+      "seconds": 1.9130544840008952
+    },
+    {
+      "record": 249,
+      "update": 30,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2388,
+      "supervised_tokens": 55,
+      "loss": 0.01515124924480915,
+      "seconds": 2.371085446997313
+    },
+    {
+      "record": 250,
+      "update": 30,
+      "record_group_kind": "reference_edit",
+      "tokens": 3782,
+      "supervised_tokens": 216,
+      "loss": 0.37543895840644836,
+      "seconds": 3.572131638007704
+    },
+    {
+      "record": 251,
+      "update": 30,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3178,
+      "supervised_tokens": 34,
+      "loss": 0.0006981686456128955,
+      "seconds": 2.9501395289989887
+    },
+    {
+      "record": 252,
+      "update": 30,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2129,
+      "supervised_tokens": 34,
+      "loss": 0.0016173709882423282,
+      "seconds": 1.9430258990032598
+    },
+    {
+      "record": 253,
+      "update": 30,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4617,
+      "supervised_tokens": 34,
+      "loss": 0.002222084905952215,
+      "seconds": 4.548746578991995
+    },
+    {
+      "record": 254,
+      "update": 30,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 496,
+      "supervised_tokens": 249,
+      "loss": 0.7392468452453613,
+      "seconds": 0.9185095770080807
+    },
+    {
+      "record": 255,
+      "update": 31,
+      "record_group_kind": "final_verification",
+      "tokens": 2318,
+      "supervised_tokens": 141,
+      "loss": 0.005550415255129337,
+      "seconds": 2.1151782920060214
+    },
+    {
+      "record": 256,
+      "update": 31,
+      "record_group_kind": "reference_edit",
+      "tokens": 3032,
+      "supervised_tokens": 367,
+      "loss": 0.4864727854728699,
+      "seconds": 2.9450531439943006
+    },
+    {
+      "record": 257,
+      "update": 31,
+      "record_group_kind": "reference_edit",
+      "tokens": 1886,
+      "supervised_tokens": 180,
+      "loss": 0.6625004410743713,
+      "seconds": 1.6492180039931554
+    },
+    {
+      "record": 258,
+      "update": 31,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2209,
+      "supervised_tokens": 34,
+      "loss": 0.001603625831194222,
+      "seconds": 2.0178812189988093
+    },
+    {
+      "record": 259,
+      "update": 31,
+      "record_group_kind": "reference_edit",
+      "tokens": 2129,
+      "supervised_tokens": 423,
+      "loss": 0.37235283851623535,
+      "seconds": 1.944464380008867
+    },
+    {
+      "record": 260,
+      "update": 31,
+      "record_group_kind": "reference_edit",
+      "tokens": 3186,
+      "supervised_tokens": 495,
+      "loss": 0.21635018289089203,
+      "seconds": 2.9540914539975347
+    },
+    {
+      "record": 261,
+      "update": 31,
+      "record_group_kind": "reference_edit",
+      "tokens": 2727,
+      "supervised_tokens": 441,
+      "loss": 0.347918301820755,
+      "seconds": 2.515997110007447
+    },
+    {
+      "record": 262,
+      "update": 31,
+      "record_group_kind": "final_verification",
+      "tokens": 1498,
+      "supervised_tokens": 55,
+      "loss": 0.005592872854322195,
+      "seconds": 1.5495335790037643
+    },
+    {
+      "record": 263,
+      "update": 32,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2721,
+      "supervised_tokens": 56,
+      "loss": 0.009451902471482754,
+      "seconds": 2.5018366489966866
+    },
+    {
+      "record": 264,
+      "update": 32,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3265,
+      "supervised_tokens": 34,
+      "loss": 0.00042792310705408454,
+      "seconds": 3.0861550090048695
+    },
+    {
+      "record": 265,
+      "update": 32,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3451,
+      "supervised_tokens": 34,
+      "loss": 0.0023868598509579897,
+      "seconds": 3.2440364899957785
+    },
+    {
+      "record": 266,
+      "update": 32,
+      "record_group_kind": "reference_edit",
+      "tokens": 2732,
+      "supervised_tokens": 492,
+      "loss": 0.34388431906700134,
+      "seconds": 2.4838901860057376
+    },
+    {
+      "record": 267,
+      "update": 32,
+      "record_group_kind": "reference_edit",
+      "tokens": 2135,
+      "supervised_tokens": 168,
+      "loss": 0.34834975004196167,
+      "seconds": 1.9477782830072101
+    },
+    {
+      "record": 268,
+      "update": 32,
+      "record_group_kind": "final_verification",
+      "tokens": 2076,
+      "supervised_tokens": 130,
+      "loss": 0.004844760522246361,
+      "seconds": 1.8878943879972212
+    },
+    {
+      "record": 269,
+      "update": 32,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3135,
+      "supervised_tokens": 34,
+      "loss": 0.004720407538115978,
+      "seconds": 3.04263165500015
+    },
+    {
+      "record": 270,
+      "update": 32,
+      "record_group_kind": "final_verification",
+      "tokens": 3262,
+      "supervised_tokens": 79,
+      "loss": 0.006100636441260576,
+      "seconds": 3.042619215004379
+    },
+    {
+      "record": 271,
+      "update": 32,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 824,
+      "supervised_tokens": 247,
+      "loss": 0.4957594871520996,
+      "seconds": 0.9594603699952131
+    },
+    {
+      "record": 272,
+      "update": 33,
+      "record_group_kind": "final_verification",
+      "tokens": 2455,
+      "supervised_tokens": 71,
+      "loss": 0.010831021703779697,
+      "seconds": 2.277046078001149
+    },
+    {
+      "record": 273,
+      "update": 33,
+      "record_group_kind": "reference_edit",
+      "tokens": 3048,
+      "supervised_tokens": 428,
+      "loss": 0.2606317400932312,
+      "seconds": 2.801997949005454
+    },
+    {
+      "record": 274,
+      "update": 33,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2248,
+      "supervised_tokens": 34,
+      "loss": 0.0011261200997978449,
+      "seconds": 2.008591253994382
+    },
+    {
+      "record": 275,
+      "update": 33,
+      "record_group_kind": "reference_edit",
+      "tokens": 1924,
+      "supervised_tokens": 165,
+      "loss": 0.5172786116600037,
+      "seconds": 1.7285195519943954
+    },
+    {
+      "record": 276,
+      "update": 33,
+      "record_group_kind": "reference_edit",
+      "tokens": 3140,
+      "supervised_tokens": 298,
+      "loss": 0.1563776582479477,
+      "seconds": 3.0178622429957613
+    },
+    {
+      "record": 277,
+      "update": 33,
+      "record_group_kind": "reference_edit",
+      "tokens": 2117,
+      "supervised_tokens": 203,
+      "loss": 0.5257243514060974,
+      "seconds": 1.9388989599974593
+    },
+    {
+      "record": 278,
+      "update": 33,
+      "record_group_kind": "reference_edit",
+      "tokens": 3212,
+      "supervised_tokens": 414,
+      "loss": 0.2502697706222534,
+      "seconds": 3.0167297669977415
+    },
+    {
+      "record": 279,
+      "update": 33,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4577,
+      "supervised_tokens": 34,
+      "loss": 0.000769010279327631,
+      "seconds": 4.4883965969929704
+    },
+    {
+      "record": 280,
+      "update": 34,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3456,
+      "supervised_tokens": 368,
+      "loss": 0.23001600801944733,
+      "seconds": 3.188890158009599
+    },
+    {
+      "record": 281,
+      "update": 34,
+      "record_group_kind": "reference_edit",
+      "tokens": 1672,
+      "supervised_tokens": 195,
+      "loss": 0.5736908912658691,
+      "seconds": 1.4961859199975152
+    },
+    {
+      "record": 282,
+      "update": 34,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2991,
+      "supervised_tokens": 79,
+      "loss": 0.006465576123446226,
+      "seconds": 2.816038666991517
+    },
+    {
+      "record": 283,
+      "update": 34,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2948,
+      "supervised_tokens": 94,
+      "loss": 0.0034502691123634577,
+      "seconds": 2.838314923996222
+    },
+    {
+      "record": 284,
+      "update": 34,
+      "record_group_kind": "reference_edit",
+      "tokens": 2873,
+      "supervised_tokens": 151,
+      "loss": 0.09701412171125412,
+      "seconds": 2.6699144190060906
+    },
+    {
+      "record": 285,
+      "update": 34,
+      "record_group_kind": "reference_edit",
+      "tokens": 1202,
+      "supervised_tokens": 324,
+      "loss": 0.6224766373634338,
+      "seconds": 1.0510712819959735
+    },
+    {
+      "record": 286,
+      "update": 34,
+      "record_group_kind": "reference_edit",
+      "tokens": 4260,
+      "supervised_tokens": 196,
+      "loss": 0.1422394961118698,
+      "seconds": 4.109307786988211
+    },
+    {
+      "record": 287,
+      "update": 34,
+      "record_group_kind": "explicit_submission",
+      "tokens": 1740,
+      "supervised_tokens": 34,
+      "loss": 0.0016719712875783443,
+      "seconds": 1.5330870830075582
+    },
+    {
+      "record": 288,
+      "update": 34,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 1110,
+      "supervised_tokens": 114,
+      "loss": 0.5773695707321167,
+      "seconds": 0.9610716189927189
+    },
+    {
+      "record": 289,
+      "update": 35,
+      "record_group_kind": "reference_edit",
+      "tokens": 2101,
+      "supervised_tokens": 194,
+      "loss": 0.31318262219429016,
+      "seconds": 1.9171223549928982
+    },
+    {
+      "record": 290,
+      "update": 35,
+      "record_group_kind": "reference_edit",
+      "tokens": 2884,
+      "supervised_tokens": 405,
+      "loss": 0.06434115767478943,
+      "seconds": 2.7372226410079747
+    },
+    {
+      "record": 291,
+      "update": 35,
+      "record_group_kind": "final_verification",
+      "tokens": 1419,
+      "supervised_tokens": 52,
+      "loss": 0.00492833461612463,
+      "seconds": 1.2768736309953965
+    },
+    {
+      "record": 292,
+      "update": 35,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2176,
+      "supervised_tokens": 55,
+      "loss": 0.004390995018184185,
+      "seconds": 1.9417671590053942
+    },
+    {
+      "record": 293,
+      "update": 35,
+      "record_group_kind": "reference_edit",
+      "tokens": 2523,
+      "supervised_tokens": 480,
+      "loss": 0.3949333131313324,
+      "seconds": 2.3368162929982645
+    },
+    {
+      "record": 294,
+      "update": 35,
+      "record_group_kind": "reference_edit",
+      "tokens": 2036,
+      "supervised_tokens": 358,
+      "loss": 0.34515705704689026,
+      "seconds": 1.7888634389964864
+    },
+    {
+      "record": 295,
+      "update": 35,
+      "record_group_kind": "final_verification",
+      "tokens": 1831,
+      "supervised_tokens": 55,
+      "loss": 0.007093682419508696,
+      "seconds": 1.6437711920007132
+    },
+    {
+      "record": 296,
+      "update": 35,
+      "record_group_kind": "reference_edit",
+      "tokens": 3914,
+      "supervised_tokens": 510,
+      "loss": 0.2750919759273529,
+      "seconds": 3.7209956840088125
+    },
+    {
+      "record": 297,
+      "update": 36,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3527,
+      "supervised_tokens": 284,
+      "loss": 0.27842074632644653,
+      "seconds": 3.401696204993641
+    },
+    {
+      "record": 298,
+      "update": 36,
+      "record_group_kind": "final_verification",
+      "tokens": 3064,
+      "supervised_tokens": 139,
+      "loss": 0.0003874091780744493,
+      "seconds": 2.8149818329984555
+    },
+    {
+      "record": 299,
+      "update": 36,
+      "record_group_kind": "reference_edit",
+      "tokens": 3512,
+      "supervised_tokens": 510,
+      "loss": 0.3848643898963928,
+      "seconds": 3.2986576529947342
+    },
+    {
+      "record": 300,
+      "update": 36,
+      "record_group_kind": "reference_edit",
+      "tokens": 3105,
+      "supervised_tokens": 336,
+      "loss": 0.2293623685836792,
+      "seconds": 2.9471694659878267
+    },
+    {
+      "record": 301,
+      "update": 36,
+      "record_group_kind": "final_verification",
+      "tokens": 2404,
+      "supervised_tokens": 36,
+      "loss": 0.0007115581538528204,
+      "seconds": 2.177977300991188
+    },
+    {
+      "record": 302,
+      "update": 36,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2314,
+      "supervised_tokens": 34,
+      "loss": 0.00040137290488928556,
+      "seconds": 2.1285754809941864
+    },
+    {
+      "record": 303,
+      "update": 36,
+      "record_group_kind": "reference_edit",
+      "tokens": 1595,
+      "supervised_tokens": 173,
+      "loss": 0.1835649013519287,
+      "seconds": 1.4159482799877878
+    },
+    {
+      "record": 304,
+      "update": 36,
+      "record_group_kind": "reference_edit",
+      "tokens": 4337,
+      "supervised_tokens": 181,
+      "loss": 0.14690570533275604,
+      "seconds": 4.215977038998972
+    },
+    {
+      "record": 305,
+      "update": 36,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 510,
+      "supervised_tokens": 262,
+      "loss": 0.24477697908878326,
+      "seconds": 1.1484627769968938
+    },
+    {
+      "record": 306,
+      "update": 37,
+      "record_group_kind": "final_verification",
+      "tokens": 2110,
+      "supervised_tokens": 55,
+      "loss": 0.004378177225589752,
+      "seconds": 1.892841845008661
+    },
+    {
+      "record": 307,
+      "update": 37,
+      "record_group_kind": "reference_edit",
+      "tokens": 1754,
+      "supervised_tokens": 202,
+      "loss": 0.42311161756515503,
+      "seconds": 1.5434153510141186
+    },
+    {
+      "record": 308,
+      "update": 37,
+      "record_group_kind": "reference_edit",
+      "tokens": 2480,
+      "supervised_tokens": 512,
+      "loss": 0.4172760844230652,
+      "seconds": 2.2699607760005165
+    },
+    {
+      "record": 309,
+      "update": 37,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3396,
+      "supervised_tokens": 34,
+      "loss": 0.00042274946463294327,
+      "seconds": 3.172661190998042
+    },
+    {
+      "record": 310,
+      "update": 37,
+      "record_group_kind": "final_verification",
+      "tokens": 1792,
+      "supervised_tokens": 71,
+      "loss": 0.013308417052030563,
+      "seconds": 1.5570379970013164
+    },
+    {
+      "record": 311,
+      "update": 37,
+      "record_group_kind": "reference_edit",
+      "tokens": 1835,
+      "supervised_tokens": 243,
+      "loss": 0.8656650185585022,
+      "seconds": 1.645826275998843
+    },
+    {
+      "record": 312,
+      "update": 37,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2477,
+      "supervised_tokens": 106,
+      "loss": 0.0020726423244923353,
+      "seconds": 2.4102608850080287
+    },
+    {
+      "record": 313,
+      "update": 37,
+      "record_group_kind": "reference_edit",
+      "tokens": 2698,
+      "supervised_tokens": 434,
+      "loss": 0.5026029348373413,
+      "seconds": 2.4699380740057677
+    },
+    {
+      "record": 314,
+      "update": 38,
+      "record_group_kind": "reference_edit",
+      "tokens": 2701,
+      "supervised_tokens": 346,
+      "loss": 0.3534880578517914,
+      "seconds": 2.4923044129973277
+    },
+    {
+      "record": 315,
+      "update": 38,
+      "record_group_kind": "reference_edit",
+      "tokens": 3309,
+      "supervised_tokens": 236,
+      "loss": 0.07418689131736755,
+      "seconds": 3.116004855008214
+    },
+    {
+      "record": 316,
+      "update": 38,
+      "record_group_kind": "final_verification",
+      "tokens": 1851,
+      "supervised_tokens": 55,
+      "loss": 0.005194424651563168,
+      "seconds": 1.6501623109943466
+    },
+    {
+      "record": 317,
+      "update": 38,
+      "record_group_kind": "reference_edit",
+      "tokens": 1585,
+      "supervised_tokens": 242,
+      "loss": 0.6753560304641724,
+      "seconds": 1.4106669079919811
+    },
+    {
+      "record": 318,
+      "update": 38,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 5290,
+      "supervised_tokens": 509,
+      "loss": 0.5228084325790405,
+      "seconds": 5.242794046003837
+    },
+    {
+      "record": 319,
+      "update": 38,
+      "record_group_kind": "reference_edit",
+      "tokens": 3566,
+      "supervised_tokens": 484,
+      "loss": 0.08838920295238495,
+      "seconds": 3.3954508750030072
+    },
+    {
+      "record": 320,
+      "update": 38,
+      "record_group_kind": "final_verification",
+      "tokens": 4152,
+      "supervised_tokens": 56,
+      "loss": 0.0144194345921278,
+      "seconds": 3.9724467509950045
+    },
+    {
+      "record": 321,
+      "update": 38,
+      "record_group_kind": "explicit_submission",
+      "tokens": 6095,
+      "supervised_tokens": 34,
+      "loss": 0.00047029292909428477,
+      "seconds": 6.200727403003839
+    },
+    {
+      "record": 322,
+      "update": 38,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 562,
+      "supervised_tokens": 258,
+      "loss": 0.3411014676094055,
+      "seconds": 0.9259815900004469
+    },
+    {
+      "record": 323,
+      "update": 39,
+      "record_group_kind": "reference_edit",
+      "tokens": 4070,
+      "supervised_tokens": 181,
+      "loss": 0.2530846893787384,
+      "seconds": 3.853737409997848
+    },
+    {
+      "record": 324,
+      "update": 39,
+      "record_group_kind": "reference_edit",
+      "tokens": 2931,
+      "supervised_tokens": 494,
+      "loss": 0.3856998682022095,
+      "seconds": 2.7050640039960854
+    },
+    {
+      "record": 325,
+      "update": 39,
+      "record_group_kind": "reference_edit",
+      "tokens": 1828,
+      "supervised_tokens": 337,
+      "loss": 0.4413793683052063,
+      "seconds": 1.6199740770098288
+    },
+    {
+      "record": 326,
+      "update": 39,
+      "record_group_kind": "reference_edit",
+      "tokens": 1991,
+      "supervised_tokens": 192,
+      "loss": 0.5755954384803772,
+      "seconds": 1.9965063580020797
+    },
+    {
+      "record": 327,
+      "update": 39,
+      "record_group_kind": "reference_edit",
+      "tokens": 1876,
+      "supervised_tokens": 237,
+      "loss": 0.5974786877632141,
+      "seconds": 1.647180718005984
+    },
+    {
+      "record": 328,
+      "update": 39,
+      "record_group_kind": "final_verification",
+      "tokens": 1952,
+      "supervised_tokens": 55,
+      "loss": 0.005542869679629803,
+      "seconds": 1.735532406004495
+    },
+    {
+      "record": 329,
+      "update": 39,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3582,
+      "supervised_tokens": 34,
+      "loss": 0.0006281852256506681,
+      "seconds": 3.3462107039958937
+    },
+    {
+      "record": 330,
+      "update": 39,
+      "record_group_kind": "final_verification",
+      "tokens": 4217,
+      "supervised_tokens": 63,
+      "loss": 0.027387525886297226,
+      "seconds": 4.073493125993991
+    },
+    {
+      "record": 331,
+      "update": 40,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4638,
+      "supervised_tokens": 367,
+      "loss": 0.49034109711647034,
+      "seconds": 4.497277426009532
+    },
+    {
+      "record": 332,
+      "update": 40,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2810,
+      "supervised_tokens": 62,
+      "loss": 0.018170660361647606,
+      "seconds": 2.5293010839959607
+    },
+    {
+      "record": 333,
+      "update": 40,
+      "record_group_kind": "reference_edit",
+      "tokens": 2354,
+      "supervised_tokens": 236,
+      "loss": 0.222447007894516,
+      "seconds": 2.357754515003762
+    },
+    {
+      "record": 334,
+      "update": 40,
+      "record_group_kind": "final_verification",
+      "tokens": 4527,
+      "supervised_tokens": 56,
+      "loss": 0.003282376332208514,
+      "seconds": 4.442902138005593
+    },
+    {
+      "record": 335,
+      "update": 40,
+      "record_group_kind": "final_verification",
+      "tokens": 3292,
+      "supervised_tokens": 59,
+      "loss": 0.01876707188785076,
+      "seconds": 3.0582763900019927
+    },
+    {
+      "record": 336,
+      "update": 40,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2111,
+      "supervised_tokens": 34,
+      "loss": 0.00042080666753463447,
+      "seconds": 1.933069759994396
+    },
+    {
+      "record": 337,
+      "update": 40,
+      "record_group_kind": "final_verification",
+      "tokens": 2513,
+      "supervised_tokens": 161,
+      "loss": 0.0037736138328909874,
+      "seconds": 2.3263849110080628
+    },
+    {
+      "record": 338,
+      "update": 40,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4231,
+      "supervised_tokens": 34,
+      "loss": 0.0010552828898653388,
+      "seconds": 4.138064265003777
+    },
+    {
+      "record": 339,
+      "update": 40,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 472,
+      "supervised_tokens": 66,
+      "loss": 0.5071507692337036,
+      "seconds": 0.9362473950022832
+    },
+    {
+      "record": 340,
+      "update": 41,
+      "record_group_kind": "final_verification",
+      "tokens": 2812,
+      "supervised_tokens": 59,
+      "loss": 0.007511703297495842,
+      "seconds": 2.5181696439976804
+    },
+    {
+      "record": 341,
+      "update": 41,
+      "record_group_kind": "reference_edit",
+      "tokens": 3231,
+      "supervised_tokens": 235,
+      "loss": 0.2600155174732208,
+      "seconds": 3.247355493993382
+    },
+    {
+      "record": 342,
+      "update": 41,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2940,
+      "supervised_tokens": 34,
+      "loss": 0.0006069861119613051,
+      "seconds": 2.672210251999786
+    },
+    {
+      "record": 343,
+      "update": 41,
+      "record_group_kind": "final_verification",
+      "tokens": 2494,
+      "supervised_tokens": 55,
+      "loss": 0.0065030972473323345,
+      "seconds": 2.279594317005831
+    },
+    {
+      "record": 344,
+      "update": 41,
+      "record_group_kind": "reference_edit",
+      "tokens": 3545,
+      "supervised_tokens": 476,
+      "loss": 0.2716177999973297,
+      "seconds": 3.3712988560000667
+    },
+    {
+      "record": 345,
+      "update": 41,
+      "record_group_kind": "final_verification",
+      "tokens": 5555,
+      "supervised_tokens": 291,
+      "loss": 0.001534551614895463,
+      "seconds": 5.566002242994728
+    },
+    {
+      "record": 346,
+      "update": 41,
+      "record_group_kind": "final_verification",
+      "tokens": 3470,
+      "supervised_tokens": 55,
+      "loss": 0.006170779932290316,
+      "seconds": 3.2704988600016804
+    },
+    {
+      "record": 347,
+      "update": 41,
+      "record_group_kind": "final_verification",
+      "tokens": 1661,
+      "supervised_tokens": 55,
+      "loss": 0.003863324411213398,
+      "seconds": 1.4483647620072588
+    },
+    {
+      "record": 348,
+      "update": 42,
+      "record_group_kind": "reference_edit",
+      "tokens": 3581,
+      "supervised_tokens": 296,
+      "loss": 0.25271642208099365,
+      "seconds": 3.5220583969930885
+    },
+    {
+      "record": 349,
+      "update": 42,
+      "record_group_kind": "final_verification",
+      "tokens": 2912,
+      "supervised_tokens": 62,
+      "loss": 0.003287758445367217,
+      "seconds": 2.651472213008674
+    },
+    {
+      "record": 350,
+      "update": 42,
+      "record_group_kind": "reference_edit",
+      "tokens": 1925,
+      "supervised_tokens": 373,
+      "loss": 0.5684572458267212,
+      "seconds": 1.7507561439997517
+    },
+    {
+      "record": 351,
+      "update": 42,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3875,
+      "supervised_tokens": 474,
+      "loss": 0.2184792011976242,
+      "seconds": 3.730048418001388
+    },
+    {
+      "record": 352,
+      "update": 42,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2523,
+      "supervised_tokens": 34,
+      "loss": 0.00026878470089286566,
+      "seconds": 2.3325389250094304
+    },
+    {
+      "record": 353,
+      "update": 42,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4227,
+      "supervised_tokens": 34,
+      "loss": 0.00032850602292455733,
+      "seconds": 4.133889051008737
+    },
+    {
+      "record": 354,
+      "update": 42,
+      "record_group_kind": "reference_edit",
+      "tokens": 3708,
+      "supervised_tokens": 504,
+      "loss": 0.5632175803184509,
+      "seconds": 3.491694840005948
+    },
+    {
+      "record": 355,
+      "update": 42,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3648,
+      "supervised_tokens": 409,
+      "loss": 0.06948670744895935,
+      "seconds": 3.442607538003358
+    },
+    {
+      "record": 356,
+      "update": 42,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 482,
+      "supervised_tokens": 306,
+      "loss": 0.24244290590286255,
+      "seconds": 1.2084607380093075
+    },
+    {
+      "record": 357,
+      "update": 43,
+      "record_group_kind": "reference_edit",
+      "tokens": 5063,
+      "supervised_tokens": 468,
+      "loss": 0.0654800608754158,
+      "seconds": 5.025899364001816
+    },
+    {
+      "record": 358,
+      "update": 43,
+      "record_group_kind": "reference_edit",
+      "tokens": 2102,
+      "supervised_tokens": 224,
+      "loss": 0.5771328210830688,
+      "seconds": 1.8980640710069565
+    },
+    {
+      "record": 359,
+      "update": 43,
+      "record_group_kind": "reference_edit",
+      "tokens": 2834,
+      "supervised_tokens": 405,
+      "loss": 0.5009825229644775,
+      "seconds": 2.612455182999838
+    },
+    {
+      "record": 360,
+      "update": 43,
+      "record_group_kind": "final_verification",
+      "tokens": 2771,
+      "supervised_tokens": 52,
+      "loss": 0.0005684230127371848,
+      "seconds": 2.5442213650094345
+    },
+    {
+      "record": 361,
+      "update": 43,
+      "record_group_kind": "reference_edit",
+      "tokens": 4133,
+      "supervised_tokens": 424,
+      "loss": 0.26307806372642517,
+      "seconds": 4.0157732169900555
+    },
+    {
+      "record": 362,
+      "update": 43,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 1277,
+      "supervised_tokens": 54,
+      "loss": 0.0026603934820741415,
+      "seconds": 1.1040443180099828
+    },
+    {
+      "record": 363,
+      "update": 43,
+      "record_group_kind": "reference_edit",
+      "tokens": 2904,
+      "supervised_tokens": 221,
+      "loss": 0.28338414430618286,
+      "seconds": 2.6524070760060567
+    },
+    {
+      "record": 364,
+      "update": 43,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 1733,
+      "supervised_tokens": 55,
+      "loss": 0.007418015971779823,
+      "seconds": 1.786710807995405
+    },
+    {
+      "record": 365,
+      "update": 44,
+      "record_group_kind": "reference_edit",
+      "tokens": 1838,
+      "supervised_tokens": 382,
+      "loss": 0.2644234597682953,
+      "seconds": 1.6116945679968921
+    },
+    {
+      "record": 366,
+      "update": 44,
+      "record_group_kind": "final_verification",
+      "tokens": 2208,
+      "supervised_tokens": 147,
+      "loss": 0.0020075321663171053,
+      "seconds": 1.9833871979935793
+    },
+    {
+      "record": 367,
+      "update": 44,
+      "record_group_kind": "final_verification",
+      "tokens": 1666,
+      "supervised_tokens": 82,
+      "loss": 0.0026859331410378218,
+      "seconds": 1.4960160259943223
+    },
+    {
+      "record": 368,
+      "update": 44,
+      "record_group_kind": "reference_edit",
+      "tokens": 6324,
+      "supervised_tokens": 508,
+      "loss": 0.15275493264198303,
+      "seconds": 6.375575719008339
+    },
+    {
+      "record": 369,
+      "update": 44,
+      "record_group_kind": "reference_edit",
+      "tokens": 1862,
+      "supervised_tokens": 169,
+      "loss": 0.3014681339263916,
+      "seconds": 1.6364079129998572
+    },
+    {
+      "record": 370,
+      "update": 44,
+      "record_group_kind": "reference_edit",
+      "tokens": 1872,
+      "supervised_tokens": 169,
+      "loss": 0.2898392975330353,
+      "seconds": 1.6414888290019007
+    },
+    {
+      "record": 371,
+      "update": 44,
+      "record_group_kind": "final_verification",
+      "tokens": 2955,
+      "supervised_tokens": 100,
+      "loss": 0.002355392789468169,
+      "seconds": 2.948571211003582
+    },
+    {
+      "record": 372,
+      "update": 44,
+      "record_group_kind": "final_verification",
+      "tokens": 2261,
+      "supervised_tokens": 139,
+      "loss": 0.0015096402494236827,
+      "seconds": 2.0483897130034165
+    },
+    {
+      "record": 373,
+      "update": 44,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 811,
+      "supervised_tokens": 410,
+      "loss": 0.4274944067001343,
+      "seconds": 0.956511751996004
+    },
+    {
+      "record": 374,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 2580,
+      "supervised_tokens": 499,
+      "loss": 0.31680166721343994,
+      "seconds": 2.3436813759908546
+    },
+    {
+      "record": 375,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 4254,
+      "supervised_tokens": 163,
+      "loss": 0.23784305155277252,
+      "seconds": 4.097004407987697
+    },
+    {
+      "record": 376,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 5509,
+      "supervised_tokens": 381,
+      "loss": 0.5899893641471863,
+      "seconds": 5.533150475996081
+    },
+    {
+      "record": 377,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 3198,
+      "supervised_tokens": 197,
+      "loss": 0.47411373257637024,
+      "seconds": 2.9567166670021834
+    },
+    {
+      "record": 378,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 2599,
+      "supervised_tokens": 467,
+      "loss": 0.4447908401489258,
+      "seconds": 2.400017122999998
+    },
+    {
+      "record": 379,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 5243,
+      "supervised_tokens": 166,
+      "loss": 0.14092521369457245,
+      "seconds": 5.275285900992458
+    },
+    {
+      "record": 380,
+      "update": 45,
+      "record_group_kind": "reference_edit",
+      "tokens": 2829,
+      "supervised_tokens": 409,
+      "loss": 0.07712744921445847,
+      "seconds": 2.6429617300018435
+    },
+    {
+      "record": 381,
+      "update": 45,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2414,
+      "supervised_tokens": 62,
+      "loss": 0.016637127846479416,
+      "seconds": 2.1843836390034994
+    },
+    {
+      "record": 382,
+      "update": 46,
+      "record_group_kind": "reference_edit",
+      "tokens": 2040,
+      "supervised_tokens": 205,
+      "loss": 0.4973101317882538,
+      "seconds": 1.7747001480020117
+    },
+    {
+      "record": 383,
+      "update": 46,
+      "record_group_kind": "reference_edit",
+      "tokens": 2587,
+      "supervised_tokens": 229,
+      "loss": 0.27455177903175354,
+      "seconds": 2.393265000995598
+    },
+    {
+      "record": 384,
+      "update": 46,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 2680,
+      "supervised_tokens": 358,
+      "loss": 0.3318155109882355,
+      "seconds": 2.410854614005075
+    },
+    {
+      "record": 385,
+      "update": 46,
+      "record_group_kind": "reference_edit",
+      "tokens": 2460,
+      "supervised_tokens": 512,
+      "loss": 0.27054470777511597,
+      "seconds": 2.2643837969953893
+    },
+    {
+      "record": 386,
+      "update": 46,
+      "record_group_kind": "reference_edit",
+      "tokens": 2156,
+      "supervised_tokens": 211,
+      "loss": 0.5468369126319885,
+      "seconds": 1.9359816500073066
+    },
+    {
+      "record": 387,
+      "update": 46,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3219,
+      "supervised_tokens": 34,
+      "loss": 9.567524102749303e-05,
+      "seconds": 3.0597592379926937
+    },
+    {
+      "record": 388,
+      "update": 46,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2884,
+      "supervised_tokens": 162,
+      "loss": 0.0065872808918356895,
+      "seconds": 2.7960050780093297
+    },
+    {
+      "record": 389,
+      "update": 46,
+      "record_group_kind": "reference_edit",
+      "tokens": 2748,
+      "supervised_tokens": 478,
+      "loss": 0.2501308023929596,
+      "seconds": 2.4979841229942394
+    },
+    {
+      "record": 390,
+      "update": 46,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 391,
+      "supervised_tokens": 115,
+      "loss": 0.6538550853729248,
+      "seconds": 0.9542769730032887
+    },
+    {
+      "record": 391,
+      "update": 47,
+      "record_group_kind": "reference_edit",
+      "tokens": 1623,
+      "supervised_tokens": 250,
+      "loss": 0.5117387175559998,
+      "seconds": 1.4155721879942575
+    },
+    {
+      "record": 392,
+      "update": 47,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2346,
+      "supervised_tokens": 34,
+      "loss": 0.00033169586095027626,
+      "seconds": 2.1424413150089094
+    },
+    {
+      "record": 393,
+      "update": 47,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2155,
+      "supervised_tokens": 34,
+      "loss": 0.00020564165606629103,
+      "seconds": 1.959241156000644
+    },
+    {
+      "record": 394,
+      "update": 47,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 1680,
+      "supervised_tokens": 36,
+      "loss": 0.005872277542948723,
+      "seconds": 1.4983455290057464
+    },
+    {
+      "record": 395,
+      "update": 47,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2482,
+      "supervised_tokens": 62,
+      "loss": 0.0017001160886138678,
+      "seconds": 2.275501925003482
+    },
+    {
+      "record": 396,
+      "update": 47,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3931,
+      "supervised_tokens": 34,
+      "loss": 0.00019881933985743672,
+      "seconds": 3.864910599993891
+    },
+    {
+      "record": 397,
+      "update": 47,
+      "record_group_kind": "reference_edit",
+      "tokens": 5669,
+      "supervised_tokens": 243,
+      "loss": 0.22576060891151428,
+      "seconds": 5.710273847013013
+    },
+    {
+      "record": 398,
+      "update": 47,
+      "record_group_kind": "reference_edit",
+      "tokens": 2337,
+      "supervised_tokens": 484,
+      "loss": 0.8193910717964172,
+      "seconds": 2.163292129000183
+    },
+    {
+      "record": 399,
+      "update": 48,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3595,
+      "supervised_tokens": 478,
+      "loss": 0.2537355124950409,
+      "seconds": 3.4523297529958654
+    },
+    {
+      "record": 400,
+      "update": 48,
+      "record_group_kind": "reference_edit",
+      "tokens": 1986,
+      "supervised_tokens": 217,
+      "loss": 0.3779064416885376,
+      "seconds": 1.757832542003598
+    },
+    {
+      "record": 401,
+      "update": 48,
+      "record_group_kind": "final_verification",
+      "tokens": 3320,
+      "supervised_tokens": 139,
+      "loss": 6.667536945315078e-05,
+      "seconds": 3.0768815060000634
+    },
+    {
+      "record": 402,
+      "update": 48,
+      "record_group_kind": "final_verification",
+      "tokens": 1830,
+      "supervised_tokens": 55,
+      "loss": 0.0031821532174944878,
+      "seconds": 1.61977322200255
+    },
+    {
+      "record": 403,
+      "update": 48,
+      "record_group_kind": "reference_edit",
+      "tokens": 1933,
+      "supervised_tokens": 168,
+      "loss": 0.3962130844593048,
+      "seconds": 1.7568733240041183
+    },
+    {
+      "record": 404,
+      "update": 48,
+      "record_group_kind": "reference_edit",
+      "tokens": 2945,
+      "supervised_tokens": 197,
+      "loss": 0.20790880918502808,
+      "seconds": 2.942269142004079
+    },
+    {
+      "record": 405,
+      "update": 48,
+      "record_group_kind": "final_verification",
+      "tokens": 5623,
+      "supervised_tokens": 56,
+      "loss": 0.00674092024564743,
+      "seconds": 5.612367066001752
+    },
+    {
+      "record": 406,
+      "update": 48,
+      "record_group_kind": "reference_edit",
+      "tokens": 2416,
+      "supervised_tokens": 472,
+      "loss": 0.3207157552242279,
+      "seconds": 2.173111662006704
+    },
+    {
+      "record": 407,
+      "update": 48,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 424,
+      "supervised_tokens": 178,
+      "loss": 0.45587262511253357,
+      "seconds": 0.952075266992324
+    },
+    {
+      "record": 408,
+      "update": 49,
+      "record_group_kind": "reference_edit",
+      "tokens": 4043,
+      "supervised_tokens": 510,
+      "loss": 0.29864680767059326,
+      "seconds": 3.8830918680032482
+    },
+    {
+      "record": 409,
+      "update": 49,
+      "record_group_kind": "reference_edit",
+      "tokens": 2363,
+      "supervised_tokens": 169,
+      "loss": 0.2847173511981964,
+      "seconds": 2.1813635430007707
+    },
+    {
+      "record": 410,
+      "update": 49,
+      "record_group_kind": "reference_edit",
+      "tokens": 1346,
+      "supervised_tokens": 219,
+      "loss": 0.423401415348053,
+      "seconds": 1.1564272629912011
+    },
+    {
+      "record": 411,
+      "update": 49,
+      "record_group_kind": "final_verification",
+      "tokens": 6407,
+      "supervised_tokens": 62,
+      "loss": 0.007184223271906376,
+      "seconds": 6.553697199007729
+    },
+    {
+      "record": 412,
+      "update": 49,
+      "record_group_kind": "final_verification",
+      "tokens": 3028,
+      "supervised_tokens": 62,
+      "loss": 0.003245597705245018,
+      "seconds": 2.793850272006239
+    },
+    {
+      "record": 413,
+      "update": 49,
+      "record_group_kind": "reference_edit",
+      "tokens": 3308,
+      "supervised_tokens": 356,
+      "loss": 0.2530634105205536,
+      "seconds": 3.281772470989381
+    },
+    {
+      "record": 414,
+      "update": 49,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3139,
+      "supervised_tokens": 446,
+      "loss": 0.2502845227718353,
+      "seconds": 2.9656992990057915
+    },
+    {
+      "record": 415,
+      "update": 49,
+      "record_group_kind": "reference_edit",
+      "tokens": 2095,
+      "supervised_tokens": 437,
+      "loss": 0.20549710094928741,
+      "seconds": 1.92345119798847
+    },
+    {
+      "record": 416,
+      "update": 50,
+      "record_group_kind": "reference_edit",
+      "tokens": 2277,
+      "supervised_tokens": 495,
+      "loss": 0.4224538505077362,
+      "seconds": 2.044167940999614
+    },
+    {
+      "record": 417,
+      "update": 50,
+      "record_group_kind": "reference_edit",
+      "tokens": 5056,
+      "supervised_tokens": 504,
+      "loss": 0.6546807289123535,
+      "seconds": 4.962207303993637
+    },
+    {
+      "record": 418,
+      "update": 50,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2389,
+      "supervised_tokens": 34,
+      "loss": 0.0002563055604696274,
+      "seconds": 2.194898280999041
+    },
+    {
+      "record": 419,
+      "update": 50,
+      "record_group_kind": "reference_edit",
+      "tokens": 2399,
+      "supervised_tokens": 499,
+      "loss": 0.23582470417022705,
+      "seconds": 2.2049783890106482
+    },
+    {
+      "record": 420,
+      "update": 50,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2441,
+      "supervised_tokens": 55,
+      "loss": 0.0042222910560667515,
+      "seconds": 2.4644578589941375
+    },
+    {
+      "record": 421,
+      "update": 50,
+      "record_group_kind": "reference_edit",
+      "tokens": 5546,
+      "supervised_tokens": 195,
+      "loss": 0.11408518254756927,
+      "seconds": 5.492290169990156
+    },
+    {
+      "record": 422,
+      "update": 50,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3403,
+      "supervised_tokens": 381,
+      "loss": 0.2332378774881363,
+      "seconds": 3.21301223699993
+    },
+    {
+      "record": 423,
+      "update": 50,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2109,
+      "supervised_tokens": 34,
+      "loss": 0.00030116376001387835,
+      "seconds": 1.9336235210066661
+    },
+    {
+      "record": 424,
+      "update": 50,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 347,
+      "supervised_tokens": 216,
+      "loss": 0.5472012758255005,
+      "seconds": 0.9526852299895836
+    },
+    {
+      "record": 425,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 1561,
+      "supervised_tokens": 54,
+      "loss": 0.002039746381342411,
+      "seconds": 1.3818081409990555
+    },
+    {
+      "record": 426,
+      "update": 51,
+      "record_group_kind": "reference_edit",
+      "tokens": 4001,
+      "supervised_tokens": 282,
+      "loss": 0.46604102849960327,
+      "seconds": 3.8673738570068963
+    },
+    {
+      "record": 427,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 2110,
+      "supervised_tokens": 62,
+      "loss": 0.0017688836669549346,
+      "seconds": 1.9033630180056207
+    },
+    {
+      "record": 428,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 3748,
+      "supervised_tokens": 72,
+      "loss": 0.0018163807690143585,
+      "seconds": 3.5467841739882715
+    },
+    {
+      "record": 429,
+      "update": 51,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 3295,
+      "supervised_tokens": 65,
+      "loss": 0.04121546074748039,
+      "seconds": 3.3279975509940414
+    },
+    {
+      "record": 430,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 3316,
+      "supervised_tokens": 64,
+      "loss": 0.0036948639899492264,
+      "seconds": 3.074732448993018
+    },
+    {
+      "record": 431,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 1694,
+      "supervised_tokens": 52,
+      "loss": 0.001748804235830903,
+      "seconds": 1.5097492600034457
+    },
+    {
+      "record": 432,
+      "update": 51,
+      "record_group_kind": "final_verification",
+      "tokens": 4272,
+      "supervised_tokens": 54,
+      "loss": 0.02670135907828808,
+      "seconds": 4.103281773001072
+    },
+    {
+      "record": 433,
+      "update": 52,
+      "record_group_kind": "explicit_submission",
+      "tokens": 4168,
+      "supervised_tokens": 34,
+      "loss": 7.738863496342674e-05,
+      "seconds": 3.9709682379907463
+    },
+    {
+      "record": 434,
+      "update": 52,
+      "record_group_kind": "reference_edit",
+      "tokens": 3394,
+      "supervised_tokens": 187,
+      "loss": 0.08661900460720062,
+      "seconds": 3.1670072749984683
+    },
+    {
+      "record": 435,
+      "update": 52,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2283,
+      "supervised_tokens": 34,
+      "loss": 9.24556516110897e-05,
+      "seconds": 2.058886104001431
+    },
+    {
+      "record": 436,
+      "update": 52,
+      "record_group_kind": "reference_edit",
+      "tokens": 1621,
+      "supervised_tokens": 235,
+      "loss": 0.39185771346092224,
+      "seconds": 1.4299290109920548
+    }
+  ],
+  "updates": [
+    {
+      "step": 1,
+      "records": 8,
+      "grad_norm": 0.19150690734386444,
+      "learning_rate": 1e-05,
+      "seconds": 19.76381641899934
+    },
+    {
+      "step": 2,
+      "records": 8,
+      "grad_norm": 0.21963047981262207,
+      "learning_rate": 1e-05,
+      "seconds": 18.753352764993906
+    },
+    {
+      "step": 3,
+      "records": 9,
+      "grad_norm": 0.31703197956085205,
+      "learning_rate": 1e-05,
+      "seconds": 21.96705415600445
+    },
+    {
+      "step": 4,
+      "records": 8,
+      "grad_norm": 0.2573762536048889,
+      "learning_rate": 1e-05,
+      "seconds": 26.442910675992607
+    },
+    {
+      "step": 5,
+      "records": 9,
+      "grad_norm": 0.2395351678133011,
+      "learning_rate": 1e-05,
+      "seconds": 26.356764682001085
+    },
+    {
+      "step": 6,
+      "records": 8,
+      "grad_norm": 0.48710453510284424,
+      "learning_rate": 1e-05,
+      "seconds": 24.048560454000835
+    },
+    {
+      "step": 7,
+      "records": 9,
+      "grad_norm": 0.35841336846351624,
+      "learning_rate": 1e-05,
+      "seconds": 20.331998665002175
+    },
+    {
+      "step": 8,
+      "records": 8,
+      "grad_norm": 0.28083711862564087,
+      "learning_rate": 1e-05,
+      "seconds": 23.156769647001056
+    },
+    {
+      "step": 9,
+      "records": 9,
+      "grad_norm": 0.4642794728279114,
+      "learning_rate": 1e-05,
+      "seconds": 28.83132014599687
+    },
+    {
+      "step": 10,
+      "records": 8,
+      "grad_norm": 0.23818042874336243,
+      "learning_rate": 1e-05,
+      "seconds": 21.184728874999564
+    },
+    {
+      "step": 11,
+      "records": 9,
+      "grad_norm": 0.2539796531200409,
+      "learning_rate": 1e-05,
+      "seconds": 23.579889792992617
+    },
+    {
+      "step": 12,
+      "records": 8,
+      "grad_norm": 0.2254895716905594,
+      "learning_rate": 1e-05,
+      "seconds": 24.585561027997755
+    },
+    {
+      "step": 13,
+      "records": 9,
+      "grad_norm": 0.15884733200073242,
+      "learning_rate": 1e-05,
+      "seconds": 26.014673080004286
+    },
+    {
+      "step": 14,
+      "records": 8,
+      "grad_norm": 0.19636452198028564,
+      "learning_rate": 1e-05,
+      "seconds": 20.574950606009224
+    },
+    {
+      "step": 15,
+      "records": 9,
+      "grad_norm": 0.20521315932273865,
+      "learning_rate": 1e-05,
+      "seconds": 22.921977892998257
+    },
+    {
+      "step": 16,
+      "records": 8,
+      "grad_norm": 0.303560346364975,
+      "learning_rate": 1e-05,
+      "seconds": 21.36524241299776
+    },
+    {
+      "step": 17,
+      "records": 9,
+      "grad_norm": 0.2307814061641693,
+      "learning_rate": 1e-05,
+      "seconds": 20.3260453039984
+    },
+    {
+      "step": 18,
+      "records": 8,
+      "grad_norm": 0.29102692008018494,
+      "learning_rate": 1e-05,
+      "seconds": 20.72217632099637
+    },
+    {
+      "step": 19,
+      "records": 9,
+      "grad_norm": 0.24114926159381866,
+      "learning_rate": 1e-05,
+      "seconds": 24.73311065499729
+    },
+    {
+      "step": 20,
+      "records": 8,
+      "grad_norm": 0.7135569453239441,
+      "learning_rate": 1e-05,
+      "seconds": 23.70458229900396
+    },
+    {
+      "step": 21,
+      "records": 9,
+      "grad_norm": 0.2908615469932556,
+      "learning_rate": 1e-05,
+      "seconds": 16.728164512998774
+    },
+    {
+      "step": 22,
+      "records": 8,
+      "grad_norm": 0.2573823034763336,
+      "learning_rate": 1e-05,
+      "seconds": 17.10270464300993
+    },
+    {
+      "step": 23,
+      "records": 9,
+      "grad_norm": 0.33190011978149414,
+      "learning_rate": 1e-05,
+      "seconds": 22.905470564990537
+    },
+    {
+      "step": 24,
+      "records": 8,
+      "grad_norm": 0.22353258728981018,
+      "learning_rate": 1e-05,
+      "seconds": 24.15230119500484
+    },
+    {
+      "step": 25,
+      "records": 9,
+      "grad_norm": 0.218700110912323,
+      "learning_rate": 1e-05,
+      "seconds": 20.311820123009966
+    },
+    {
+      "step": 26,
+      "records": 8,
+      "grad_norm": 0.2175634503364563,
+      "learning_rate": 1e-05,
+      "seconds": 19.723729535005987
+    },
+    {
+      "step": 27,
+      "records": 8,
+      "grad_norm": 0.23283985257148743,
+      "learning_rate": 1e-05,
+      "seconds": 22.909823552996386
+    },
+    {
+      "step": 28,
+      "records": 9,
+      "grad_norm": 0.24346791207790375,
+      "learning_rate": 1e-05,
+      "seconds": 22.202142826994532
+    },
+    {
+      "step": 29,
+      "records": 8,
+      "grad_norm": 0.19210222363471985,
+      "learning_rate": 1e-05,
+      "seconds": 26.62465675799467
+    },
+    {
+      "step": 30,
+      "records": 9,
+      "grad_norm": 0.264042466878891,
+      "learning_rate": 1e-05,
+      "seconds": 22.32373404299142
+    },
+    {
+      "step": 31,
+      "records": 8,
+      "grad_norm": 0.21201641857624054,
+      "learning_rate": 1e-05,
+      "seconds": 17.82457192800939
+    },
+    {
+      "step": 32,
+      "records": 9,
+      "grad_norm": 0.14629024267196655,
+      "learning_rate": 1e-05,
+      "seconds": 22.332687451998936
+    },
+    {
+      "step": 33,
+      "records": 8,
+      "grad_norm": 0.23430125415325165,
+      "learning_rate": 1e-05,
+      "seconds": 21.403158886998426
+    },
+    {
+      "step": 34,
+      "records": 9,
+      "grad_norm": 0.29753175377845764,
+      "learning_rate": 1e-05,
+      "seconds": 20.792359897997812
+    },
+    {
+      "step": 35,
+      "records": 8,
+      "grad_norm": 0.25564882159233093,
+      "learning_rate": 1e-05,
+      "seconds": 17.479954162990907
+    },
+    {
+      "step": 36,
+      "records": 9,
+      "grad_norm": 0.3500637412071228,
+      "learning_rate": 1e-05,
+      "seconds": 23.670057751005515
+    },
+    {
+      "step": 37,
+      "records": 8,
+      "grad_norm": 0.3503320813179016,
+      "learning_rate": 1e-05,
+      "seconds": 17.079382989992155
+    },
+    {
+      "step": 38,
+      "records": 9,
+      "grad_norm": 0.1985575556755066,
+      "learning_rate": 1e-05,
+      "seconds": 28.53185087100428
+    },
+    {
+      "step": 39,
+      "records": 8,
+      "grad_norm": 0.4454178810119629,
+      "learning_rate": 1e-05,
+      "seconds": 21.11166723599308
+    },
+    {
+      "step": 40,
+      "records": 9,
+      "grad_norm": 0.3025559186935425,
+      "learning_rate": 1e-05,
+      "seconds": 26.371066854000674
+    },
+    {
+      "step": 41,
+      "records": 8,
+      "grad_norm": 0.1509924829006195,
+      "learning_rate": 1e-05,
+      "seconds": 24.510859531990718
+    },
+    {
+      "step": 42,
+      "records": 9,
+      "grad_norm": 0.22156067192554474,
+      "learning_rate": 1e-05,
+      "seconds": 26.397563485006685
+    },
+    {
+      "step": 43,
+      "records": 8,
+      "grad_norm": 0.20305953919887543,
+      "learning_rate": 1e-05,
+      "seconds": 21.77044140599901
+    },
+    {
+      "step": 44,
+      "records": 9,
+      "grad_norm": 0.2017912119626999,
+      "learning_rate": 1e-05,
+      "seconds": 20.833536075995653
+    },
+    {
+      "step": 45,
+      "records": 8,
+      "grad_norm": 0.3313068449497223,
+      "learning_rate": 1e-05,
+      "seconds": 27.564910194007098
+    },
+    {
+      "step": 46,
+      "records": 9,
+      "grad_norm": 0.2983696460723877,
+      "learning_rate": 1e-05,
+      "seconds": 20.22497722299886
+    },
+    {
+      "step": 47,
+      "records": 8,
+      "grad_norm": 0.23115862905979156,
+      "learning_rate": 1e-05,
+      "seconds": 21.160852061002515
+    },
+    {
+      "step": 48,
+      "records": 9,
+      "grad_norm": 0.2770236134529114,
+      "learning_rate": 1e-05,
+      "seconds": 23.48026871799084
+    },
+    {
+      "step": 49,
+      "records": 8,
+      "grad_norm": 0.27342742681503296,
+      "learning_rate": 1e-05,
+      "seconds": 24.87635002299794
+    },
+    {
+      "step": 50,
+      "records": 9,
+      "grad_norm": 0.26903948187828064,
+      "learning_rate": 1e-05,
+      "seconds": 25.60681409901008
+    },
+    {
+      "step": 51,
+      "records": 8,
+      "grad_norm": 0.22281256318092346,
+      "learning_rate": 1e-05,
+      "seconds": 22.846489471005043
+    },
+    {
+      "step": 52,
+      "records": 4,
+      "grad_norm": 0.2368023544549942,
+      "learning_rate": 1e-05,
+      "seconds": 10.739161061996128
+    }
+  ],
+  "hardware": {
+    "samples": 260,
+    "collector": {
+      "samples": 260,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "interval_seconds": 5,
+    "first_to_last_seconds": 1308.3119468688965,
+    "maximum_gap_seconds": 5.301615953445435,
+    "pipeline_seconds": 1308.8489685058594,
+    "first_sample_delay_seconds": 0.06318306922912598,
+    "last_sample_to_finish_seconds": 0.47383856773376465,
+    "temperature_c": {
+      "mean": 59.51538461538462,
+      "maximum": 70.0
+    },
+    "power_w": {
+      "mean": 488.91553846153846,
+      "maximum": 560.17
+    },
+    "utilization_percent": {
+      "mean": 87.01153846153846,
+      "maximum": 100.0
+    },
+    "memory_used_mib": {
+      "mean": 79340.45,
+      "maximum": 94753.0
+    },
+    "sampled_gpu_energy_kwh": 0.17817709257877032,
+    "energy_scope": "GPU-only sampled trapezoid estimate, includes loading; not wall electricity"
+  },
+  "weights_public": false,
+  "final_test_opened": false
+}
