@@ -1,0 +1,89 @@
+{
+  "development_tasks": 27,
+  "new_candidate_generations": 27,
+  "maximum_output_tokens": 512,
+  "calls_per_task": 1,
+  "retention_protocol_sha256": "8a7b461fc29db9c91caa76868aa89b6ed3a8351c0c1f18d448b2dfda39fa4046",
+  "independent_protocol_sha256": "f70c9ece660e6b4593b82cb1c3eede81ffe8532c2943e36f31773013ec48582d",
+  "training_integrity_sha256": "53ea21217cf0071ec3e1edb992f7208695c3352b4888040d183696ee1565f2a2",
+  "suites": {
+    "initial": {
+      "tasks": 6,
+      "models": {
+        "base": {
+          "passed": 6,
+          "budget_hits": 0
+        },
+        "060": {
+          "passed": 6,
+          "budget_hits": 0
+        },
+        "062": {
+          "passed": 6,
+          "budget_hits": 0
+        }
+      },
+      "against_base": {
+        "gains": 0,
+        "regressions": 0
+      },
+      "against_060": {
+        "gains": 0,
+        "regressions": 0
+      }
+    },
+    "composed": {
+      "tasks": 12,
+      "models": {
+        "base": {
+          "passed": 1,
+          "budget_hits": 10
+        },
+        "060": {
+          "passed": 1,
+          "budget_hits": 9
+        },
+        "062": {
+          "passed": 3,
+          "budget_hits": 4
+        }
+      },
+      "against_base": {
+        "gains": 2,
+        "regressions": 0
+      },
+      "against_060": {
+        "gains": 2,
+        "regressions": 0
+      }
+    },
+    "independent": {
+      "tasks": 9,
+      "models": {
+        "base": {
+          "passed": 7,
+          "budget_hits": 2
+        },
+        "060": {
+          "passed": 7,
+          "budget_hits": 0
+        },
+        "062": {
+          "passed": 6,
+          "budget_hits": 0
+        }
+      },
+      "against_base": {
+        "gains": 1,
+        "regressions": 2
+      },
+      "against_060": {
+        "gains": 1,
+        "regressions": 2
+      }
+    }
+  },
+  "final_test_accesses": 0,
+  "release_gate_evaluated": false,
+  "weights_public": false
+}
