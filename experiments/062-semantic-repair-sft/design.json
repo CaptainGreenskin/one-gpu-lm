@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "experiment": "062-semantic-repair-sft",
+  "parent_protocol_sha256": "24cc13f3434efdc1385a189abc864ec9123560f5c54c5d168f0a90f918572706",
+  "parent_selection": {
+    "records": 471,
+    "episodes": 141,
+    "input_tokens": 1233197,
+    "supervised_tokens": 98051,
+    "target_counts": {
+      "explicit_submission": 82,
+      "final_verification": 82,
+      "post_failure_edit": 22,
+      "reference_edit": 191,
+      "standalone_function_code": 59,
+      "partial_repair_regression": 35
+    },
+    "optimizer_updates": 52
+  },
+  "expected_selection": {
+    "records": 490,
+    "episodes": 160,
+    "input_tokens": 1248358,
+    "supervised_tokens": 102023,
+    "target_counts": {
+      "explicit_submission": 82,
+      "final_verification": 82,
+      "post_failure_edit": 22,
+      "reference_edit": 191,
+      "standalone_function_code": 78,
+      "partial_repair_regression": 35
+    },
+    "optimizer_updates": 52
+  },
+  "added": {
+    "records": 19,
+    "by_language": {
+      "python": 10,
+      "javascript": 4,
+      "cpp": 5
+    },
+    "by_defect": {
+      "equality": 6,
+      "inclusive_bound": 7,
+      "one_unit_offset": 2,
+      "author_boundary_defect": 4
+    },
+    "original_records": 4,
+    "assertions": 269,
+    "removed": {
+      "no_eligible_mutation": 10,
+      "no_partially_correct_mutation": 37
+    },
+    "input_tokens": 15161,
+    "supervised_tokens": 3972,
+    "max_supervised_tokens": 404
+  },
+  "target_cap": 448,
+  "function_bundle_sha256": "c2b784392fa0e32a176391a076ab0c4f07e82ff79c38e4737cde34e013dd7d17",
+  "function_admission_sha256": "98d0296c67e42adc7eed0cb1136e1abaeb4f55f432239514f31fd8328538e5c9",
+  "project_license": {
+    "commit": "2ed50e813cc7cbf464cb91af5c5d7fb6d28b121b",
+    "license": "MIT",
+    "sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+  },
+  "parent_source_notice_receipt_sha256": "231b742ec77a03128f2e25db138cfe601ffec513e3bcecb3eaab3e6cf03f2a21",
+  "diagnostic_commit": "2ed50e813cc7cbf464cb91af5c5d7fb6d28b121b",
+  "diagnostic_receipt_sha256": "18ea0067c5298e5cce870ddd7748c75db38154474342e2cce8b6b4cbfe5a516e",
+  "selection": "At most one verified partial semantic failure per training-only exercise. Its corrected source passes all native assertions.",
+  "initialize_from_same_pretrained_base": true,
+  "final_test_opened": false,
+  "weights_public": false
+}

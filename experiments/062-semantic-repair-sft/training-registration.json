@@ -1,0 +1,39 @@
+{
+  "protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+  "design_sha256": "61737e37866220520c7ae9564ccfe189bb7984ab90c2e3aaa39bbf39c37566cc",
+  "data_sha256": "a067db77f2741d2f7d7057e56ca668e6466ad097679b78166bf6691bb55ca32a",
+  "source_review_sha256": "c71a587800edbed871e2e9c8564d7d7113ec1c41e04a916127282dfaaf5c9445",
+  "schedule_sha256": "9d56f3b2f87bb5586447ab9e1b2daa9297d14fa3444ea2e7af2ae19dd3b062c2",
+  "order_sha256": "540e12a8fdd651e95a7739cff739d26085ffa4b9f6230fd3ada0800460e13020",
+  "selection": {
+    "records": 490,
+    "episodes": 160,
+    "input_tokens": 1248358,
+    "supervised_tokens": 102023,
+    "target_counts": {
+      "explicit_submission": 82,
+      "final_verification": 82,
+      "post_failure_edit": 22,
+      "reference_edit": 191,
+      "standalone_function_code": 78,
+      "partial_repair_regression": 35
+    },
+    "optimizer_updates": 52
+  },
+  "optimizer_updates": 0,
+  "final_test_opened": false,
+  "source_sha256": {
+    "experiments/062-semantic-repair-sft/train.py": "9ee0056035845d14bba7f63c55b8392239d278370ed6000ef25382d592665cd1",
+    "experiments/062-semantic-repair-sft/design.json": "61737e37866220520c7ae9564ccfe189bb7984ab90c2e3aaa39bbf39c37566cc",
+    "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+    "one_gpu_lm/verified/continuation_training.py": "b34a355431736a7d8ae8a9c7026239bf8f8d9e17d16708e77f3175d2d45db641",
+    "one_gpu_lm/verified/runtime_identity.py": "d98fa228a30a3f7dc013297f8a5610f39d7212396c2c46bc8a3e63230786e3e7",
+    "one_gpu_lm/verified/candidate_data.py": "ddc3a847412025b563e82ac3c1da586bfc24ad805f51e450d3b23bd5cc59a60a",
+    "one_gpu_lm/common/training_encoding.py": "d1b73171f7d6edfbbea5188c71a4d5bf6ada1807c1a5cda11a3fd96ca9c88113",
+    "one_gpu_lm/models/hf_runtime.py": "c31d5eefd387ecef625519890640dc8de08f680981cfb39a6b08ea2829226513",
+    "one_gpu_lm/models/verify.py": "2c315eff6671a8f1eccbafbcfb14eba3c53826bbda817deaceb5342ddfb5be43",
+    "one_gpu_lm/models/adapter_bundle.py": "816511118bd481cc2c3edd1881497d2a9f8baee6a6c2085322d8b3bee28c93e8",
+    "one_gpu_lm/models/release_lineage.py": "58d3d170660bd7aa243d15639f8a1f0dc96410a160457459ae2c9b6de2712301",
+    "one_gpu_lm/common/telemetry.py": "478bb86a863b24b0a2742c5722fbad900ca046e7ea6713a27c5f46c30b56b450"
+  }
+}
