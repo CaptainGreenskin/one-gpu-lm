@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "pairs": 19,
+  "physical_scores": 228,
+  "conditions": {
+    "standalone": {
+      "models": {
+        "base": {
+          "positive_margins": 19,
+          "median_margin": 8.828231811523438
+        },
+        "060": {
+          "positive_margins": 19,
+          "median_margin": 7.99365234375
+        },
+        "062": {
+          "positive_margins": 19,
+          "median_margin": 8.563980102539062
+        }
+      },
+      "median_delta_062_vs_060": 0.03737640380859375,
+      "pairs_improved": 11,
+      "pairs_declined": 8
+    },
+    "repair": {
+      "models": {
+        "base": {
+          "positive_margins": 15,
+          "median_margin": 5.313632011413574
+        },
+        "060": {
+          "positive_margins": 15,
+          "median_margin": 3.2022581100463867
+        },
+        "062": {
+          "positive_margins": 15,
+          "median_margin": 3.1973822116851807
+        }
+      },
+      "median_delta_062_vs_060": -0.1677541732788086,
+      "pairs_improved": 3,
+      "pairs_declined": 16
+    }
+  },
+  "repair_improvement_but_standalone_decline": 0,
+  "pipeline_seconds": 196.0082080810098,
+  "peak_allocated_bytes": 56217255424,
+  "design_sha256": "2255d8307869c55d71a4ed2cc955fceba4e14de7207b50f12973a81bb8bf18ef",
+  "registration_commit": "475d4f8b7937501a6db9aa56159cff587986290a",
+  "model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
