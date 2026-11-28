@@ -8,4 +8,6 @@
 
 [训练设计](design.json) · [训练登记](training-registration.json) · [训练曲线与硬件指标](results/2026-11-29-training) · [函数开发对照](results/2026-11-29-function-retention)
 
+用原断言复判了 39 条输出被截断且代码围栏未闭合的回答，抽取围栏后的原文后仍无新增通过。[截断输出复判](results/2026-11-29-fence-diagnostic)
+
 原提示和评测预算沿用既定流程。正式仓库对照的配对预算与通过门槛已登记，最终测试保持封存。[仓库开发对照设计](development-design.json) · [仓库开发登记](development-registration.json)

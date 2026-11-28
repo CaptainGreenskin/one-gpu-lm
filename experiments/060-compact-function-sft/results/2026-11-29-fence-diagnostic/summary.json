@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "phase": "development_diagnostic",
+  "source_report_commit": "1203ee64402c9cacb3f39dd13efa2623909d565a",
+  "source_fixture_tasks": 12,
+  "max_output_tokens": 512,
+  "selection": "Failed at cap with a single open code fence in the archived original-prompt runs",
+  "extraction": "Take the archived text after its unique opening fence. Trim surrounding whitespace.",
+  "scorer": "Original isolated full assertions on the same task",
+  "arms": {
+    "base": {
+      "open_at_limit": 10,
+      "checked_single_opening": 10,
+      "recovered_passes": 0,
+      "remaining_failures": {
+        "runtime_error": 6,
+        "compile_error": 4
+      }
+    },
+    "058": {
+      "open_at_limit": 10,
+      "checked_single_opening": 10,
+      "recovered_passes": 0,
+      "remaining_failures": {
+        "runtime_error": 5,
+        "wrong_answer": 1,
+        "compile_error": 4
+      }
+    },
+    "059": {
+      "open_at_limit": 10,
+      "checked_single_opening": 10,
+      "recovered_passes": 0,
+      "remaining_failures": {
+        "runtime_error": 6,
+        "compile_error": 4
+      }
+    },
+    "060": {
+      "open_at_limit": 9,
+      "checked_single_opening": 9,
+      "recovered_passes": 0,
+      "remaining_failures": {
+        "wrong_answer": 1,
+        "runtime_error": 4,
+        "compile_error": 4
+      }
+    }
+  },
+  "candidate_responses_restested": 39,
+  "recovered_passes": 0,
+  "audit_receipt_sha256": "f147e225b5b29fe4a8bfadc33b1c254297d04f0a01523cc56825ba325c5ae72c",
+  "new_generations": 0,
+  "final_test_accesses": 0
+}
