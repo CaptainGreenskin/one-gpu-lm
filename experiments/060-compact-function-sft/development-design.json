@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "experiment": "060-compact-function-sft",
+  "development": {
+    "task_count": 60,
+    "language_counts": {
+      "python": 30,
+      "javascript": 30
+    },
+    "repetitions": 3,
+    "rollout_count": 360,
+    "block_size": 10,
+    "selected_opening": "original",
+    "evaluation_budget": {
+      "max_model_calls": 12,
+      "max_generated_tokens_per_call": 512,
+      "max_total_generated_tokens": 6144,
+      "max_input_tokens": 8192,
+      "max_task_seconds": 600,
+      "max_tool_seconds": 60,
+      "max_tool_output_chars": 2400
+    },
+    "gate": {
+      "minimum_gain_pp": 10,
+      "maximum_family_drop_pp": 10,
+      "require_positive_95_percent_lower_bound": true,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 39039,
+      "complete_audited_repetitions_required": true
+    }
+  },
+  "source_scope": "Reuse the frozen 058 repository development panel. The 060 training source families remain disjoint. No final-evaluation task or scorer is admitted to development.",
+  "comparison": "Run the pinned base and the 060 adapter on the same openings, budgets, isolated runtimes and graders using the existing six-family development gate.",
+  "secondary_trace_counts": [
+    "Correct and submitted single-file repairs",
+    "Correct and submitted necessary multifile repairs",
+    "Base passes with adapter regressions",
+    "Rollouts with no source edit",
+    "Correct rollouts without explicit submission"
+  ],
+  "base_and_candidate_use_same_opening_and_tool_pipeline": true,
+  "final_test_opened": false,
+  "weights_public": false
+}
