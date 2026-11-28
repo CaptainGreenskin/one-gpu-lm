@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "experiment": "061-function-response-format",
+  "phase": "development_diagnostic",
+  "task_counts": {"python": 3, "javascript": 3, "cpp": 3},
+  "weights": ["pinned 27B base", "060 LoRA"],
+  "conditions": {
+    "original": "",
+    "code_only": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests."
+  },
+  "decode": "greedy",
+  "calls_per_task_in_each_condition": 1,
+  "max_input_tokens": 8192,
+  "max_new_tokens": 512,
+  "success": "All isolated execution assertions passed",
+  "report": ["paired new passes and regressions", "output limit hits", "total generated tokens"],
+  "original_condition_protocol_sha256": "944a6a023afa6ec0e6f3dbb1367beb2118c1d19344557f0121af614d7dded085",
+  "code_only_condition_protocol_sha256": "8677505472d07436468cef6ecdb0ad1948d951f98ed8f930b462a23a7adbdcde",
+  "final_test_opened": false,
+  "weights_public": false
+}
