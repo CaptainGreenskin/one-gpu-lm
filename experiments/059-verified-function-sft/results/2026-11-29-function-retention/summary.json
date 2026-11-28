@@ -1,0 +1,83 @@
+{
+  "comparison": "development",
+  "new_generations": 18,
+  "verified_archived_control_requests": 36,
+  "suites": {
+    "initial": {
+      "tasks": 6,
+      "059": {
+        "passed": 6,
+        "budget_hits": 0,
+        "failed_reasons": {}
+      },
+      "base": {
+        "passed": 6,
+        "budget_hits": 0,
+        "059_only": 0,
+        "control_only": 0
+      },
+      "058": {
+        "passed": 6,
+        "budget_hits": 0,
+        "059_only": 0,
+        "control_only": 0
+      }
+    },
+    "composed": {
+      "tasks": 12,
+      "059": {
+        "passed": 1,
+        "budget_hits": 10,
+        "failed_reasons": {
+          "runtime_error": 6,
+          "wrong_answer": 1,
+          "compile_error": 4
+        }
+      },
+      "base": {
+        "passed": 1,
+        "budget_hits": 10,
+        "059_only": 0,
+        "control_only": 0
+      },
+      "058": {
+        "passed": 1,
+        "budget_hits": 10,
+        "059_only": 0,
+        "control_only": 0
+      }
+    }
+  },
+  "final_test_accesses": 0,
+  "weights_public": false,
+  "protocol_sha256": "ec0ce51c50b0b83d6a56a16727905bc66966b05454530b6fd1d3748c322ff25b",
+  "training_integrity_sha256": "f421658d397f931913ec8f0e0ddbe713eb6a3656cb50ad65193e19a08a783b87",
+  "result_sha256": "5a13b29472ad6e819097f6a6d0785ab7981f1b86f931561b05c63fc57b3055bb",
+  "output_token_budget": 512,
+  "calls_per_task": 1,
+  "code_block_start": {
+    "base": {
+      "tasks": 12,
+      "budget_hits": 10,
+      "open_fences_at_cap": 10,
+      "median_tokens_through_opening_fence": 3.0,
+      "output_tokens": 5947
+    },
+    "058": {
+      "tasks": 12,
+      "budget_hits": 10,
+      "open_fences_at_cap": 10,
+      "median_tokens_through_opening_fence": 3.0,
+      "output_tokens": 5951
+    },
+    "059": {
+      "tasks": 12,
+      "budget_hits": 10,
+      "open_fences_at_cap": 10,
+      "median_tokens_through_opening_fence": 3.0,
+      "output_tokens": 5910
+    }
+  },
+  "code_block_start_audit_sha256": "43425a82f456b1f52fc6dd94ec1c5910f2ec3605d5f88d01437129f83512b343",
+  "release_gate_evaluated": false
+}
