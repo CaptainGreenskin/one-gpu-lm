@@ -1,0 +1,38 @@
+{
+  "protocol_sha256": "24cc13f3434efdc1385a189abc864ec9123560f5c54c5d168f0a90f918572706",
+  "design_sha256": "2cc021cbb7987cc2d5df071c569d64fe06ddfc53d01aa88e6265bce44993886f",
+  "data_sha256": "ad86836dd23ed56c968d8c80397459d536363ae8e0381c8b02a4d24a625a5efc",
+  "source_review_sha256": "7ca89a69da8032e4e4b34aa5bd619135e804a452a365f9834245c836bc6b019b",
+  "schedule_sha256": "4f7e015c2fec909d41a627537e8e0d0b67b03f2e8beaa4e72c6bb9fc3b1c890c",
+  "order_sha256": "2840e04f3064e65a8d76978e9892ba0ad6fb285dd2893a34e1507b5df4bfdb09",
+  "selection": {
+    "records": 471,
+    "episodes": 141,
+    "input_tokens": 1233197,
+    "supervised_tokens": 98051,
+    "target_counts": {
+      "explicit_submission": 82,
+      "final_verification": 82,
+      "post_failure_edit": 22,
+      "reference_edit": 191,
+      "standalone_function_code": 59,
+      "partial_repair_regression": 35
+    },
+    "optimizer_updates": 52
+  },
+  "optimizer_updates": 0,
+  "final_test_opened": false,
+  "source_sha256": {
+    "experiments/060-compact-function-sft/train.py": "41e92349b195d9742306ef146a7cce48d8b7b153a9ddf4804c8050e721a009f8",
+    "experiments/060-compact-function-sft/design.json": "2cc021cbb7987cc2d5df071c569d64fe06ddfc53d01aa88e6265bce44993886f",
+    "one_gpu_lm/verified/continuation_training.py": "b34a355431736a7d8ae8a9c7026239bf8f8d9e17d16708e77f3175d2d45db641",
+    "one_gpu_lm/verified/runtime_identity.py": "d98fa228a30a3f7dc013297f8a5610f39d7212396c2c46bc8a3e63230786e3e7",
+    "one_gpu_lm/verified/candidate_data.py": "ddc3a847412025b563e82ac3c1da586bfc24ad805f51e450d3b23bd5cc59a60a",
+    "one_gpu_lm/common/training_encoding.py": "d1b73171f7d6edfbbea5188c71a4d5bf6ada1807c1a5cda11a3fd96ca9c88113",
+    "one_gpu_lm/models/hf_runtime.py": "c31d5eefd387ecef625519890640dc8de08f680981cfb39a6b08ea2829226513",
+    "one_gpu_lm/models/verify.py": "2c315eff6671a8f1eccbafbcfb14eba3c53826bbda817deaceb5342ddfb5be43",
+    "one_gpu_lm/models/adapter_bundle.py": "816511118bd481cc2c3edd1881497d2a9f8baee6a6c2085322d8b3bee28c93e8",
+    "one_gpu_lm/models/release_lineage.py": "58d3d170660bd7aa243d15639f8a1f0dc96410a160457459ae2c9b6de2712301",
+    "one_gpu_lm/common/telemetry.py": "478bb86a863b24b0a2742c5722fbad900ca046e7ea6713a27c5f46c30b56b450"
+  }
+}
