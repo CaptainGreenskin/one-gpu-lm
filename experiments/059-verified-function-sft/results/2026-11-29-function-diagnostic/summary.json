@@ -1,0 +1,117 @@
+{
+  "stage": "development_diagnostic",
+  "fixture_tasks": 12,
+  "calls_per_task_per_arm": 1,
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "references_validated": 62,
+  "paired_model_generations": 48,
+  "original": {
+    "tasks": 12,
+    "model_generations": 24,
+    "functions_passed": {
+      "base": 1,
+      "candidate": 1
+    },
+    "candidate_only_passes": 0,
+    "base_only_passes": 0,
+    "failure_reasons": {
+      "base": {
+        "runtime_error": 6,
+        "wrong_answer": 1,
+        "compile_error": 4
+      },
+      "candidate": {
+        "runtime_error": 6,
+        "wrong_answer": 1,
+        "compile_error": 4
+      }
+    },
+    "generation_limit_hits": {
+      "base": 10,
+      "candidate": 10
+    },
+    "final_test_accesses": 0
+  },
+  "code_only": {
+    "tasks": 12,
+    "model_generations": 24,
+    "functions_passed": {
+      "base": 4,
+      "candidate": 4
+    },
+    "candidate_only_passes": 0,
+    "base_only_passes": 0,
+    "failure_reasons": {
+      "base": {
+        "runtime_error": 5,
+        "wrong_answer": 2,
+        "compile_error": 1
+      },
+      "candidate": {
+        "runtime_error": 5,
+        "wrong_answer": 2,
+        "compile_error": 1
+      }
+    },
+    "generation_limit_hits": {
+      "base": 5,
+      "candidate": 5
+    },
+    "final_test_accesses": 0,
+    "effect_of_code_only": {
+      "base": {
+        "original_passed": 1,
+        "code_only_passed": 4,
+        "improved": 3,
+        "regressed": 0,
+        "original_budget_hits": 10,
+        "code_only_budget_hits": 5,
+        "original_output_tokens": 5947,
+        "code_only_output_tokens": 5004
+      },
+      "candidate": {
+        "original_passed": 1,
+        "code_only_passed": 4,
+        "improved": 3,
+        "regressed": 0,
+        "original_budget_hits": 10,
+        "code_only_budget_hits": 5,
+        "original_output_tokens": 5951,
+        "code_only_output_tokens": 4877
+      }
+    }
+  },
+  "original_truncation_audit": {
+    "base": {
+      "requests": 12,
+      "passed": 1,
+      "below_cap_failed": 1,
+      "generation_limit": 10,
+      "failed_at_generation_limit": 10,
+      "limit_open_code_fence": 10,
+      "limit_code_started": 10
+    },
+    "candidate": {
+      "requests": 12,
+      "passed": 1,
+      "below_cap_failed": 1,
+      "generation_limit": 10,
+      "failed_at_generation_limit": 10,
+      "limit_open_code_fence": 10,
+      "limit_code_started": 10
+    }
+  },
+  "fixture_tasks_by_language": {
+    "python": 4,
+    "javascript": 4,
+    "cpp": 4
+  },
+  "evaluation_dataset_sha256": "236e49a3833bd9f983085609a47f640bb7dffe529e29554633bf2424abdf1f5f",
+  "original_status_sha256": "0bf766841f2a33230ac4b648b1e5bf26990e5f1f92ae1110f72439a3511008b8",
+  "code_only_status_sha256": "e909e010e9497ee8d479231a76745fe7b9e36897b4cdb37dd96929ff95bf01ab",
+  "original_budget_audit_sha256": "c8aafd1938b875600d5b135df78a32acb5b22e4aff4a2f68991043dc97249853",
+  "release_gate_evaluated": false,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
