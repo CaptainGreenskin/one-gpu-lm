@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "models": [
+    "base",
+    "060",
+    "062"
+  ],
+  "context_conditions": [
+    "standalone",
+    "repair"
+  ],
+  "pairs": 19,
+  "by_language": {
+    "python": 10,
+    "javascript": 4,
+    "cpp": 5
+  },
+  "validated_assertions_per_arm": 269,
+  "input_pairs_sha256": "7ff3c28ed0ede1606e49d48010465c7928d62d5ea404a976ea6a20642305ccf5",
+  "cpu_admission_sha256": "2d8461021782b4f21009090be0c7acc843b14d47c0a6981dd3d2b2a4015299e9",
+  "candidate_adapter_sha256": {
+    "060": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "a3367b2913661dac650416cdefefc177c73d5dbf6d4a8b366648733db4bc8ab5"
+    },
+    "062": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "a5ec7cab8bf6208ba60a93aad235e24e0198704cc89ccbcbef1ec7ac521c328e"
+    }
+  },
+  "training_integrity_sha256": {
+    "060": "3d58f93f4125a4dbab15aa245cc46f2f76f05505129e327e101c76fbc104dbde",
+    "062": "53ea21217cf0071ec3e1edb992f7208695c3352b4888040d183696ee1565f2a2"
+  },
+  "method": "Whole-answer chosen minus rejected log probability on the identical prompt. Include EOS.",
+  "pairwise_outcome_fields": [
+    "positive_margins",
+    "median_margin",
+    "same_pair_delta_vs_060"
+  ],
+  "comparison_tolerance_nats": 0.001,
+  "bounded_output_tokens": 512,
+  "report_scope": "Training-only diagnostic. No generation, updates, development score or final scoring.",
+  "model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
