@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "phase": "development_diagnostic",
+  "tasks": 9,
+  "generations": 36,
+  "max_output_tokens": 512,
+  "original": {
+    "tasks": 9,
+    "model_generations": 18,
+    "functions_passed": {
+      "base": 7,
+      "candidate": 7
+    },
+    "candidate_only_passes": 0,
+    "base_only_passes": 0,
+    "failure_reasons": {
+      "base": {
+        "runtime_error": 2
+      },
+      "candidate": {
+        "runtime_error": 1,
+        "wrong_answer": 1
+      }
+    },
+    "generation_limit_hits": {
+      "base": 2,
+      "candidate": 0
+    },
+    "final_test_accesses": 0
+  },
+  "code_only": {
+    "tasks": 9,
+    "model_generations": 18,
+    "functions_passed": {
+      "base": 7,
+      "candidate": 7
+    },
+    "candidate_only_passes": 1,
+    "base_only_passes": 1,
+    "failure_reasons": {
+      "base": {
+        "runtime_error": 2
+      },
+      "candidate": {
+        "wrong_answer": 2
+      }
+    },
+    "generation_limit_hits": {
+      "base": 1,
+      "candidate": 0
+    },
+    "final_test_accesses": 0
+  },
+  "paired_format_effect": {
+    "base": {
+      "original_passed": 7,
+      "code_only_passed": 7,
+      "new_passes": 1,
+      "regressions": 1,
+      "original_budget_hits": 2,
+      "code_only_budget_hits": 1,
+      "original_output_tokens": 3533,
+      "code_only_output_tokens": 2776
+    },
+    "candidate": {
+      "original_passed": 7,
+      "code_only_passed": 7,
+      "new_passes": 1,
+      "regressions": 1,
+      "original_budget_hits": 0,
+      "code_only_budget_hits": 0,
+      "original_output_tokens": 3164,
+      "code_only_output_tokens": 2523
+    }
+  },
+  "original_protocol_sha256": "944a6a023afa6ec0e6f3dbb1367beb2118c1d19344557f0121af614d7dded085",
+  "code_only_protocol_sha256": "8677505472d07436468cef6ecdb0ad1948d951f98ed8f930b462a23a7adbdcde",
+  "training_integrity_sha256": "3d58f93f4125a4dbab15aa245cc46f2f76f05505129e327e101c76fbc104dbde",
+  "audit_sha256": {
+    "original": "53fd80482b710bf4b92bac08ee73a170d324ab422f116e16a0cdb59eea54a47f",
+    "code_only": "bbaf5305dd3d7ad3c96f605330bd1d67dc5b97295027941ed3ae65725faefb6d"
+  },
+  "release_gate_evaluated": false,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
