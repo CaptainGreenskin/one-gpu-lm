@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_experiment": "062",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "a5ec7cab8bf6208ba60a93aad235e24e0198704cc89ccbcbef1ec7ac521c328e"
+  },
+  "training_integrity_sha256": "53ea21217cf0071ec3e1edb992f7208695c3352b4888040d183696ee1565f2a2",
+  "training_functions": 63,
+  "languages": {
+    "python": 29,
+    "javascript": 16,
+    "cpp": 18
+  },
+  "native_assertions": 738,
+  "input_sha256": "3bd298c5a49620221d280d7553bb14124bc23a37ebfe0d32b9eb84bbaf47b127",
+  "cpu_admission_sha256": "ac69e14c610fa44086511bd808ec108b5ef6c61c2196e679dc7cf600d0c26911",
+  "source_diagnostic_commit": "59e35c47617f7df365164e8b9fbce1d93cf6604c",
+  "sample_calls_per_task": 1,
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "decode": "greedy",
+  "maximum_pipeline_seconds": 7200,
+  "generation_timeout_seconds": 180,
+  "late_receipt_seconds": 180,
+  "admissible_negative": "Complete parsed implementation, below generation limit, executes native assertions, at least one pass and at least one wrong answer.",
+  "development_and_final_inputs_excluded": true,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
