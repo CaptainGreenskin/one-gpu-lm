@@ -1,0 +1,163 @@
+{
+  "protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "metrics": {
+    "stage": "completed",
+    "complete": true,
+    "optimizer_steps": 3,
+    "action_records_consumed": 9,
+    "started_epoch": 1795913158.683645,
+    "protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+    "profile_sha256": "ac89c9d5333237a72bb88c9899149e3f58f14bc1d0726d7966409238371c1443",
+    "data_sha256": "70f7e8737e1a40c650ccaf5222744a52c76d08be8efca6bb21890be08dab3541",
+    "development_scores": 0,
+    "final_test_opened": false,
+    "weights_public": false,
+    "trainable_parameters": 58363904,
+    "all_selected_records_consumed": true,
+    "frozen_gradients_absent": true,
+    "adapter_changed": true,
+    "peak_allocated_bytes": 57533021696,
+    "peak_reserved_bytes": 58474889216,
+    "saved_reload_greedy_ids_equal": true,
+    "reload_probe_ids_sha256": "a9c6067659525cb90d53b374a6e1f63fa769305adc5dc08962983721076d5010",
+    "telemetry": {
+      "samples": 35,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "finished_epoch": 1795913331.8749464,
+    "frozen_files_unchanged": true
+  },
+  "records": [
+    {
+      "slot": 1,
+      "language": "cpp",
+      "update": 1,
+      "loss": 0.6931471824645996,
+      "policy_margin": -43.54547119140625,
+      "reference_margin": -43.54547119140625
+    },
+    {
+      "slot": 2,
+      "language": "cpp",
+      "update": 1,
+      "loss": 0.6931471824645996,
+      "policy_margin": -8.007942199707031,
+      "reference_margin": -8.007942199707031
+    },
+    {
+      "slot": 3,
+      "language": "python",
+      "update": 1,
+      "loss": 0.6931471824645996,
+      "policy_margin": -29.626930236816406,
+      "reference_margin": -29.626930236816406
+    },
+    {
+      "slot": 4,
+      "language": "cpp",
+      "update": 2,
+      "loss": 0.6580349206924438,
+      "policy_margin": -30.623043060302734,
+      "reference_margin": -31.33806610107422
+    },
+    {
+      "slot": 5,
+      "language": "python",
+      "update": 2,
+      "loss": 0.6731751561164856,
+      "policy_margin": -41.41471481323242,
+      "reference_margin": -41.8182258605957
+    },
+    {
+      "slot": 6,
+      "language": "cpp",
+      "update": 2,
+      "loss": 0.6757992506027222,
+      "policy_margin": -138.0221710205078,
+      "reference_margin": -138.3721923828125
+    },
+    {
+      "slot": 7,
+      "language": "javascript",
+      "update": 3,
+      "loss": 0.5944773554801941,
+      "policy_margin": -21.775131225585938,
+      "reference_margin": -23.856651306152344
+    },
+    {
+      "slot": 8,
+      "language": "cpp",
+      "update": 3,
+      "loss": 0.5284150242805481,
+      "policy_margin": -20.280017852783203,
+      "reference_margin": -23.900602340698242
+    },
+    {
+      "slot": 9,
+      "language": "python",
+      "update": 3,
+      "loss": 0.6125672459602356,
+      "policy_margin": -91.24385070800781,
+      "reference_margin": -92.92611694335938
+    }
+  ],
+  "updates": [
+    {
+      "step": 1,
+      "records": 3,
+      "grad_norm": 6.622170448303223,
+      "learning_rate": 1e-05,
+      "seconds": 7.644374505995074
+    },
+    {
+      "step": 2,
+      "records": 3,
+      "grad_norm": 7.46594762802124,
+      "learning_rate": 1e-05,
+      "seconds": 7.069625272008125
+    },
+    {
+      "step": 3,
+      "records": 3,
+      "grad_norm": 6.174283981323242,
+      "learning_rate": 1e-05,
+      "seconds": 7.094643406991963
+    }
+  ],
+  "hardware": {
+    "samples": 35,
+    "collector": {
+      "samples": 35,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "interval_seconds": 5,
+    "first_to_last_seconds": 171.97479510307312,
+    "maximum_gap_seconds": 5.239114046096802,
+    "pipeline_seconds": 173.1913013458252,
+    "first_sample_delay_seconds": 0.050932884216308594,
+    "last_sample_to_finish_seconds": 1.1655733585357666,
+    "temperature_c": {
+      "mean": 18.685714285714287,
+      "maximum": 36.0
+    },
+    "power_w": {
+      "mean": 79.28514285714286,
+      "maximum": 367.76
+    },
+    "utilization_percent": {
+      "mean": 10.428571428571429,
+      "maximum": 67.0
+    },
+    "memory_used_mib": {
+      "mean": 29320.85714285714,
+      "maximum": 56485.0
+    },
+    "sampled_gpu_energy_kwh": 0.003756427334538765,
+    "energy_scope": "GPU-only sampled trapezoid estimate, includes loading; not wall electricity"
+  },
+  "weights_public": false,
+  "final_test_opened": false
+}
