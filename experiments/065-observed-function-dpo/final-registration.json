@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "experiment": "065-observed-function-dpo",
+  "stage_at_registration": "development_running_before_final_scoring",
+  "development_registration_commit": "901c88f2dcf8fbb1e7573eb51fe76c1fadc92bcd",
+  "development_protocol_sha256": "7d1ecc8d9bd050c1f5857cec27a40caf2b8d08e071deef8ca212c87e3602b69e",
+  "original_release_protocol": {
+    "path": "experiments/022-action-repair/protocol.json",
+    "sha256": "9ddf583f54d7b75e977a13b11c1bb87481449118f57387d8c0b410bc9abd74a4"
+  },
+  "final_protocol_sha256": "c07745f7e57ee41e0212f15a0bc0466f9961ccf6e5d1c4458ca61697cfd0c1ad",
+  "sealed_holdout_inventory_sha256": "951721ba7ec592f692fb43e9699e70894c66b6354007911e4a3a26ee61edae27",
+  "development_gate": {
+    "minimum_gain_pp": 10,
+    "maximum_family_drop_pp": 10,
+    "require_positive_95_percent_lower_bound": true,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 39039,
+    "complete_audited_repetitions_required": true
+  },
+  "arms": [
+    "base",
+    "candidate"
+  ],
+  "cohorts": {
+    "fresh": 24,
+    "historical": 48,
+    "functions": 9
+  },
+  "separate_repository_families": 12,
+  "unique_native_repository_tests": 72,
+  "function_tasks_by_language": {
+    "python": 3,
+    "javascript": 3,
+    "cpp": 3
+  },
+  "per_repository_task_budget": {
+    "max_model_calls": 12,
+    "max_generated_tokens_per_call": 512,
+    "max_total_generated_tokens": 6144,
+    "max_input_tokens": 8192,
+    "max_task_seconds": 900,
+    "max_tool_seconds": 60,
+    "max_tool_output_chars": 2400
+  },
+  "pipeline_limit_seconds": 43200,
+  "release_gate": {
+    "minimum_net_fresh_gain": 3,
+    "maximum_regressed_fresh_tasks": 0,
+    "maximum_regressed_historical_tasks": 0,
+    "legacy_passes_required": 9,
+    "all_72_final_task_pairs_complete": true,
+    "native_format_failure_rate_not_higher": true,
+    "all_execution_audits_pass": true,
+    "save_reload_greedy_match": true,
+    "rights_and_secret_scan_pass": true,
+    "single_training_seed_and_repository_cluster_limits_disclosed": true
+  },
+  "release_artifact": "unmerged PEFT LoRA for the pinned base revision",
+  "final_model_generations_at_registration": 0,
+  "final_test_opened_at_registration": false
+}
