@@ -1,6 +1,8 @@
 # 27B 编码模型发布目标
 
-**当前状态 · 058 达到开发门槛，最终验收未达标。** 新留出净增三道，其中一道退步。九道函数检查中两组均通过七道。058 权重保持私有。 [058 开发曲线与结果](../experiments/058-read-history-replay/results/2026-11-28-development/) · [058 最终曲线与结果](../experiments/058-read-history-replay/results/2026-11-28-final/)
+**2026-11-29 · 065 正在进行仓库开发对照。** 在已完成的 27 道函数开发题上，底座通过 14 道，065 通过 16 道，新增通过 3 道、退步 1 道。其中另行留出的 9 道开发题两组各通过 7 道。仓库修复能力单独评估，底座和 065 在 6 个仓库的 60 道题上各跑三轮，共 180 组配对。[函数配对结果与曲线](../experiments/065-observed-function-dpo/results/2026-11-29-function-development/) · [仓库开发对照登记](../experiments/065-observed-function-dpo/development-registration.json)
+
+最近一次完成最终验收的候选是 058。它在 24 道新留出题上净增 3 道，其中 1 道退步。9 道函数回归中两组各通过 7 道，058 的权重保持私有。065 使用另行封存的 12 个仓库家族和 9 道函数题，开发达标后才启动最终评分。[058 最终结果](../experiments/058-read-history-replay/results/2026-11-28-final/) · [065 封存清单校验值与发布门槛](../experiments/065-observed-function-dpo/final-registration.json)
 
 首个发布物是通过验收的 27B 编码 LoRA，发布到 ModelScope 国际站的 CaptainGreenskin 账号。认证、发布与公开下载均使用该账号所在站点。代码、评测协议、匿名曲线和复现入口保存在 `one-gpu-lm`。模型卡固定底座及 adapter 的版本、许可、依赖和加载命令。合并权重另经导出与加载验证。[ModelScope 发布账号](https://www.modelscope.ai/profile/CaptainGreenskin) · [官方站点说明](https://www.modelscope.cn/skills/modelscope/ms-hub)
 
@@ -51,7 +53,7 @@
 
 058 给 79 条训练修复加入实际执行的两次只读查阅，继续使用同一 27B 底座与 412 个监督动作。52 次更新和保存重载检查通过，新的适配器已独立恢复。 [058 训练、试点和冻结记录](../experiments/058-read-history-replay/)
 
-最终验收从 [022 的公开任务清单](../experiments/022-action-repair/results/2026-11-12/task-inventory.json)绑定两组任务身份。新留出包含四个仓库家族，与 039 已核对的训练及开发来源无重叠。封存文件完整性以原协议哈希为准。[晋级检查](../experiments/039-release-development/promotion.py)重算 039 的开发门槛，并核对入选适配器和封存清单的身份。
+039 的最终验收方案使用 022 登记的两组任务身份。当时的新留出包含四个仓库家族，与 039 已核对的训练及开发来源无重叠。晋级检查重算该轮的开发门槛，并核对适配器和封存清单的校验值。[022 任务清单](../experiments/022-action-repair/results/2026-11-12/task-inventory.json) · [039 晋级检查](../experiments/039-release-development/promotion.py)
 
 [发布打包入口](../experiments/039-release-development/release_package.py)重算已经回放审计的最终配对分数，核对同一适配器的分发审查、许可原文和两次独立重载。全部门槛通过后，才在新目录生成 `payload/` 和 `release-evidence.json`。前者包含两份适配器文件、带聚合结果和加载示例的模型卡，以及核验过的许可材料。后者保留在本地，记录逐文件大小与 SHA-256。发布后用实际 ModelScope 提交号补全下载校验回执。
 
