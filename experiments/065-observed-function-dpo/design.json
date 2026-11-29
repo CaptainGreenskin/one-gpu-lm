@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "experiment": "065-observed-function-dpo",
+  "pair_freeze": {
+    "phase": "frozen_training_only_pairs",
+    "pairs": 9,
+    "rows_sha256": "70f7e8737e1a40c650ccaf5222744a52c76d08be8efca6bb21890be08dab3541",
+    "order_sha256": "200e5e40a0b346820a1998523b81badf37a2798eb86547e734ac8dbdcdec6c9f",
+    "source_manifest_sha256": "4aabf09be1c8f584f749a5e682db3349b6865da6e5dd572cf44c1dce38c3182c",
+    "language_counts": {
+      "cpp": 5,
+      "python": 3,
+      "javascript": 1
+    },
+    "native_assertions": 94,
+    "wrong_answer_assertions": 40,
+    "parent_profile_sha256": "ac89c9d5333237a72bb88c9899149e3f58f14bc1d0726d7966409238371c1443",
+    "parent_checkpoint_verified": true,
+    "optimizer_updates": 0,
+    "final_test_accesses": 0
+  },
+  "parent": {
+    "protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+    "integrity_sha256": "53ea21217cf0071ec3e1edb992f7208695c3352b4888040d183696ee1565f2a2",
+    "source_manifest_sha256": "c71a587800edbed871e2e9c8564d7d7113ec1c41e04a916127282dfaaf5c9445",
+    "rights_sha256": "f273afbdcc3416d974bb36d1fa487e8a30a61eb645676568f6e12b89703d18ea",
+    "adapter_files_sha256": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "a5ec7cab8bf6208ba60a93aad235e24e0198704cc89ccbcbef1ec7ac521c328e"
+    }
+  },
+  "recipe": {
+    "seed": 101,
+    "beta": 0.1,
+    "learning_rate": 1e-05,
+    "max_grad_norm": 1.0,
+    "pairs_per_update": 3,
+    "epochs": 1
+  },
+  "optimizer_updates": 3,
+  "initial_adapter_and_reference": "062 at its completed, independently restored checkpoint",
+  "preference_objective": "DPO on the complete encoded answers with a shared native prompt",
+  "training_collection_commits": [
+    "bb48d05ddb3f167e07456983f228134043174c5d",
+    "75985aa78d557e565c8fa273624a7b3d5ef2232b"
+  ],
+  "development_control_commit": "3d2d8b51f031dea4aa944aec8c8f84f29ff0465e",
+  "function_development": {
+    "cohorts": [
+      6,
+      12,
+      9
+    ],
+    "calls_per_task": 1,
+    "max_generated_tokens": 512,
+    "max_input_tokens": 8192,
+    "greedy": true,
+    "comparators": [
+      "pinned-27b-base",
+      "060",
+      "062"
+    ]
+  },
+  "release_gate_changed": false,
+  "final_test_opened": false,
+  "weights_public": false
+}
