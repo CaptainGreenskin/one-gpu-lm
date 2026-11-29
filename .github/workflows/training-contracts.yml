@@ -30,4 +30,5 @@ jobs:
       - run: python -m py_compile experiments/040-editable-source-context/*.py experiments/041-first-edit-continuation/*.py experiments/042-first-edit-sft/*.py
       - run: python -m py_compile experiments/043-decision-state-collection/*.py experiments/044-deployment-recovery-sft/*.py experiments/045-first-action-forks/*.py experiments/047-expanded-action-forks/*.py experiments/048-expanded-action-preference/*.py experiments/049-guided-repair-suffix/*.py experiments/050-verified-repair-closure/*.py experiments/051-repair-closure-sft/*.py experiments/052-grounded-first-edit/*.py experiments/053-post-edit-recheck/*.py experiments/054-expanded-repair-sft/*.py experiments/055-retention-sft/*.py experiments/057-multifile-correction-sft/*.py experiments/058-read-history-replay/*.py experiments/059-verified-function-sft/*.py experiments/060-compact-function-sft/*.py
       - run: python -m py_compile experiments/062-semantic-repair-sft/*.py
+      - run: python experiments/065-observed-function-dpo/report.py
       - run: python -m unittest tests.test_verified_repair_closure

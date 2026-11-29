@@ -13,3 +13,17 @@
 正式开发对照覆盖六个仓库的 60 道题，每个方案对同一道题运行三次。沿用既定的调用和 token 预算、通过门槛及原始提示，最终验收继续封存。[仓库开发登记](development-registration.json)
 
 独立最终验收已在开发评测期间登记。开发对照通过后，底座和 065 才会在 12 个仓库的 72 道修复题和另行留出的 9 道函数题上配对。发布要求 24 道新题净增至少 3 道，24 道新题和 48 道历史修复题均为零退步，候选通过全部 9 道函数题。最终报告中的 `final_protocol_sha256` 可与本次登记核对。[题集校验值与完整门槛](final-registration.json) · [原始发布协议](../022-action-repair/protocol.json)
+
+## 在 CPU 上复算已公开结果
+
+在仓库根目录用 Python 3.10 或更高版本执行。脚本用公开的策略与参照模型对数概率差重算 9 对样本的 DPO 损失，再核对 27 道函数开发题的四组结果。其中 81 条对照记录可逐条追溯到 062 的公开表。按同一道题统计的 `gains` 和 `regressions` 分别表示新增通过和退步。
+
+```bash
+python3 experiments/065-observed-function-dpo/report.py
+```
+
+要重绘训练和函数开发曲线，在装有 Matplotlib 的环境中指定输出目录。原图使用 Matplotlib 3.9.4。函数曲线按每个完整回答的实际输出长度累计通过题数。
+
+```bash
+python3 experiments/065-observed-function-dpo/report.py --figures ./figures-065
+```
