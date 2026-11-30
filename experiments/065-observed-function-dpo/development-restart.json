@@ -1,0 +1,34 @@
+{
+  "experiment": "065-observed-function-dpo",
+  "development_registration_commit": "901c88f2dcf8fbb1e7573eb51fe76c1fadc92bcd",
+  "protocol_sha256": "7d1ecc8d9bd050c1f5857cec27a40caf2b8d08e071deef8ca212c87e3602b69e",
+  "schedule_sha256": "e1ac10b497ddae364c4fe612e8c381bdd1946820454d742092326a1994e88bed",
+  "reason": "The supervisor, evaluator and model backend disappeared during a generation. The host boot identifier stayed the same. The registered continuation procedure requires a host reboot. The cause of the process loss is unknown.",
+  "interrupted_attempt": {
+    "started_at": "2026-11-29T09:55:02.707952+08:00",
+    "committed_rollouts": 157,
+    "complete_pairs_in_prefix": 77,
+    "physical_requests_in_committed_rollouts": 1758,
+    "accepted_calls_in_incomplete_rollout": 4,
+    "finished_responses_in_incomplete_rollout": 3,
+    "known_input_tokens_in_incomplete_rollout": 8107,
+    "known_output_tokens_in_incomplete_rollout": 182,
+    "accepted_responses_with_unknown_cost": 1,
+    "controller_sha256": "9dfaf1b39f70d4ed5609d561e9299fff1e051ace886a2e1ca68a2c733f82da8a",
+    "offsite_committed_evidence_sha256": "30982b18ddaab526a7ec482fd528a5a5f41ea3162b235fe900b963deb5c5d458",
+    "offsite_interruption_evidence_sha256": "7371633d46626dbe23b38660275818d4f81f341b43630d68cd5fc0c7081d08d2"
+  },
+  "replacement_attempt": {
+    "selection": "Run the first complete fresh comparison. Retain the interrupted attempt for cost accounting. All scored rows must come from the replacement. A failure of this replacement is reported as incomplete.",
+    "max_fresh_attempts_after_this_interruption": 1,
+    "retained_scored_rows_from_interrupted_attempt": 0,
+    "development_tasks": 60,
+    "arms": 2,
+    "repetitions": 3,
+    "required_rollouts": 360,
+    "deadline_inclusive": "2026-12-01T09:55:02.707952+08:00",
+    "absolute_deadline_epoch": 1796090102.7079525,
+    "budget": "Use the registered model, adapter, six development families, task order, decoding and per-task limits for both arms. The supervisor enforces the original absolute cutoff for GPU execution. CPU evidence verification may continue afterwards.",
+    "promotion": "Apply the original development thresholds to all 180 pairs after receipt replay. A missing rollout, failed audit or late finish keeps the final suite sealed."
+  }
+}
