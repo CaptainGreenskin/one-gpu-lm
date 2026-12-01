@@ -1,0 +1,78 @@
+{
+  "experiment": "070-function-epoch-sweep",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "prior_curriculum_protocol_sha256": "407654fe1ff7135de20ed649dd47d90e547ab22447624837f365cd3f6d52487f",
+  "intake_sha256": "9f7e0482c17765ef4147e64115857a61ac28b6b63338920034b894d043465fe9",
+  "function_sha256": "a1097571b8417abf4502c685b6f8369b7ec8d2310e400632a42c39fd957d81bb",
+  "rights_sha256": "0d9f35087e1b9f33e3c80c0a2411fc85eb91f303f9bf49792f4ea0cda59f7404",
+  "reference_trainer_sha256": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+  "one_pass_order_sha256": "31c19af19522b534576d0d558f0ba2e6cc8cbe7a0607a054ff01efb907477563",
+  "corrected_ordered_records_sha256": "5799d3bcce36c0f66b9d5170df99b5f06816e5aea75d4a2326149147d37b5834",
+  "corrected_targets": 2,
+  "native_training_assertions": 637,
+  "epochs": [
+    1,
+    2,
+    4
+  ],
+  "functions_per_epoch": 48,
+  "repository_actions_per_epoch": 16,
+  "records_per_epoch": 64,
+  "updates_per_epoch": 16,
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "training_method": "Three independent, seed-matched runs start from the same 065 LoRA. Every pass repeats the exact same corrected 64 records in the same order. AdamW continues across epochs within each run. Repeated prefix updates in separate arms count toward GPU cost.",
+  "calibration": {
+    "tasks": 18,
+    "languages": {
+      "python": 6,
+      "javascript": 6,
+      "cpp": 6
+    },
+    "native_assertions": 98,
+    "negative_controls_rejected": 18,
+    "dataset_sha256": "61ab23ef6e0813b7f2de87f8abfdf321b2790b7d17917baa9204ebc7149c20b1",
+    "normalized_known_prompt_matches": 0,
+    "arms": [
+      "base",
+      "065",
+      "e1",
+      "e2",
+      "e4"
+    ]
+  },
+  "training_fit": {
+    "tasks": 20,
+    "native_assertions": 312,
+    "inputs_sha256": "1eba1d0e77c4d75ef0189b77338fc47446481b75059226e673eda4ba0c6152ab",
+    "arms": [
+      "065",
+      "e1",
+      "e2",
+      "e4"
+    ],
+    "parent_source": "Reuse the verified 065 responses from the 069 plain training diagnostic."
+  },
+  "selection": "Among e1, e2 and e4, maximize complete functions on the new 18-function calibration set, then maximize passing calibration assertions, then choose the smallest epoch count. Training-fit scores do not select the checkpoint.",
+  "development_gate": "Existing 27: strictly exceed 065 in total and report all initial, composed and independent paired regressions. On the separately frozen nine from 067, match or exceed both controls. Advance to independent six-family repository development only if both panels qualify.",
+  "downstream": "Run only the selected checkpoint on the previous 27+9 development functions, retaining both original controls and the archived budgets. If this gate passes, run the six-family repository comparison and require its original quality gate before a fresh official final.",
+  "decode": "greedy",
+  "calls_per_function_per_arm": 1,
+  "max_input_tokens": 8192,
+  "max_generated_tokens": 512,
+  "final_test_opened": false,
+  "weights_public": false
+}

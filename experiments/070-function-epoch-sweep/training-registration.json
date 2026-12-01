@@ -1,0 +1,37 @@
+{
+  "design_sha256": "e5b6171dd55cc056104db84177e3942cd26fa66cbda16444daf5c44ce1ae50bf",
+  "source_sha256": {
+    "experiments/070-function-epoch-sweep/train.py": "a3bc9466651c602ab28694bd81ea0cca517fbfd3a7ce85db2ca6b381c967edeb",
+    "experiments/070-function-epoch-sweep/design.json": "e5b6171dd55cc056104db84177e3942cd26fa66cbda16444daf5c44ce1ae50bf",
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4"
+  },
+  "arms": {
+    "1": {
+      "epochs": 1,
+      "protocol_sha256": "0d1edbcc31ff047a2c0266a66692ff7df015922abf259f91a6ef97307c66c86e",
+      "training_records": 64,
+      "input_tokens": 63742,
+      "supervised_tokens": 9471,
+      "registered_updates": 16
+    },
+    "2": {
+      "epochs": 2,
+      "protocol_sha256": "cfe4f511baeff7654b057cf1ab6e8133b90205f61c58e7fd64a4c7f11a7f7ef2",
+      "training_records": 128,
+      "input_tokens": 127484,
+      "supervised_tokens": 18942,
+      "registered_updates": 32
+    },
+    "4": {
+      "epochs": 4,
+      "protocol_sha256": "2f77706ce2f191d4a80e62ba44beb39b50e8e43594fcb2ef29b19449ec55ea22",
+      "training_records": 256,
+      "input_tokens": 254968,
+      "supervised_tokens": 37884,
+      "registered_updates": 64
+    }
+  },
+  "previous_optimizer_updates": 0,
+  "final_test_opened": false,
+  "weights_public": false
+}
