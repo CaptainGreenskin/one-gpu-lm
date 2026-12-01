@@ -43,6 +43,15 @@ def registration():
         check(designs[0][key] == designs[1][key], "Both pools must use the identical model and decoder.")
     check([d["training_functions"] for d in designs] == [63, 9]
           and [d["native_assertions"] for d in designs] == [738, 50], "Incomplete function inventory.")
+    held = read(ROOT / "independent-development-design.json")
+    check(held["tasks"] == 9 and held["native_assertions"] == 45 and held["rejected_negative_controls"] == 9
+          and held["languages"] == {"python": 3, "javascript": 3, "cpp": 3}
+          and held["model_generations_at_admission"] == held["final_test_accesses"] == 0,
+          "Every fresh development reference must pass and its defective control must fail.")
+    check(held["arms"] == ["base", "065", "067"]
+          and (held["calls_per_task_per_arm"], held["max_input_tokens"], held["max_generated_tokens"]) == (1, 8192, 512)
+          and held["decode"] == "greedy" and held["prompt_suffix"] == "",
+          "The prospective development comparison must use identical prompts and budgets.")
     return designs
 
 

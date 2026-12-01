@@ -1,0 +1,30 @@
+{
+  "parent": "065",
+  "prospective_candidate": "067",
+  "cohort_role": "Previously unused development only; never eligible for training.",
+  "native_dataset_sha256": "62c986d268fce0120f0ff004916ffc4062ed71c78d1a4d0034397dcb17ea8363",
+  "local_fixture_sha256": "5e78b1f25038a2da103b04a5161c5af000b9bb9aa56c5203a2a06de013d0d6eb",
+  "tasks": 9,
+  "languages": {
+    "python": 3,
+    "javascript": 3,
+    "cpp": 3
+  },
+  "native_assertions": 45,
+  "rejected_negative_controls": 9,
+  "arms": [
+    "base",
+    "065",
+    "067"
+  ],
+  "comparison_unit": "one function, pass only when every native case passes",
+  "max_input_tokens": 8192,
+  "max_generated_tokens": 512,
+  "calls_per_task_per_arm": 1,
+  "decode": "greedy",
+  "prompt_suffix": "",
+  "existing_development_tasks": 27,
+  "promotion_target": "Improve on 065 on the original 27 development functions and match or exceed both base and 065 on the nine new functions. Publish all paired gains and regressions. Repository development and independent final release criteria retain their registered thresholds.",
+  "model_generations_at_admission": 0,
+  "final_test_accesses": 0
+}
