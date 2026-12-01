@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "phase": "training",
+  "measurements": {
+    "optimizer_updates": 12,
+    "records": 48,
+    "input_tokens": 39529,
+    "supervised_tokens": 5161,
+    "mean_record_loss_by_update": [
+      0.3119928644155152,
+      0.27100599941331893,
+      0.4064846377586946,
+      0.33868177235126495,
+      0.4000290110707283,
+      0.27245632459016633,
+      0.43267732521053404,
+      0.26552686118520796,
+      0.37598443776369095,
+      0.45252800919115543,
+      0.41962758234512876,
+      0.2616137752047507
+    ]
+  },
+  "evidence": {
+    "training_protocol_sha256": "5e85a68ae7a8c1325eb5d75d1c5c0a25680422f88f2d457f8cc58b99d02b9e23",
+    "training_integrity_sha256": "fa216a8f5422d0a532ccded0b9370ed52eff86484c835d9c0cba533d36d158c7",
+    "adapter_sha256": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "f0a0ba8d697b0f8e84ff66ff0c8824ae948abfc1df679131ecfdf4637aa02351"
+    },
+    "archive_sha256": "0a5fbd2c3129c020a54397977a3a814d76f776d114faba9b5d3b6f6436beff06",
+    "independently_restored": true,
+    "same_greedy_ids_after_reload": true,
+    "trainable_parameters": 58363904,
+    "training_seconds": 67.92620272299973,
+    "wall_seconds": 150.754429,
+    "peak_allocated_bytes": 72959129088,
+    "peak_reserved_bytes": 77506543616,
+    "final_test_accesses": 0,
+    "weights_public": false,
+    "gpu_samples": 30
+  }
+}
