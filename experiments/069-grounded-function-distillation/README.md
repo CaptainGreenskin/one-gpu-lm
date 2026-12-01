@@ -21,3 +21,5 @@ If 069 misses the function development gate, a registered diagnostic checks how 
 **Measured training fit.** The parent solved 0/20 of these previously failed training functions, and 069 solved 3/20 on the same plain prompts. The number of passing assertions moved from 120 to 154 out of 312. 6 extracted programs were identical. [Paired training replays and curve](results/2026-12-02-training-fit/)
 
 On new inputs for all three historical training successes, 069 passed 2/3 complete specifications. A shrinking JavaScript output accounted for 18 missed cases. [Contract checks and single-line replay](results/2026-12-02-training-contracts/)
+
+Seven partial 069 answers were corrected and replayed. All seven repairs passed the original and additional cases. [Verified training-pair bank and reference-data correction](results/2026-12-02-verified-repair-pairs/)

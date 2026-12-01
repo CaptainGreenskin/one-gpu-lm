@@ -1,0 +1,588 @@
+{
+  "original_results_directory": "2026-12-02-training-fit",
+  "original_score_csv_sha256": "154862b830b67bf852ee2b26e2cec43a311606a35db2c97f2f6ae25de732f028",
+  "original_score_commit": "2000dbac3dc1c8bb6dc4d662946e622acec01712",
+  "earlier_contract_directory": "2026-12-02-training-contracts",
+  "earlier_contract_sha256": "8006b6fc867bdf793e80038ac3511c9694b74e14fc83925e6cc8abf75c7caf75",
+  "earlier_contract_commit": "125ca369f7b5f7120a0436d1554d6fe90cd5f702",
+  "selection_sha256": "3eff80bc756f7491db1e8c8def577cc60258ecc13bbcb1fbb28b19e15ac2d0b2",
+  "native_protocol_sha256": "2013800b412cb77f910716d07cb1fe12754c656048338258d10741b7e43c3592",
+  "native_audit_sha256": "cfe7be0b9e3b4067d673cad9c1190785d417edcf7d379339ee0ef363f8dadad7",
+  "native_encoded_pairs_sha256": "42097ec327799f1c14370223861e42cdfe721dab5718ec9975924cb5228b5fea",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "partial_tasks": [
+    {
+      "slot": 2,
+      "language": "python",
+      "admitted": true,
+      "original_cases": 18,
+      "supplemental_cases": 72,
+      "source_receipt": "30ed2cedee97943fb887303ba3013221a0866c9d1850be8affba3f2ff07d4696",
+      "prefix_tokens": 276,
+      "extra_cases_sha256": "e192368ce22e2a8d2c27e7fc962aa9f91686efbdf0a5002d9ded5a1fc4968a6e",
+      "arms": {
+        "069": {
+          "program_sha256": "d3edfc8afffa7d37bc62864ac5b324adf09e389cd62a6dd78b4072f2dabe0b57",
+          "target_tokens_with_eos": 128,
+          "original": {
+            "passed": false,
+            "passed_cases": 14,
+            "cases": 18,
+            "reason": "wrong_answer"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 24,
+            "cases": 72,
+            "reason": "wrong_answer"
+          }
+        },
+        "repair": {
+          "program_sha256": "29138fc76ae8565ff2a4bb3617176cf86481e301895dbbcff9aace70c8db7eb2",
+          "target_tokens_with_eos": 146,
+          "original": {
+            "passed": true,
+            "passed_cases": 18,
+            "cases": 18,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 72,
+            "cases": 72,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "0bc2b28addc3094c9221d95e58ecddb1fa942798ef131446cdeafbbd6a787118",
+          "target_tokens_with_eos": 115,
+          "original": {
+            "passed": true,
+            "passed_cases": 18,
+            "cases": 18,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 22,
+            "cases": 72,
+            "reason": "wrong_answer"
+          }
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "language": "cpp",
+      "admitted": true,
+      "original_cases": 46,
+      "supplemental_cases": 55,
+      "source_receipt": "1e030318fda9047c65aebe26e8b546a641bf2c46bb52fbac280db8dd9f29909f",
+      "prefix_tokens": 336,
+      "extra_cases_sha256": "0795c5f97c305adbc985d36a60bdb1be99739d671c0647ad294421aa0ce81af6",
+      "arms": {
+        "069": {
+          "program_sha256": "c1d69c683f149d3dccc2624bcdcf3e996c3145821c83e29bfe413051979e07ea",
+          "target_tokens_with_eos": 26,
+          "original": {
+            "passed": false,
+            "passed_cases": 31,
+            "cases": 46,
+            "reason": "wrong_answer"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 15,
+            "cases": 55,
+            "reason": "wrong_answer"
+          }
+        },
+        "repair": {
+          "program_sha256": "a325a880036e59f13792f087a2650cc7f050e94b2f82a4141ec630c902174e88",
+          "target_tokens_with_eos": 33,
+          "original": {
+            "passed": true,
+            "passed_cases": 46,
+            "cases": 46,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 55,
+            "cases": 55,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "e4d2a2e9efa58937fa7e9175d4659dac767addee70c629d7918d549fe00169a5",
+          "target_tokens_with_eos": 62,
+          "original": {
+            "passed": true,
+            "passed_cases": 46,
+            "cases": 46,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 55,
+            "cases": 55,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "slot": 10,
+      "language": "cpp",
+      "admitted": true,
+      "original_cases": 12,
+      "supplemental_cases": 71,
+      "source_receipt": "95e474868e2f6ed08c1a672a51504638cd73edc41b4854be4dc71c35b2cfa8b2",
+      "prefix_tokens": 121,
+      "extra_cases_sha256": "f5d05347e8afb62507743a5822e4ca00544c2929616005a6271d60c267551d58",
+      "arms": {
+        "069": {
+          "program_sha256": "f6ef40135f89beaea90bbfcc3d48eca7fb22dc90419270b849f51c17c47c794a",
+          "target_tokens_with_eos": 282,
+          "original": {
+            "passed": false,
+            "passed_cases": 10,
+            "cases": 12,
+            "reason": "wrong_answer"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 57,
+            "cases": 71,
+            "reason": "wrong_answer"
+          }
+        },
+        "repair": {
+          "program_sha256": "a325f356e20e91dca221974eed1e9a8859dbe156ed8408270485958a6c6e3f68",
+          "target_tokens_with_eos": 295,
+          "original": {
+            "passed": true,
+            "passed_cases": 12,
+            "cases": 12,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 71,
+            "cases": 71,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "6fe615808ebd7ea561c56f8153e168de738af9263e45f5089f0133d70aaff910",
+          "target_tokens_with_eos": 188,
+          "original": {
+            "passed": true,
+            "passed_cases": 12,
+            "cases": 12,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 71,
+            "cases": 71,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "slot": 14,
+      "language": "python",
+      "admitted": true,
+      "original_cases": 13,
+      "supplemental_cases": 81,
+      "source_receipt": "e6d03961557eb82acd2997898151de46a713bf43e9eda942b0a89ba77b8e00d8",
+      "prefix_tokens": 180,
+      "extra_cases_sha256": "2b49990edb90d9d2df7c29038332b5dfb846c25a884fe1c83af27562983a7eaf",
+      "arms": {
+        "069": {
+          "program_sha256": "e0d27bcc1c221badc964bf132deb67b885d1fc9387500314f61e2eb9d76468ce",
+          "target_tokens_with_eos": 96,
+          "original": {
+            "passed": false,
+            "passed_cases": 12,
+            "cases": 13,
+            "reason": "runtime_error"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 80,
+            "cases": 81,
+            "reason": "runtime_error"
+          }
+        },
+        "repair": {
+          "program_sha256": "b27907ae9c3b7e3f7d723d3d9315ebf6a68697d51fa4b2e6537bbddf56a708d2",
+          "target_tokens_with_eos": 123,
+          "original": {
+            "passed": true,
+            "passed_cases": 13,
+            "cases": 13,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 81,
+            "cases": 81,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "de1672b6e4f5ce5ce2f4650a6dc33632b37eaff693b27fe9bff69cde983b4c06",
+          "target_tokens_with_eos": 118,
+          "original": {
+            "passed": true,
+            "passed_cases": 13,
+            "cases": 13,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 81,
+            "cases": 81,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "slot": 15,
+      "language": "javascript",
+      "admitted": true,
+      "original_cases": 25,
+      "supplemental_cases": 65,
+      "source_receipt": "1a5600b7fdfa2c304b29b56db6c6830cece23be3097670aa5814ff714cefd484",
+      "prefix_tokens": 332,
+      "extra_cases_sha256": "b80015e2e463f541323bc61ee3b2ef73f20fafb33dccc088f103db06c02003a8",
+      "arms": {
+        "069": {
+          "program_sha256": "b6232ab1c823ee0e8044b493d19d52d06193a18a605ea1118bd431c898e0425c",
+          "target_tokens_with_eos": 229,
+          "original": {
+            "passed": false,
+            "passed_cases": 15,
+            "cases": 25,
+            "reason": "wrong_answer"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 14,
+            "cases": 65,
+            "reason": "wrong_answer"
+          }
+        },
+        "repair": {
+          "program_sha256": "60fd30336e4a4f7536d22885ce20f7b47228212c2f42a6f472a28b481e343ddc",
+          "target_tokens_with_eos": 230,
+          "original": {
+            "passed": true,
+            "passed_cases": 25,
+            "cases": 25,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 65,
+            "cases": 65,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "e54b62d2a114c26890a55d06b785b1d97bd1fbb825a5cddee0bc8322ad9c674d",
+          "target_tokens_with_eos": 320,
+          "original": {
+            "passed": true,
+            "passed_cases": 25,
+            "cases": 25,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 65,
+            "cases": 65,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "slot": 19,
+      "language": "python",
+      "admitted": true,
+      "original_cases": 22,
+      "supplemental_cases": 63,
+      "source_receipt": "5af41421cda964e20d1a07b802ec0cbb6f880977ba1dee291719ed2f887b9b76",
+      "prefix_tokens": 406,
+      "extra_cases_sha256": "29998e8db0b0603c44016cdd0c74d007e32d78faf7c3bd62f0772f4bc27bd049",
+      "arms": {
+        "069": {
+          "program_sha256": "0de6299b472b8ab6fb2c37ea8217aa68a85694787c0afcc96fda5c7cab142b29",
+          "target_tokens_with_eos": 54,
+          "original": {
+            "passed": false,
+            "passed_cases": 16,
+            "cases": 22,
+            "reason": "runtime_error"
+          },
+          "supplemental": {
+            "passed": false,
+            "passed_cases": 24,
+            "cases": 63,
+            "reason": "runtime_error"
+          }
+        },
+        "repair": {
+          "program_sha256": "b1be280ece90898b7395f3e30f7bcb45455e3f22a0df11650503807816152f33",
+          "target_tokens_with_eos": 65,
+          "original": {
+            "passed": true,
+            "passed_cases": 22,
+            "cases": 22,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 63,
+            "cases": 63,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "f5ec000270f66d9dc9cbba0619a38c0af09e3066cd603a037eff3b4233cd6951",
+          "target_tokens_with_eos": 73,
+          "original": {
+            "passed": true,
+            "passed_cases": 22,
+            "cases": 22,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 63,
+            "cases": 63,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "slot": 20,
+      "language": "python",
+      "admitted": true,
+      "original_cases": 14,
+      "supplemental_cases": 69,
+      "source_receipt": "ddcc69072b816f0e93f1537e910df802b46392ae022a14ac59031375613d846b",
+      "prefix_tokens": 137,
+      "extra_cases_sha256": "3b13cf728be1126345459a20a2614221902d233316ab09287b7825ab57bef0d8",
+      "arms": {
+        "069": {
+          "program_sha256": "c80d2f11a70035a7c6a576c8c52800aaed09002d793b0c3403fdc520a374c6a7",
+          "target_tokens_with_eos": 208,
+          "original": {
+            "passed": false,
+            "passed_cases": 13,
+            "cases": 14,
+            "reason": "runtime_error"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 69,
+            "cases": 69,
+            "reason": "ok"
+          }
+        },
+        "repair": {
+          "program_sha256": "afe248c82a6788b01457357c539f59c071a50e5bae00ebc1242ee7a1a40ce78c",
+          "target_tokens_with_eos": 220,
+          "original": {
+            "passed": true,
+            "passed_cases": 14,
+            "cases": 14,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 69,
+            "cases": 69,
+            "reason": "ok"
+          }
+        },
+        "training_reference": {
+          "program_sha256": "a28b40d99853bd01adf3659dc6861173bf67a2a32b5c81e233925d4561917e58",
+          "target_tokens_with_eos": 218,
+          "original": {
+            "passed": true,
+            "passed_cases": 14,
+            "cases": 14,
+            "reason": "ok"
+          },
+          "supplemental": {
+            "passed": true,
+            "passed_cases": 69,
+            "cases": 69,
+            "reason": "ok"
+          }
+        }
+      }
+    }
+  ],
+  "encoded_bank": [
+    {
+      "slot": 2,
+      "language": "python",
+      "source_receipt": "30ed2cedee97943fb887303ba3013221a0866c9d1850be8affba3f2ff07d4696",
+      "native_assertions": 90,
+      "negative_failed_assertions": 52,
+      "prefix_tokens": 276,
+      "chosen_tokens": 146,
+      "rejected_tokens": 128,
+      "chosen_sha256": "ebb41fc447690db9c066a8c3435620df35e9e648aefe432988ecce596bec4e30",
+      "rejected_sha256": "20b1493c053fb2565c0f6b6c1541243e05774ee26bdeb0bc9409377ab55f993b",
+      "common_assistant_prefix": 110,
+      "common_assistant_suffix": 6,
+      "changed_chosen_span": 30,
+      "changed_rejected_span": 12
+    },
+    {
+      "slot": 4,
+      "language": "cpp",
+      "source_receipt": "1e030318fda9047c65aebe26e8b546a641bf2c46bb52fbac280db8dd9f29909f",
+      "native_assertions": 101,
+      "negative_failed_assertions": 55,
+      "prefix_tokens": 336,
+      "chosen_tokens": 33,
+      "rejected_tokens": 26,
+      "chosen_sha256": "fb390971035a5541fb74af8e5b8a80452345d1695247214d1094979ac391f66c",
+      "rejected_sha256": "76177e95a89e338a55e8f15799d7df6b2616728ebe618fa07bad06e4bcf10363",
+      "common_assistant_prefix": 15,
+      "common_assistant_suffix": 4,
+      "changed_chosen_span": 14,
+      "changed_rejected_span": 7
+    },
+    {
+      "slot": 9,
+      "language": "javascript",
+      "source_receipt": "494f17876020463c8ca778af42afc13aad63bbf0949159ad29ee672a2da67d31",
+      "native_assertions": 158,
+      "negative_failed_assertions": 18,
+      "prefix_tokens": 97,
+      "chosen_tokens": 213,
+      "rejected_tokens": 216,
+      "chosen_sha256": "1f29e558518a18fd472f3e79d5c0f1a251d854ba4a2a1df34b4723be2f4003ac",
+      "rejected_sha256": "65cb803603b28f202c7def5fb15d3b145a53d40b60d01f37fabf927e064236be",
+      "common_assistant_prefix": 35,
+      "common_assistant_suffix": 177,
+      "changed_chosen_span": 1,
+      "changed_rejected_span": 4
+    },
+    {
+      "slot": 10,
+      "language": "cpp",
+      "source_receipt": "95e474868e2f6ed08c1a672a51504638cd73edc41b4854be4dc71c35b2cfa8b2",
+      "native_assertions": 83,
+      "negative_failed_assertions": 16,
+      "prefix_tokens": 121,
+      "chosen_tokens": 295,
+      "rejected_tokens": 282,
+      "chosen_sha256": "f6ca79658be251853f86aaa776f737530043392fb793e8b9c2832f5dc11e8731",
+      "rejected_sha256": "22631e84e7eadcb640f3768a63cedd7dcc9e44f35ab9e7bd7b1514553006042c",
+      "common_assistant_prefix": 18,
+      "common_assistant_suffix": 236,
+      "changed_chosen_span": 41,
+      "changed_rejected_span": 28
+    },
+    {
+      "slot": 14,
+      "language": "python",
+      "source_receipt": "e6d03961557eb82acd2997898151de46a713bf43e9eda942b0a89ba77b8e00d8",
+      "native_assertions": 94,
+      "negative_failed_assertions": 2,
+      "prefix_tokens": 180,
+      "chosen_tokens": 123,
+      "rejected_tokens": 96,
+      "chosen_sha256": "4009ca20e7b480ab1c915ad2f55d3798d327aab74d12dee4ddf4a5c331a96e70",
+      "rejected_sha256": "3a3b62526b0c6fcb4f9bc14d47782eb0a9ec679993e66d601656d4f028bb7718",
+      "common_assistant_prefix": 37,
+      "common_assistant_suffix": 16,
+      "changed_chosen_span": 70,
+      "changed_rejected_span": 43
+    },
+    {
+      "slot": 15,
+      "language": "javascript",
+      "source_receipt": "1a5600b7fdfa2c304b29b56db6c6830cece23be3097670aa5814ff714cefd484",
+      "native_assertions": 90,
+      "negative_failed_assertions": 61,
+      "prefix_tokens": 332,
+      "chosen_tokens": 230,
+      "rejected_tokens": 229,
+      "chosen_sha256": "6cb3dfead5f83b15da0b8faafca36f66877114ed74327172aade40ee76a9cb61",
+      "rejected_sha256": "a274c851f882563af122475dae022bc77af049635af80f59fc35d9a5e4477ee5",
+      "common_assistant_prefix": 27,
+      "common_assistant_suffix": 93,
+      "changed_chosen_span": 110,
+      "changed_rejected_span": 109
+    },
+    {
+      "slot": 19,
+      "language": "python",
+      "source_receipt": "5af41421cda964e20d1a07b802ec0cbb6f880977ba1dee291719ed2f887b9b76",
+      "native_assertions": 85,
+      "negative_failed_assertions": 45,
+      "prefix_tokens": 406,
+      "chosen_tokens": 65,
+      "rejected_tokens": 54,
+      "chosen_sha256": "57c02a9fbc9d9ad2fc9f8b6f10401237bd231b32ab84b97fca54c74aa250d76c",
+      "rejected_sha256": "f3790b6e083f76ce9683654dc3a4977a5c9a8b9dcda3e7a7d47d182818b1ef68",
+      "common_assistant_prefix": 36,
+      "common_assistant_suffix": 18,
+      "changed_chosen_span": 11,
+      "changed_rejected_span": 0
+    },
+    {
+      "slot": 20,
+      "language": "python",
+      "source_receipt": "ddcc69072b816f0e93f1537e910df802b46392ae022a14ac59031375613d846b",
+      "native_assertions": 83,
+      "negative_failed_assertions": 1,
+      "prefix_tokens": 137,
+      "chosen_tokens": 220,
+      "rejected_tokens": 208,
+      "chosen_sha256": "b2e5b49bd6372d84f0cad4223594f2017de742951e32ccf7cfa875aa58b94ce0",
+      "rejected_sha256": "f3e0391ac6fc9b9083251d99258ec4b0678b46add8548fdc326340f0174abfde",
+      "common_assistant_prefix": 21,
+      "common_assistant_suffix": 187,
+      "changed_chosen_span": 12,
+      "changed_rejected_span": 0
+    }
+  ],
+  "source_review": {
+    "upstream_scopes": {
+      "licensed_upstream_training": 6,
+      "original_training": 2
+    },
+    "source_licenses": [
+      "MIT"
+    ],
+    "inherited_notices": 128,
+    "base_license": "Apache-2.0",
+    "known_pattern_findings": {
+      "private_key": 0,
+      "github_token": 0,
+      "aws_key_id": 0,
+      "service_token": 0
+    },
+    "approved_for_weight_publication": false
+  },
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "used_for_070_selection": false,
+  "weights_public": false
+}

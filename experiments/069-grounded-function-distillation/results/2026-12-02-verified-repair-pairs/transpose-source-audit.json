@@ -1,0 +1,88 @@
+{
+  "slot": 2,
+  "registered_program_sha256": "0bc2b28addc3094c9221d95e58ecddb1fa942798ef131446cdeafbbd6a787118",
+  "future_program_sha256": "29138fc76ae8565ff2a4bb3617176cf86481e301895dbbcff9aace70c8db7eb2",
+  "observed_model_program_sha256": "d3edfc8afffa7d37bc62864ac5b324adf09e389cd62a6dd78b4072f2dabe0b57",
+  "actual_training": {
+    "069": {
+      "actual_training_records_sha256": "5f101b7f275022cbf555dbd1f81cc882e658378abde775a4ba04b0c2f02ebcb3",
+      "exposures": 1
+    },
+    "070e1": {
+      "actual_training_records_sha256": "fdc7b00f1f14d68f04a6a0dd2b9d04bb2b90dd8b6b97dd6930db633acfd0f557",
+      "exposures": 1,
+      "adapter_archive_sha256": "8b243bc75af016ff4552d5eb98cf5851358d1712fa84a84908effaa02e35404a"
+    },
+    "070e2": {
+      "actual_training_records_sha256": "ba083443a8bb8ae19bfa20d373e1a90bf5913c6fdc405f532450a68bab18ba71",
+      "exposures": 2,
+      "adapter_archive_sha256": "f7c7d2634a45f29efdc4ebd18f1c1ab0cb7f30335fac20b991c01204dcef8aae"
+    },
+    "070e4": {
+      "actual_training_records_sha256": "7fcde69e43428a9ce9ca8a1b574c0ec1e8ba66b90a39dc8ccd4f69b62e81606a",
+      "exposures": 4,
+      "adapter_archive_sha256": "ae2ff647be796eea36109c50a5f4e33752cf8674e129c0171e918f163eca73c5"
+    }
+  },
+  "groups": {
+    "original": {
+      "cases": 18,
+      "registered_passes": 18,
+      "corrected_passes": 18,
+      "error_input_classes": {}
+    },
+    "supplemental": {
+      "cases": 72,
+      "registered_passes": 22,
+      "corrected_passes": 72,
+      "error_input_classes": {
+        "underscore": 36,
+        "tab": 8,
+        "underscore_and_tab": 6
+      }
+    }
+  },
+  "isolated_examples": {
+    "literal_underscore": {
+      "expected": [
+        "_"
+      ],
+      "registered": [
+        " "
+      ],
+      "corrected": [
+        "_"
+      ]
+    },
+    "literal_tab": {
+      "expected": [
+        "A",
+        "\t"
+      ],
+      "registered": [
+        "A",
+        ""
+      ],
+      "corrected": [
+        "A",
+        "\t"
+      ]
+    },
+    "literal_space": {
+      "expected": [
+        " "
+      ],
+      "registered": [
+        " "
+      ],
+      "corrected": [
+        " "
+      ]
+    }
+  },
+  "native_data_audit_sha256": "07e1cbaa790808b32023efe2823215ce9c5680d64a4ff058b1f95f89ad23b5de",
+  "corrected_after_training": true,
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0
+}

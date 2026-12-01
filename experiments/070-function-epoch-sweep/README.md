@@ -13,3 +13,5 @@ All three runs use one training seed. On the shared first 64 records, the larges
 From the repository root, run `python3 experiments/070-function-epoch-sweep/report.py` to check the protocol and available measurements. [Design and budgets](design.json) · [Native training registration](training-registration.json) · [Reused training diagnostic](../069-grounded-function-distillation/results/2026-12-02-training-fit/)
 
 **Measured training.** The three corrected-data runs completed 16, 32 and 64 optimizer steps. The combined measured training-loop time was 10.90 minutes. All three saved adapters passed an independent tensor restore. [Training curves and costs](results/2026-12-02-training/)
+
+A post-training reference audit found that one Python target changed literal underscores and dropped trailing tab characters. It passed 18/18 original cases and 22/72 added cases. All three frozen runs used that recorded target. The future correction passed 72/72 added cases. [Native replay and archive hashes](../069-grounded-function-distillation/results/2026-12-02-verified-repair-pairs/transpose-source-audit.json)

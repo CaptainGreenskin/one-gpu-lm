@@ -229,6 +229,66 @@ def replay_training_contracts(folder):
             'new_model_calls':0,'final_test_accesses':0,'used_for_checkpoint_selection':False}
 
 
+def repair_pair_counts(folder):
+    raw = read(folder/'verified-pairs.json')
+    original = ROOT/'results'/raw['original_results_directory']/'matched-training.csv'
+    assert sha256(original.read_bytes()).hexdigest() == raw['original_score_csv_sha256']
+    partial = {int(r['slot']):r for r in csv_rows(original)
+               if int(r['cases']) > int(r['candidate_passed']) > 0 and 2*int(r['candidate_passed']) >= int(r['cases'])}
+    rows = {row['slot']:row for row in raw['partial_tasks']}
+    assert set(rows) == set(partial) and len(raw['partial_tasks']) == len(rows)
+    totals = {split:Counter() for split in ('original','supplemental')}
+    admitted = set()
+    for slot,row in rows.items():
+        assert row['language'] == partial[slot]['language']
+        candidates = row['arms']
+        assert set(candidates) == {'069','training_reference','repair'}
+        assert candidates['069']['original']['passed_cases'] == int(partial[slot]['candidate_passed'])
+        assert candidates['069']['program_sha256'] != candidates['repair']['program_sha256']
+        for split,total in totals.items():
+            n = row[split+'_cases']
+            assert n > 0
+            total['cases'] += n
+            for arm,program in candidates.items():
+                values = program[split]
+                assert values['cases'] == n and 0 <= values['passed_cases'] <= n
+                assert values['passed'] == (values['passed_cases']==n)
+                total[arm] += values['passed_cases']
+        eligible = (all(candidates['repair'][s]['passed'] for s in totals)
+                    and all(0 < candidates[a]['target_tokens_with_eos'] <= 512 for a in ('069','repair'))
+                    and all(row['prefix_tokens'] + candidates[a]['target_tokens_with_eos'] <= 8192 for a in ('069','repair')))
+        assert row['admitted'] == eligible
+        if eligible:
+            admitted.add(slot)
+    supplement = ROOT/'results'/raw['earlier_contract_directory']/'javascript-output-length.json'
+    assert sha256(supplement.read_bytes()).hexdigest() == raw['earlier_contract_sha256']
+    extra = read(supplement)
+    assert extra['slot'] not in partial and extra['groups']['supplemental']['mismatches'] > 0
+    bank = raw['encoded_bank']
+    assert {r['slot'] for r in bank} == admitted | {extra['slot']}
+    assert len({r['source_receipt'] for r in bank}) == len(bank) == len(admitted)+1
+    for r in bank:
+        assert 0 < r['prefix_tokens'] <= 8192 and r['native_assertions'] >= r['negative_failed_assertions'] > 0
+        for side in ('chosen','rejected'):
+            assert 0 < r[side+'_tokens'] <= 512 and r[side+'_tokens']+r['prefix_tokens'] <= 8192
+            assert r[side+'_tokens'] == r['common_assistant_prefix']+r['common_assistant_suffix']+r['changed_'+side+'_span']
+        assert r['chosen_sha256'] != r['rejected_sha256']
+    source = read(folder/'transpose-source-audit.json')
+    row = rows[source['slot']]
+    assert row['arms']['training_reference']['program_sha256'] == source['registered_program_sha256']
+    assert row['arms']['repair']['program_sha256'] == source['future_program_sha256']
+    assert source['corrected_after_training'] and {k:v['exposures'] for k,v in source['actual_training'].items()} == {'069':1,'070e1':1,'070e2':2,'070e4':4}
+    for s,g in source['groups'].items():
+        assert g['registered_passes'] == row['arms']['training_reference'][s]['passed_cases']
+        assert g['corrected_passes'] == row[s+'_cases'] == g['registered_passes']+sum(g['error_input_classes'].values())
+    assert raw['new_model_calls'] == raw['optimizer_updates'] == raw['final_test_accesses'] == 0
+    assert not raw['weights_public'] and not raw['used_for_070_selection']
+    return {'partial_tasks':len(rows),'admitted_partial_pairs':len(admitted),'additional_verified_pair':extra['slot'],
+            'bank_pairs':len(bank),'languages':dict(sorted(Counter(r['language'] for r in bank).items())),
+            'splits':{s:dict(t) for s,t in totals.items()},'verified_training_case_executions_per_bank_arm':sum(r['native_assertions'] for r in bank),
+            'new_model_calls':0,'optimizer_updates':0,'final_test_accesses':0}
+
+
 if __name__=='__main__':
     spec=registration()
     for path in sorted(ROOT.glob('results/*/records.csv')):
@@ -248,4 +308,7 @@ if __name__=='__main__':
     for path in sorted(ROOT.glob('results/*/contract-replays.json')):
         assert replay_training_contracts(path.parent) == read(path.with_name('summary.json'))
         assert path.with_name('contract-checks.png').is_file()
+    for path in sorted(ROOT.glob('results/*/verified-pairs.json')):
+        assert repair_pair_counts(path.parent) == read(path.with_name('summary.json'))
+        assert path.with_name('program-checks.png').is_file()
     print('Verified the grounded distillation registration and available results.')
