@@ -1,0 +1,44 @@
+{
+  "pool": "mixed",
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_experiment": "065",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "training_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "training_functions": 63,
+  "languages": {
+    "python": 29,
+    "javascript": 16,
+    "cpp": 18
+  },
+  "native_assertions": 738,
+  "input_sha256": "3bd298c5a49620221d280d7553bb14124bc23a37ebfe0d32b9eb84bbaf47b127",
+  "cpu_admission_sha256": "ac69e14c610fa44086511bd808ec108b5ef6c61c2196e679dc7cf600d0c26911",
+  "distinct_task_slugs": 63,
+  "first_case_input_types": {
+    "dict": 44,
+    "list": 18,
+    "str": 1
+  },
+  "first_case_return_types": {
+    "bool": 3,
+    "dict": 2,
+    "int": 25,
+    "list": 26,
+    "str": 7
+  },
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "sample_calls_per_task": 1,
+  "decode": "greedy",
+  "maximum_pipeline_seconds": 7200,
+  "generation_timeout_seconds": 180,
+  "late_receipt_seconds": 180,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}

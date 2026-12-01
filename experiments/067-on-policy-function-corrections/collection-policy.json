@@ -1,0 +1,20 @@
+{
+  "experiment": "067-on-policy-function-corrections",
+  "parent": "065",
+  "comparison": "The same 065 student answers every registered training prompt.",
+  "source": "59 pinned licensed Exercism tasks and 13 original tasks from the existing training split.",
+  "pool_order": [
+    "mixed",
+    "authored"
+  ],
+  "pool_designs_sha256": {
+    "mixed": "7f5c3b7e4d3d2e464bd0018405903d565c0f38dd7c603940a67d36b9ee769244",
+    "authored": "d39bb3c9c2cc76764adbd41f165e5b043008fb181a27d8a1b12dc86bbf8e495c"
+  },
+  "admit": "Keep the original complete model answer only when it ends below the generation limit, executes, and passes at least one native case and fails at least one with a wrong answer. The reference must pass every case.",
+  "additional_training_evidence": "Five complete 065 errors from experiment 066 have independent failing and passing training inputs. Treat translations of one algorithm as one family in evidence counts.",
+  "analysis": "Report every attempt, including timeouts, truncations, skipped negatives and all-correct answers. Publish paired 062 and 065 collection outcomes by slot on the same training prompts.",
+  "candidate_selection": "Freeze the selected training pairs and their source rights before optimization. Evaluate standalone functions on existing and independently frozen new development tasks, with one greedy call and unchanged budgets.",
+  "final_test_accesses": 0,
+  "weights_public": false
+}
