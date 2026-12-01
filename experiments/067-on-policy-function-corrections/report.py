@@ -104,10 +104,16 @@ def training(folder):
               and all(math.isfinite(pair[k]) for k in ("loss","reference_margin","policy_margin")), "Invalid DPO curve.")
     check(hardware["samples"] == metrics["telemetry"]["samples"] and hardware["samples"] > 0,
           "Missing GPU telemetry.")
+    overlap = read(folder / "pair-overlap.json")
+    check(overlap["current_pairs"] == len(pairs) and 0 <= overlap["previous_exact_dpo_pairs"] <= overlap["previous_dpo_prompts"]
+          <= min(len(pairs),overlap["prior_pairs"]) and overlap["different_wrong_answer_or_encoding"] ==
+          overlap["previous_dpo_prompts"] - overlap["previous_exact_dpo_pairs"] and
+          overlap["prompts_absent_from_065_dpo"] + overlap["previous_dpo_prompts"] == len(pairs),
+          "Previously trained preference pairs must be counted explicitly.")
     return {"pairs":len(pairs), "updates":len(updates), "trainable_parameters":metrics["trainable_parameters"],
             "distinct_task_families":design["pair_freeze"]["distinct_task_families"], "by_language":dict(Counter(r["language"] for r in pairs)),
             "pipeline_seconds":metrics["finished_epoch"] - metrics["started_epoch"], "telemetry_samples":hardware["samples"],
-            "saved_reload_greedy_ids_equal":metrics["saved_reload_greedy_ids_equal"]}
+            "saved_reload_greedy_ids_equal":metrics["saved_reload_greedy_ids_equal"], "overlap_with_065_dpo":overlap}
 
 
 def development(folder):
