@@ -1,8 +1,10 @@
 # 27B 编码模型发布目标
 
-**2026-11-29 · 065 正在进行仓库开发对照。** 在已完成的 27 道函数开发题上，底座通过 14 道，065 通过 16 道，新增通过 3 道、退步 1 道。其中另行留出的 9 道开发题两组各通过 7 道。仓库修复能力单独评估，底座和 065 在 6 个仓库的 60 道题上各跑三轮，共 180 组配对。[函数配对结果与曲线](../experiments/065-observed-function-dpo/results/2026-11-29-function-development/) · [仓库开发对照登记](../experiments/065-observed-function-dpo/development-registration.json)
+**2026-12-01 · 065 已完成独立最终验收，质量门槛未通过。** 在 24 道新留出题上，底座与 065 分别通过 2 道和 6 道，新增 4 道、退步 0 道。48 道历史题分别通过 11 道和 19 道，退步 0 道。9 道函数题分别通过 4 道和 4 道。本轮适配器保留为私有备份。[最终验收与提交曲线](../experiments/065-observed-function-dpo/results/2026-12-01-final/) · [预先登记的发布门槛](../experiments/065-observed-function-dpo/final-registration.json)
 
-最近一次完成最终验收的候选是 058。它在 24 道新留出题上净增 3 道，其中 1 道退步。9 道函数回归中两组各通过 7 道，058 的权重保持私有。065 使用另行封存的 12 个仓库家族和 9 道函数题，开发达标后才启动最终评分。[058 最终结果](../experiments/058-read-history-replay/results/2026-11-28-final/) · [065 封存清单校验值与发布门槛](../experiments/065-observed-function-dpo/final-registration.json)
+在六个开发仓库的 60 道题上各运行三轮，底座修对并提交 21/180 次，065 为 43/180 次，提高 12.22 个百分点。此前的 27 道函数开发题中，底座通过 14 道，065 通过 16 道，新增 3 道、退步 1 道。其中另行留出的 9 道开发题两组各通过 7 道。[仓库开发对照与调用曲线](../experiments/065-observed-function-dpo/results/2026-12-01-development/) · [函数配对结果](../experiments/065-observed-function-dpo/results/2026-11-29-function-development/)
+
+此前的 058 在 24 道新留出题上净增 3 道，出现 1 道退步。9 道函数回归中两组各通过 7 道，058 的权重保持私有。[058 最终结果](../experiments/058-read-history-replay/results/2026-11-28-final/)
 
 首个发布物是通过验收的 27B 编码 LoRA，发布到 ModelScope 国际站的 CaptainGreenskin 账号。认证、发布与公开下载均使用该账号所在站点。代码、评测协议、匿名曲线和复现入口保存在 `one-gpu-lm`。模型卡固定底座及 adapter 的版本、许可、依赖和加载命令。合并权重另经导出与加载验证。[ModelScope 发布账号](https://www.modelscope.ai/profile/CaptainGreenskin) · [官方站点说明](https://www.modelscope.cn/skills/modelscope/ms-hub)
 

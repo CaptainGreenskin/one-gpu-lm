@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "final_audit_sha256": "38fcebb7058fb98ddf39bb0c3e2fa6445da881080374b6639b655f0156f5bea4",
+  "final_protocol_sha256": "c07745f7e57ee41e0212f15a0bc0466f9961ccf6e5d1c4458ca61697cfd0c1ad",
+  "started_epoch": 1796089603.1751897,
+  "finished_epoch": 1796106638.2479978,
+  "cohorts": {
+    "fresh": {
+      "pairs": 24,
+      "base_passed": 2,
+      "candidate_passed": 6,
+      "net_gain": 4,
+      "base_format": {
+        "failures": 8,
+        "calls": 282,
+        "rate": 0.028368794326241134
+      },
+      "candidate_format": {
+        "failures": 3,
+        "calls": 263,
+        "rate": 0.011406844106463879
+      },
+      "gained": 4,
+      "regressed": 0
+    },
+    "historical": {
+      "pairs": 48,
+      "base_passed": 11,
+      "candidate_passed": 19,
+      "net_gain": 8,
+      "base_format": {
+        "failures": 13,
+        "calls": 518,
+        "rate": 0.025096525096525095
+      },
+      "candidate_format": {
+        "failures": 4,
+        "calls": 466,
+        "rate": 0.008583690987124463
+      },
+      "gained": 8,
+      "regressed": 0
+    }
+  },
+  "function_passes": {
+    "base": 4,
+    "candidate": 4
+  },
+  "function_pairs": 9,
+  "verified_requests": 1547,
+  "submission_curve": [
+    {
+      "calls": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "calls": 2,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "calls": 3,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "calls": 4,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "calls": 5,
+      "base": 3,
+      "candidate": 13
+    },
+    {
+      "calls": 6,
+      "base": 8,
+      "candidate": 14
+    },
+    {
+      "calls": 7,
+      "base": 9,
+      "candidate": 21
+    },
+    {
+      "calls": 8,
+      "base": 10,
+      "candidate": 21
+    },
+    {
+      "calls": 9,
+      "base": 11,
+      "candidate": 21
+    },
+    {
+      "calls": 10,
+      "base": 11,
+      "candidate": 21
+    },
+    {
+      "calls": 11,
+      "base": 11,
+      "candidate": 23
+    },
+    {
+      "calls": 12,
+      "base": 13,
+      "candidate": 25
+    }
+  ],
+  "quality_gate_passed": false,
+  "failed_quality_checks": [
+    "legacy"
+  ],
+  "pending_release_checks": [
+    "rights_and_secret_scan_pass",
+    "save_reload_greedy_match",
+    "single_training_seed_and_repository_cluster_limits_disclosed"
+  ],
+  "weights_public": false,
+  "final_test_opened": true
+}
