@@ -13,3 +13,5 @@ Run `python3 experiments/071-correction-span-supervision/report.py` from the rep
 **Measured transfer.** On twelve new functions the base, 065, whole-answer and correction-span arms solved 2, 4, 5, 5 respectively. [Paired scores and curves](results/2026-12-02-independent-transfer/)
 
 **组合开发题错误回放。** 24 份原始输出在 CPU 上重新执行。[错误类型、预算与逐题结果](results/2026-12-02-composed-errors/)
+
+**Measured development.** The prespecified span checkpoint solved 14/27 and 5/9 on the two function panels and missed the registered development gate. [Matched results and curves](results/2026-12-02-function-development/)
