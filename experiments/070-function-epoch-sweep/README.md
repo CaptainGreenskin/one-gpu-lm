@@ -8,4 +8,8 @@ Eighteen newly authored calibration functions span Python, JavaScript and C++17.
 
 The checkpoint with the most complete calibration functions advances. Ties use the total number of passing assertions and then the earliest epoch. Only that checkpoint proceeds to the established 27+9 function development comparison. The original repository and official final criteria govern release.
 
+All three runs use one training seed. On the shared first 64 records, the largest absolute difference in per-record loss between the one- and four-epoch runs was 0.00608. On the first 128 records it was 0.00582 between the two- and four-epoch runs. Each fully solved calibration function moves the selection score by 5.6 percentage points. [Shared training prefixes](results/2026-12-02-training/common-prefix.json)
+
 From the repository root, run `python3 experiments/070-function-epoch-sweep/report.py` to check the protocol and available measurements. [Design and budgets](design.json) · [Native training registration](training-registration.json) · [Reused training diagnostic](../069-grounded-function-distillation/results/2026-12-02-training-fit/)
+
+**Measured training.** The three corrected-data runs completed 16, 32 and 64 optimizer steps. The combined measured training-loop time was 10.90 minutes. All three saved adapters passed an independent tensor restore. [Training curves and costs](results/2026-12-02-training/)
