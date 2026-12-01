@@ -1,0 +1,85 @@
+{
+  "sizes": {
+    "seen": 24,
+    "new": 12,
+    "collection": 64
+  },
+  "requests": {
+    "065": 100,
+    "base": 36,
+    "072": 36
+  },
+  "inputs_sha256": "ce6d35d196fbfd6450531da743dfa54f86238a2b5384e947d49e9652a9c07ab0",
+  "fixtures_sha256": "d81786d5d1de65d00dcb8b79403561e4703701ad7a324d9f055723ecabbc6b13",
+  "old_admission_sha256": "ec388c93cc85679c225b8d07a29ea2c889493f040270c678a146b0424bfd0446",
+  "fresh_admission_sha256": "a9cc4682771bc2b7486b4a3f1a66f7ee0b6a60e7318d4835759101ea8d6dc989",
+  "source_revisions": {
+    "python": "479f11b44b02337b0413e805b948491c2179615a",
+    "javascript": "e9f371a689e9393d0903b944da8a2d3deb4a7841",
+    "cpp": "3ad5d0e99c0972b7e429d30c9539954207238b37",
+    "problem-specifications": "58a752d5d7678acddf1e8b11009319eaec364520"
+  },
+  "prior_commit": "e1185371edb1dc112bc024e4d273dccdefe9fb5e",
+  "new_source_candidates": 40,
+  "new_native_modules_accepted": 28,
+  "selected_languages": {
+    "seen": {
+      "javascript": 8,
+      "cpp": 8,
+      "python": 8
+    },
+    "new": {
+      "cpp": 4,
+      "javascript": 4,
+      "python": 4
+    },
+    "collection": {
+      "python": 35,
+      "javascript": 23,
+      "cpp": 6
+    }
+  },
+  "cases_by_group": {
+    "seen": 310,
+    "new": 147,
+    "collection": 1204
+  },
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    },
+    "072": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "644970078197af9449c958c1f5b54f42e7120ecc7dece48a0f9027fe2d9b4aef"
+    }
+  },
+  "adapter_integrity_sha256": {
+    "065": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+    "072": "9692bec319bdad6a28b63bf8bbea4a0f01770a284d57a881af2dea9ae22eb4b6"
+  },
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "native_checker_sha256": "6fa051be0f5f98a74bbac8933f16693aaa44b2c837650e21680921ffff5bee42",
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb",
+    "072": "deead1921cc8bf7a491e8a93cc33e5e328efcaed352942d5205fc97c73629180"
+  },
+  "max_input_tokens": 8192,
+  "max_new_tokens": 512,
+  "decoding": "greedy",
+  "physical_requests": 172,
+  "primary_metric": "All original native tests pass, with exactly the admitted count and zero skips.",
+  "paired_comparison": "Score base, 065 and 072 on the same seen and new prompts. Report paired gains, losses and counts separately by stratum. Seen scores measure training fit. New topics are development only.",
+  "additional_collection": "065 gets one initial generation per remaining admitted training module. These nonpaired requests only collect training failures.",
+  "further_training": "Only designated train prompts and their verified outputs can enter a later curriculum. Every new transfer topic is reserved. The formal function, repository and official final gates remain in force.",
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false,
+  "source_sha256": {
+    "experiments/073-native-module-rollouts/protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "experiments/073-native-module-rollouts/generate.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "experiments/073-native-module-rollouts/grade.py": "fe9d50a1348d16044936deca97d5ab895f0fac191e72850e5e76651df3391846"
+  }
+}
