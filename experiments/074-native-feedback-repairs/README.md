@@ -20,3 +20,5 @@
 从仓库根目录运行 `python3 -B experiments/074-native-feedback-repairs/report.py`，可核对分组规则、两种提示的差别和生成预算。逐题结果公布后，同一命令会复算两组各自修对的题数，以及只有一组修对的题数。
 
 065 仅复查代码修对 1/18 个训练模块，额外给一条实际报错后修对 5/18 个。 [测量记录与曲线](results/2026-12-02-native-repairs/)
+
+[真实报错让哪些训练错题发生了代码修改](results/2026-12-02-repair-edits/)。
