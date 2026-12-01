@@ -40,6 +40,7 @@ python3 -B scripts/verify_development_report.py \
 | 在自己的中文文档上测过拟合和训练遍数 | [训练与留出文档各放一个目录](experiments/007-document-curves/#用自己的文档跑) · [独立测试上的早停对照](experiments/008-online-early-stop/) |
 | 测 7B 配置在不同上下文长度下的显存和吞吐 | [全参数更新、LoRA 与重算的对照](experiments/010-7b-context-scaling/) |
 | 用自己的仓库任务比较底座和适配器 | [任务格式、离线判分与恢复](repo_lab/) · [27B 训练操作手册](docs/27b-training.md) · [换底座的检查项](docs/model-upgrades.md) |
+| 用上游原生测试检查模型写出的 Python、JavaScript 或 C++ 模块 | [在 Linux 上用自己的答案运行测试](experiments/072-native-api-curriculum/#在自己的-linux-机器上复核一个模块) · [三个参考答案和三个未完成版本的实测结果](experiments/072-native-api-curriculum/results/2026-12-02-native-admission/cli-smoke.json) |
 
 ## 如何贡献
 

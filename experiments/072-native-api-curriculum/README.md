@@ -18,4 +18,12 @@ Python 使用标准库 unittest。JavaScript 使用 Node 和 Jest 30.2.0，并�
 
 训练资料的上游提交见汇总 JSON。仓库提供核验代码、曲线与匿名计数。[Python 上游](https://github.com/exercism/python) · [JavaScript 上游](https://github.com/exercism/javascript) · [C++ 上游](https://github.com/exercism/cpp)
 
+## 在 CPU 上复算公开结果
+
+从项目根目录运行下面的命令，只需要 Python 标准库。脚本从逐模块记录重新统计通过的上游测试数，再从逐条训练记录加总输入和监督 token。有开发评测结果时，它还会从逐题表复算各模型的通过数、相对 065 的得失和晋级判定。
+
+```bash
+python3 -B experiments/072-native-api-curriculum/report.py
+```
+
 **072 完成单卡训练并通过两次恢复检查。** [数据与曲线](results/2026-12-02-training/)
