@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+072 用 88 个通过上游原生测试的模块和 32 段仓库操作继续训练。原有 27 道函数开发题通过 15 道，另 9 道通过 3 道，低于预定的 17 道和 7 道。与 065 逐题对照，072 新做对 2 道，退步 5 道。[完整对照和曲线](experiments/072-native-api-curriculum/results/2026-12-02-function-development/) · [前 18 题中改变结论的四道题](experiments/072-native-api-curriculum/results/2026-12-02-function-development/changed-answers.md)
+
 069 尝试把看到反例后写对的代码蒸馏到单轮回答中。36 道同预算函数开发题中，底座和 065 各通过 21 道，069 通过 17 道。相对 065，069 新做对 2 道、退步 6 道，本轮止于开发验收。[069 配对结果及曲线](experiments/069-grounded-function-distillation/results/2026-12-01-function-development/)
 
 054 在六个新仓库家族的 60 道题上各跑三轮。底座修对并提交 **38/180（21.1%）**，LoRA 为 **77/180（42.8%）**。增幅 **21.67 个百分点**，配对 95% 区间为 **+6.67 至 +38.33 个百分点**，通过开发门槛。39 次净增全部来自单文件任务，11 道必要多文件题两组均未完成。[逐题结果、曲线与卡时](experiments/054-expanded-repair-sft/results/2026-11-26-development/)

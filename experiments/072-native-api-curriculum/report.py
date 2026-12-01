@@ -89,6 +89,26 @@ def audit_training(path, registration):
     assert not evidence['weights_public'] and not lineage['weight_publication_approved']
 
 
+def audit_changed_answers(path, rows):
+    replay = load(path)
+    scores = {(r['suite'], int(r['slot']), r['model']): r for r in rows}
+    cases = {(suite, slot) for suite, slot, _ in scores if suite in ('initial', 'composed')}
+    changed = {(suite, slot) for suite, slot in cases
+               if scores[suite, slot, '065']['passed'] != scores[suite, slot, '072']['passed']}
+    assert replay['screened_tasks'] == len(cases)
+    assert {(r['suite'], r['slot']) for r in replay['changes']} == changed
+    assert len(replay['changes']) == len(changed) and replay['native_rescores'] == 2 * len(changed)
+    assert replay['new_generations'] == replay['optimizer_updates'] == replay['final_test_accesses'] == 0
+    for change in replay['changes']:
+        assert set(change['models']) == {'065', '072'}
+        for model, observation in change['models'].items():
+            row = scores[change['suite'], change['slot'], model]
+            assert change['language'] == row['language'] and observation['reason'] == row['reason']
+            assert observation['passed'] == bool(int(row['passed']))
+            assert observation['output_tokens'] == int(row['output_tokens'])
+            assert observation['passed_cases'] == int(row['passed_cases']) <= change['cases']
+
+
 def audit_development(path):
     summary = load(path / 'summary.json')
     rows = csv_rows(path / 'development.csv')
@@ -107,6 +127,9 @@ def audit_development(path):
     old, separate = (summary['panels'][label]['passed'] for label in ('existing','fresh'))
     assert summary['function_gate_passed'] == (old['072'] > old['065'] and separate['072'] >= max(separate['base'],separate['065']))
     assert summary['new_model_calls'] == 36 and summary['final_test_accesses'] == 0
+    replay = path / 'changed-answers.json'
+    if replay.is_file():
+        audit_changed_answers(replay, rows)
 
 
 if __name__ == '__main__':

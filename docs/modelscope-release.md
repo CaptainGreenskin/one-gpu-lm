@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+**2026-12-02 · 072 原生模块训练。** 单卡完成 30 次参数更新，训练环节用时 181.6 秒，992 个适配器张量已在工作站外恢复校验。原有开发题通过 15/27，另行留出的开发题通过 3/9，低于 17/27 和 7/9 的门槛。此次独立最终测试访问次数为零，权重保留在私有备份中。[训练回执](../experiments/072-native-api-curriculum/results/2026-12-02-training/) · [完整开发对照](../experiments/072-native-api-curriculum/results/2026-12-02-function-development/) · [八份答案的原生回放](../experiments/072-native-api-curriculum/results/2026-12-02-function-development/changed-answers.md)
+
 **2026-12-02 · 071 修复片段监督。** 片段监督主候选在原有 27 题通过 14，另 9 题通过 5。本轮止于函数开发门槛。 [测量与曲线](../experiments/071-correction-span-supervision/results/2026-12-02-function-development/)
 
 **2026-12-02 · 070 训练遍数。** 已选 070 在原有 27 题通过 14，另 9 题通过 4。本轮结束于函数开发门槛。 [测量与曲线](../experiments/070-function-epoch-sweep/results/2026-12-02-function-development/)
