@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**2026-12-02 · 070 训练遍数。** 新增 18 道选型题，1、2、4 遍分别通过 11、8、11 道。按登记规则选择 1 遍。 [测量与曲线](../experiments/070-function-epoch-sweep/results/2026-12-02-epoch-comparison/)
+**2026-12-02 · 070 训练遍数。** 已选 070 在原有 27 题通过 14，另 9 题通过 4。本轮结束于函数开发门槛。 [测量与曲线](../experiments/070-function-epoch-sweep/results/2026-12-02-function-development/)
 
 **2026-12-01 · 069 执行反馈蒸馏。** 已有 27 题中底座、065、069 各过 14、16、13 道，另 9 题各过 7、5、4 道。069 未达到已登记的函数开发门槛。 [匿名结果与曲线](../experiments/069-grounded-function-distillation/results/2026-12-01-function-development/)
 

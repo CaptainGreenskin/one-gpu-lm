@@ -19,3 +19,5 @@ A post-training reference audit found that one Python target changed literal und
 On eight familiar training specifications, the 1-, 2- and 4-epoch answers passed 312, 428 and 447 of 623 supplemental cases. On the original 161 cases, the same answers passed 120, 116 and 104. This retrospective comparison reused 40 archived responses across five models. It shows how sensitive an apparent gain can be to the inputs used for grading. [Per-model counts, execution receipts and chart](results/2026-12-02-training-contracts/)
 
 **Measured sweep.** On the 18 calibration functions, base, 065 and the 1-, 2- and 4-epoch adapters solved 11, 11, 11, 8, 11, respectively. Training-error acquisition was 0, 2, 3, 4 of 20. The registered rule selected 1 epoch(s). [Paired results, costs and curves](results/2026-12-02-epoch-comparison/)
+
+**Measured development.** Base, 065 and the selected 070 checkpoint solved 14, 16 and 14 of the existing 27 functions and 7, 5 and 4 of the separate nine. The candidate missed the prespecified function gate. [Paired downstream results](results/2026-12-02-function-development/)
