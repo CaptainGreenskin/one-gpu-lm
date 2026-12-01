@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**066 进展。** 27B LoRA 已从 065 续训 12 步，并完成工作站外恢复。开发对照使用相同的 27 道函数题，每题只生成一次。[训练结果](../experiments/066-multilingual-function-practice/results/2026-12-01-training/)
+**066 进展。** 27 道函数开发题中，底座通过 14 道，065 通过 16 道，066 通过 15 道。 三组采用完全相同的原始提示和生成预算。此次函数对照属于开发阶段，066 的最终测试继续封存。[续训记录](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [逐题配对与曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/)
 
 **2026-12-01 · 065 已完成独立最终验收，质量门槛未通过。** 在 24 道新留出题上，底座与 065 分别通过 2 道和 6 道，新增 4 道、退步 0 道。48 道历史题分别通过 11 道和 19 道，退步 0 道。9 道函数题分别通过 4 道和 4 道。本轮适配器保留为私有备份。[最终验收与提交曲线](../experiments/065-observed-function-dpo/results/2026-12-01-final/) · [预先登记的发布门槛](../experiments/065-observed-function-dpo/final-registration.json)
 

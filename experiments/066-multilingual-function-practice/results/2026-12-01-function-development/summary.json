@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "phase": "development",
+  "measurements": {
+    "tasks": 27,
+    "model_generations_066": 27,
+    "suites": {
+      "initial": {
+        "tasks": 6,
+        "models": {
+          "base": {
+            "passed": 6,
+            "hit_limit": 0
+          },
+          "065": {
+            "passed": 6,
+            "hit_limit": 0
+          },
+          "066": {
+            "passed": 6,
+            "hit_limit": 0
+          }
+        },
+        "paired_066_against": {
+          "base": {
+            "gains": 0,
+            "losses": 0
+          },
+          "065": {
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "composed": {
+        "tasks": 12,
+        "models": {
+          "base": {
+            "passed": 1,
+            "hit_limit": 10
+          },
+          "065": {
+            "passed": 3,
+            "hit_limit": 4
+          },
+          "066": {
+            "passed": 2,
+            "hit_limit": 2
+          }
+        },
+        "paired_066_against": {
+          "base": {
+            "gains": 1,
+            "losses": 0
+          },
+          "065": {
+            "gains": 1,
+            "losses": 2
+          }
+        }
+      },
+      "independent": {
+        "tasks": 9,
+        "models": {
+          "base": {
+            "passed": 7,
+            "hit_limit": 2
+          },
+          "065": {
+            "passed": 7,
+            "hit_limit": 0
+          },
+          "066": {
+            "passed": 7,
+            "hit_limit": 0
+          }
+        },
+        "paired_066_against": {
+          "base": {
+            "gains": 1,
+            "losses": 1
+          },
+          "065": {
+            "gains": 2,
+            "losses": 2
+          }
+        }
+      }
+    },
+    "by_interface": {
+      "integer_vector_to_integer": {
+        "tasks": 7,
+        "passed": {
+          "base": 3,
+          "065": 3,
+          "066": 2
+        },
+        "gains_vs_065": 1,
+        "losses_vs_065": 2
+      },
+      "other_input_or_output_shape": {
+        "tasks": 20,
+        "passed": {
+          "base": 11,
+          "065": 13,
+          "066": 13
+        },
+        "gains_vs_065": 2,
+        "losses_vs_065": 2
+      }
+    },
+    "total_passed": {
+      "base": 14,
+      "065": 16,
+      "066": 15
+    }
+  },
+  "evidence": {
+    "prior_public_scores_sha256": "18bf48e3ff5626691678d0930ebf8ef4222771fcfd3aa323ce6add530289404c",
+    "training_protocol_sha256": "5e85a68ae7a8c1325eb5d75d1c5c0a25680422f88f2d457f8cc58b99d02b9e23",
+    "prior_public_report_commit": "0b26f327d13fc3ce77a0c1e76fea10fcee9b478f",
+    "final_test_accesses": 0,
+    "weights_public": false
+  }
+}
