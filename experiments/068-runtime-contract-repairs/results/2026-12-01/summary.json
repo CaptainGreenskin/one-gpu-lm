@@ -1,0 +1,44 @@
+{
+  "arms": {
+    "review": {
+      "tasks": 7,
+      "all_cases_pass": 0,
+      "eligible_complete_answers": 0,
+      "original_only_tasks_pass": 0,
+      "original_cases_pass": 41,
+      "new_probes_pass": 15,
+      "previously_passing_cases_retained": 41,
+      "hit_generation_limit": 0,
+      "input_tokens": 2759,
+      "generated_tokens": 1207,
+      "terminal_reasons": {
+        "runtime_error": 7
+      }
+    },
+    "feedback": {
+      "tasks": 7,
+      "all_cases_pass": 2,
+      "eligible_complete_answers": 2,
+      "original_only_tasks_pass": 2,
+      "original_cases_pass": 44,
+      "new_probes_pass": 19,
+      "previously_passing_cases_retained": 41,
+      "hit_generation_limit": 0,
+      "input_tokens": 3004,
+      "generated_tokens": 1228,
+      "terminal_reasons": {
+        "ok": 2,
+        "runtime_error": 5
+      }
+    }
+  },
+  "both_pass": 0,
+  "feedback_only": 2,
+  "review_only": 0,
+  "neither_pass": 5,
+  "distinct_tasks_with_eligible_answers": 2,
+  "total_new_model_calls": 14,
+  "training_only": true,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0
+}

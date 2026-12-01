@@ -1,0 +1,23 @@
+{
+  "deduplication": "One row per original task and exact corrected program, retaining both teacher receipts when identical.",
+  "target_prompt": "The original single user message. The draft, failed case, and diagnostic are present only during teacher collection.",
+  "complete_below_cap_answers": 2,
+  "distinct_training_targets": 2,
+  "distinct_original_tasks": 2,
+  "by_language": {
+    "python": 2
+  },
+  "native_case_executions": 36,
+  "matched_original_prefixes": 2,
+  "supervised_tokens": 291,
+  "source_prompts_previously_used_in_training_collection": 2,
+  "distinct_prompts_present_in_065_or_067_dpo": 0,
+  "exact_extracted_targets_previously_chosen_for_same_prompt_in_065_or_067_dpo": 0,
+  "exact_matches_to_existing_source_reference": 0,
+  "training_inputs_sha256": "3fbab2db1c3cf30875aad863c5dbbc7d860726fb6476a34dfd941c9dd75c904d",
+  "rights_manifest_sha256": "1dd36683188ac6c8f715085453a3c4bc4ad8c2dc75ea418f03a2a7d3580e9549",
+  "training_split_only": true,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_published": false
+}

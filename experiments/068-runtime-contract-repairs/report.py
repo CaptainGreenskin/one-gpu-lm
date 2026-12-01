@@ -104,6 +104,27 @@ def render(rows, directory):
     plt.close(fig)
 
 
+def verify_evidence(directory, rows, design, summary):
+    audit=json.loads((directory/'execution-audit.json').read_bytes())
+    intake=json.loads((directory/'distillation-intake.json').read_bytes())
+    with (directory/'draft-comparison.csv').open(newline='') as stream:
+        copies=[{k:int(v) for k,v in row.items()} for row in csv.DictReader(stream)]
+    assert {r['task'] for r in copies}==set(range(1,design['original_training_tasks']+1))
+    assert len(copies)==audit['distinct_verified_prefix_pairs']==design['original_training_tasks']
+    assert all(row['distinct_verified_prefixes']==1 for row in copies)
+    assert audit['original_prompt_plus_draft_review']==sum(r['review_copied'] for r in copies)
+    assert audit['original_prompt_plus_draft_and_error']==sum(r['feedback_copied'] for r in copies)
+    assert audit['between_arm_identical_code']==sum(r['identical_between_arms'] for r in copies)
+    assert audit['physical_second_attempt_calls']==audit['matched_payload_and_serving_prefixes']==len(rows)
+    assert audit['replayed_native_case_executions']==design['native_assertions']
+    assert audit['independently_repaired_reference_checks']==audit['pinned_original_reference_checks']==design['native_assertions']//2
+    assert sum(x['eligible_complete_answers'] for x in summary['arms'].values())==intake['complete_below_cap_answers']
+    assert intake['distinct_original_tasks']==summary['distinct_tasks_with_eligible_answers']
+    assert intake['distinct_original_tasks']<=intake['distinct_training_targets']<=intake['complete_below_cap_answers']
+    assert intake['matched_original_prefixes']==intake['distinct_training_targets']
+    assert intake['optimizer_updates']==audit['optimizer_updates']==intake['final_test_accesses']==audit['final_test_accesses']==0
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write',action='store_true')
@@ -120,6 +141,7 @@ def main():
         else:
             assert json.loads(location.read_bytes())==summary
             assert path.with_name('paired-recovery.png').stat().st_size > 0
+            verify_evidence(path.parent,rows,design,summary)
     print('Paired runtime repair contract verified.')
 
 

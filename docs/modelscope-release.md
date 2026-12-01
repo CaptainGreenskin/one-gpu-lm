@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+**2026-12-01 · 068 测了真实报错能帮 065 修回几道训练题。** 同样给一次复查机会，只给旧代码时 7 道全部原样交回。额外给一条实际报错后修对 2/7，另外 5 道仍交回原代码。两份成功实现作为原始单轮请求的答案，再次通过各自全部用例，共 36 次。068 没有更新参数或开启最终测试，研究起点仍是 065。[配对曲线和逐题结果](../experiments/068-runtime-contract-repairs/) · [蒸馏样本核验](../experiments/068-runtime-contract-repairs/results/2026-12-01/distillation-intake.json)
+
 **2026-12-01 · 067 完成函数开发对照。** 已有 27 题上，底座、065、067 分别通过 14、16、15 道。新留出的 9 题上分别通过 7、5、6 道。本轮止于函数开发门槛，保留 065 作为研究起点。 [训练题逐项对照](../experiments/067-on-policy-function-corrections/results/2026-12-01-collection/) · [偏好训练曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-training/) · [36 道开发题与曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-function-development/) · [候选决定](../experiments/067-on-policy-function-corrections/development-decision.json)
 
 **2026-12-01 · 066 在函数开发对照后收尾，保留 065 作为后续训练起点。** 同预算下，底座通过 14/27 道，065 通过 16/27 道，066 通过 15/27 道。066 相对 065 新增 3 道成功，同时失去 4 道原有成功。066 的独立最终测试继续封存，权重已在工作站外恢复验证。[续训记录](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [配对结果与曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/) · [候选选择与回执核对](../experiments/066-multilingual-function-practice/development-decision.json)
