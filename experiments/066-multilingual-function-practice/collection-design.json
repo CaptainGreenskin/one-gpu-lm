@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_experiment": "065",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "training_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "training_functions": 36,
+  "independent_algorithm_families": 12,
+  "languages": {
+    "python": 12,
+    "javascript": 12,
+    "cpp": 12
+  },
+  "native_assertions": 720,
+  "input_sha256": "480d6857bd5465833d237797d58bf6879e17fdf5c268381408a472227c1305e3",
+  "rights_sha256": "06a2e44d2d2a0d1100cc515af7b2ebae61e9612e7b9bbfee0de903ac1ad92fb2",
+  "sample_calls_per_task": 1,
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "decode": "greedy",
+  "maximum_pipeline_seconds": 7200,
+  "generation_timeout_seconds": 180,
+  "late_receipt_seconds": 180,
+  "admissible_negative": "Completed below cap, passes at least one assertion and returns a wrong answer on another.",
+  "correct_target": "All twenty independently labeled assertions must pass on the native toolchain.",
+  "training_design": "Continue the 065 adapter on all verified compact reference functions with existing training-only repository replay. Collect and report native parent errors independently of the inclusion of positive targets.",
+  "development_comparator": "Keep the prior 27 function development prompts, base/065 controls, single-call profile and raw score per suite. A subsequent adapter requires separate repository development and fresh sealed final qualification.",
+  "development_and_final_inputs_excluded": true,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
