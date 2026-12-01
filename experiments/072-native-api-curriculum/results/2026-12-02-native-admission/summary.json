@@ -1,0 +1,65 @@
+{
+  "screened_modules": 138,
+  "screened_source_exercises": 58,
+  "layout_skips_before_screening": 1,
+  "accepted_modules": 88,
+  "accepted_source_exercises": 48,
+  "passed_native_tests": 1514,
+  "languages": {
+    "python": {
+      "screened": 56,
+      "admitted": 43,
+      "tests": 804,
+      "partial_controls": 31
+    },
+    "javascript": {
+      "screened": 53,
+      "admitted": 31,
+      "tests": 567,
+      "partial_controls": 24
+    },
+    "cpp": {
+      "screened": 29,
+      "admitted": 14,
+      "tests": 143,
+      "partial_controls": 7
+    }
+  },
+  "partial_mutation_controls": 62,
+  "exclusions": {
+    "token_budget": 44,
+    "reference_timeout": 1,
+    "unchanged_starter_passes": 1,
+    "reference_module_load_error": 1,
+    "reference_invalid_test_output": 1,
+    "reference_compile_error": 1,
+    "reference_incomplete_cpp_discovery": 1
+  },
+  "upstream_file_hashes_rechecked": 534,
+  "verified_notice_paths": 35,
+  "source_revisions": {
+    "python": "479f11b44b02337b0413e805b948491c2179615a",
+    "javascript": "e9f371a689e9393d0903b944da8a2d3deb4a7841",
+    "cpp": "3ad5d0e99c0972b7e429d30c9539954207238b37",
+    "problem-specifications": "58a752d5d7678acddf1e8b11009319eaec364520"
+  },
+  "official_upstream_tree_sha": {
+    "python": "cf524df0e8277270c36b20171f2af1554a73d71d",
+    "javascript": "ae8354c8186ad1bf0daf7e83a1dc01fab7a00caf",
+    "cpp": "10c033440cc989c3a5bfb2327dc0a8d1ec3eb985",
+    "problem-specifications": "89a4e83d2bc699aae4025bb4d45262b49e1c84ac"
+  },
+  "test_tools": {
+    "node": "v24.22.2",
+    "cpp": "11.4.0",
+    "python": "Python 3.10.12",
+    "jest": "30.2.0"
+  },
+  "runtime_lock_sha256": "05e0426321edf6087bd44e8c4b8d0b81648e08c18b3d39b4e3d568e4680dfc70",
+  "source_bundle_sha256": "d6d675d221a39885f8ab0f7a444871507b2a11b746f9cc9e8d530255316920f6",
+  "cpu_admission_sha256": "ec388c93cc85679c225b8d07a29ea2c889493f040270c678a146b0424bfd0446",
+  "model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
