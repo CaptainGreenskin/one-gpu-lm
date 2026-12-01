@@ -1,0 +1,45 @@
+{
+  "pairs": 62,
+  "topics": 42,
+  "languages": {
+    "python": 31,
+    "javascript": 24,
+    "cpp": 7
+  },
+  "passed_reference_tests": 1262,
+  "passed_control_tests": 696,
+  "admission_sha256": "ec388c93cc85679c225b8d07a29ea2c889493f040270c678a146b0424bfd0446",
+  "training_intake_sha256": "f43bdea6b5bc0f01ddf09e77d7cfca184cb3cc0344db5d6776b8b9405bff116f",
+  "pairs_sha256": "68b9c289c6c9fd27beb880efd40d2b722ffe066d25124c18eb4c73af791fda14",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "candidate_weights": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    },
+    "072": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "644970078197af9449c958c1f5b54f42e7120ecc7dece48a0f9027fe2d9b4aef"
+    }
+  },
+  "candidate_integrity": {
+    "065": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+    "072": "9692bec319bdad6a28b63bf8bbea4a0f01770a284d57a881af2dea9ae22eb4b6"
+  },
+  "scorer_sha256": "e8cba912d27d1b9623cf37fdc9374bbd0c9d5ac1868cc7a653c834ac261ffe99",
+  "development_commit": "e1185371edb1dc112bc024e4d273dccdefe9fb5e",
+  "scope": "Every native 072 training module with a verified partially passing synthetic one-edit control. The student saw the correct answers during training.",
+  "statistic": "At the first differing token after the identical prompt and shared correct-code prefix, take the reference logit minus the control logit. Report per-checkpoint positive, tied and negative counts, median, and within-pair 072 minus 065.",
+  "absolute_tie_tolerance_nats": 0.001,
+  "model_order": [
+    "base",
+    "065",
+    "072"
+  ],
+  "forward_passes": 186,
+  "model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
