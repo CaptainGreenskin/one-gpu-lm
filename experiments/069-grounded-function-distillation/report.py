@@ -1,6 +1,9 @@
 """Check the 069 data and evaluation registration without a GPU."""
 
 import json
+import csv
+import math
+from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 
@@ -23,9 +26,98 @@ def registration():
     assert sha256((ROOT/'prompts.py').read_bytes()).hexdigest()==d['prompt_builder_sha256']
     prompt=grounded_prompt('Native interface',{'input':[1],'expected':9},{'returned':2})
     assert 'Native interface' in prompt and '"expected":9' in prompt and '"returned":2' in prompt
+    if (ROOT/'training-reference-audit.json').is_file():
+        edge=read(ROOT/'training-reference-audit.json')
+        assert edge['post_registration'] and edge['registered_target_sha256']!=edge['corrected_target_sha256']
+        assert edge['registered_original_cases_passed']==edge['original_cases']
+        assert 0<edge['registered_supplemental_signed_overflows']<=edge['supplemental_cases']
+        assert edge['widened_reference_cases_passed']==edge['original_cases']+edge['supplemental_cases']
+        assert edge['optimizer_updates']==edge['final_test_accesses']==0
     return d
 
 
+def csv_rows(path):
+    with path.open(newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def teacher(folder,design):
+    rows=csv_rows(folder/'teacher.csv')
+    assert [int(r['slot']) for r in rows]==list(range(1,design['training_functions']+1))
+    assert dict(Counter(r['language'] for r in rows))==design['languages']
+    assert dict(Counter(r['failure_type'] for r in rows))==design['original_failure_types']
+    accepted=0
+    by_type=Counter()
+    for r in rows:
+        n,probes,total,extra=map(int,(r['original_n'],r['probes_n'],r['original_pass'],r['probes_pass']))
+        assert 0<=total<=n and 0<=extra<=probes and 0<int(r['input_tokens'])<=design['max_input_tokens']
+        assert 0<int(r['output_tokens'])<=design['max_generated_tokens']
+        complete=total==n and extra==probes and not int(r['hit_limit'])
+        assert bool(int(r['admitted']))==complete
+        if complete:
+            accepted+=1; by_type[r['failure_type']]+=1
+    return {'tasks':len(rows),'teacher_targets':accepted,'fallback_targets':len(rows)-accepted,
+            'teacher_targets_by_prior_failure':dict(sorted(by_type.items())),
+            'copied_prior_draft':sum(int(r['copied_draft']) for r in rows),
+            'hit_output_cap':sum(int(r['hit_limit']) for r in rows),
+            'original_cases_passed':sum(int(r['original_pass']) for r in rows),
+            'original_cases':sum(int(r['original_n']) for r in rows),
+            'additional_probes_passed':sum(int(r['probes_pass']) for r in rows),
+            'additional_probes':sum(int(r['probes_n']) for r in rows)}
+
+
+def training(folder,design):
+    spec,registration=read(ROOT/'training-design.json'),read(ROOT/'training-registration.json')
+    metrics=read(folder/'measurements.json')
+    curve,updates=csv_rows(folder/'records.csv'),csv_rows(folder/'updates.csv')
+    assert spec['reference_trainer_sha256']==sha256((ROOT.parent/'066-multilingual-function-practice'/'train.py').read_bytes()).hexdigest()
+    assert registration['design_sha256']==sha256((ROOT/'training-design.json').read_bytes()).hexdigest()
+    for p,digest in registration['source_sha256'].items():
+        assert sha256((ROOT.parent.parent/p).read_bytes()).hexdigest()==digest
+    assert len(curve)==spec['total_records']==registration['training_records']==metrics['action_records_consumed']
+    assert len(updates)==spec['optimizer_updates']==registration['registered_updates']==metrics['optimizer_steps']
+    assert metrics['saved_reload_greedy_ids_equal'] and metrics['frozen_files_unchanged'] and metrics['restored_off_workstation']
+    assert metrics['input_tokens']==sum(int(r['tokens']) for r in curve)==registration['input_tokens']
+    assert metrics['supervised_tokens']==sum(int(r['supervised_tokens']) for r in curve)==registration['supervised_tokens']
+    assert [int(r['record']) for r in curve]==list(range(1,len(curve)+1))
+    assert [int(r['step']) for r in updates]==list(range(1,len(updates)+1))
+    assert all(math.isfinite(float(r['loss'])) and int(r['update'])==1+i//4 for i,r in enumerate(curve))
+    assert all(int(r['records'])==4 and math.isfinite(float(r['grad_norm'])) for r in updates)
+    assert metrics['notice_inventory_verified'] and metrics['final_test_accesses']==0 and not metrics['weights_published']
+    evidence=teacher(folder,design)
+    assert spec['target_kinds'].get('069_teacher',0)==evidence['teacher_targets']
+    assert spec['target_kinds'].get('verified_fallback',0)==evidence['fallback_targets']
+    assert sum(spec['target_kinds'].values())==spec['function_count']==48
+    return {'functions':spec['function_count'],'repository_actions':spec['repository_replay_records'],
+            'updates':len(updates),'trainable_parameters':metrics['trainable_parameters'],'teacher':evidence}
+
+
+def development(folder):
+    rows=csv_rows(folder/'matched-functions.csv')
+    sizes={'initial':6,'composed':12,'independent':9,'fresh':9}
+    answers={(r['suite'],int(r['slot']),r['model']):int(r['passed']) for r in rows}
+    arms=('base','065','069')
+    expected={(s,i,m) for s,n in sizes.items() for i in range(1,n+1) for m in arms}
+    assert set(answers)==expected and len(rows)==len(expected) and all(v in (0,1) for v in answers.values())
+    assert all(0<int(r['output_tokens'])<=512 for r in rows)
+    panels={}
+    for label,suites in [*[(s,[s]) for s in sizes],('existing',['initial','composed','independent']),('all',list(sizes))]:
+        keys=[(s,i) for s in suites for i in range(1,sizes[s]+1)]
+        passed={m:sum(answers[s,i,m] for s,i in keys) for m in arms}
+        gains=sum(answers[s,i,'069'] and not answers[s,i,'065'] for s,i in keys)
+        losses=sum(answers[s,i,'065'] and not answers[s,i,'069'] for s,i in keys)
+        panels[label]={'tasks':len(keys),'passed':passed,'gains_vs_065':gains,'regressions_vs_065':losses}
+    existing,fresh=panels['existing']['passed'],panels['fresh']['passed']
+    return {'panels':panels,'function_gate_passed':existing['069']>existing['065'] and fresh['069']>=max(fresh['base'],fresh['065']),
+            'final_test_accesses':0,'weights_published':False}
+
+
 if __name__=='__main__':
-    registration()
-    print('Verified the grounded function collection contract.')
+    spec=registration()
+    for path in sorted(ROOT.glob('results/*/records.csv')):
+        assert training(path.parent,spec)==read(path.with_name('summary.json'))
+        assert path.with_name('training.png').is_file()
+    for path in sorted(ROOT.glob('results/*/matched-functions.csv')):
+        assert development(path.parent)==read(path.with_name('summary.json'))
+        assert path.with_name('matched-functions.png').is_file()
+    print('Verified the grounded distillation registration and available results.')
