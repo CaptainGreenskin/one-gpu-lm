@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**074 进展。** 065 仅复查代码修对 1/18 个训练模块，额外给一条实际报错后修对 5/18 个。 [结果与曲线](../experiments/074-native-feedback-repairs/results/2026-12-02-native-repairs/)
+**074 进展。** 074 从 065 接着训练，使用 30 对已执行验证的偏好样本，完成 10 次参数更新。 [结果与曲线](../experiments/074-native-feedback-repairs/results/2026-12-02-training/)
 
 **073 从空白生成完整模块。** 在 24 个训练模块上，底座、065、072 完整通过 15、15、14 个。在同来源的 12 个新主题上分别通过 7、7、5 个。[逐题结果与曲线](../experiments/073-native-module-rollouts/results/2026-12-02-native-modules/)
 
