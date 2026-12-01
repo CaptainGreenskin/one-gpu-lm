@@ -1,0 +1,52 @@
+{
+  "parent_generation_registration_commit": "19d82214253b2ddebc4b44ef2a4074287a675373",
+  "parent_model": "065",
+  "sha256": {
+    "generate.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "native_checker.py": "6fa051be0f5f98a74bbac8933f16693aaa44b2c837650e21680921ffff5bee42",
+    "feedback.py": "6e70f3e020703b54adedb177b3ebef1cd56c87ceaa91a7ea4632ee1b14b3b25f",
+    "replay.py": "80fada37fe2f3350ef906580ac6d9cb429e0e2fa6bf4f2a1dd18f831dab2ec19"
+  },
+  "parent_adapter_files_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "parent_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "registered_training_inputs": {
+    "training_bundle_sha256": "e1edde2e911f77f7eb1ed8d863deef3df09d01bd3e95360812b10a57263b75bc",
+    "training_modules": 88,
+    "checked_training_tests": 1514,
+    "source_admission_sha256": "ec388c93cc85679c225b8d07a29ea2c889493f040270c678a146b0424bfd0446",
+    "previous_input_sha256": "ce6d35d196fbfd6450531da743dfa54f86238a2b5384e947d49e9652a9c07ab0",
+    "development_prompt_overlap": 0,
+    "source_notice_files": 35
+  },
+  "eligible_native_outcomes": [
+    "compile_error",
+    "module_load_error",
+    "partial",
+    "wrong_answer"
+  ],
+  "draft_must_finish_below_output_cap": true,
+  "repeat_native_counts_and_reason_must_match": true,
+  "maximum_observation_characters": 480,
+  "maximum_selected_training_modules": 18,
+  "arms": [
+    "review",
+    "feedback"
+  ],
+  "requests_per_selected_module_per_arm": 1,
+  "max_input_tokens": 8192,
+  "max_new_tokens": 512,
+  "scoring": "All admitted native tests pass with the original test count and zero skips.",
+  "positive_order": [
+    "verified_feedback_repair",
+    "verified_review_repair",
+    "pinned_passing_reference"
+  ],
+  "training_parent": "065",
+  "optimizer_recipe_source": "experiments/067-on-policy-function-corrections/recipe.json",
+  "sealed_final_accesses": 0,
+  "weight_publication_approved": false
+}
