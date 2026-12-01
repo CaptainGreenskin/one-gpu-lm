@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "experiment": "067-on-policy-function-corrections",
+  "parent": {
+    "protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+    "integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+    "source_manifest_sha256": "4aabf09be1c8f584f749a5e682db3349b6865da6e5dd572cf44c1dce38c3182c",
+    "rights_sha256": "e07f9724c83a64a6618cdba2b402630e073237094f280a9e4e2fb6cdb91e9b97",
+    "adapter_files_sha256": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "pair_freeze": {
+    "phase": "frozen_training_only_pairs",
+    "pairs": 15,
+    "distinct_task_families": 13,
+    "rows_sha256": "1b62e09dbdf9e13ede9650513ccb6524ec7dd8f58acca7ff73079b0156a8ef1f",
+    "source_manifest_sha256": "45c83bbad379712895edf5c3fb0fe762f2257b90789ab37aa29d826a651f2bb3",
+    "order_sha256": "42718870e2a1d42f224f07cc1c36971cf04e98f6af83f15ad5dc8d8f60213f7b",
+    "language_counts": {
+      "javascript": 4,
+      "python": 3,
+      "cpp": 8
+    },
+    "pairs_by_pool": {
+      "practice": 5,
+      "mixed": 4,
+      "authored": 6
+    },
+    "native_assertions": 200,
+    "wrong_answer_assertions": 118,
+    "development_prompt_overlap": 0,
+    "parent_profile_sha256": "ac89c9d5333237a72bb88c9899149e3f58f14bc1d0726d7966409238371c1443",
+    "parent_checkpoint_verified": true,
+    "optimizer_updates": 0,
+    "final_test_accesses": 0
+  },
+  "recipe": {
+    "epochs": 1,
+    "seed": 101,
+    "beta": 0.1,
+    "learning_rate": 1e-05,
+    "pairs_per_update": 3,
+    "max_grad_norm": 1.0
+  },
+  "optimizer_updates": 5,
+  "collection_policy_sha256": "a2e812292ebd477624343826655b8610637c81212c18026acac57418f5cc976c",
+  "independent_development_sha256": "959c08679894409ea8331a009a62c3b8eb93414fbdf1e76a331dcd9c5f77d7e0",
+  "release_gate_changed": false,
+  "final_test_opened": false,
+  "weights_public": false
+}
