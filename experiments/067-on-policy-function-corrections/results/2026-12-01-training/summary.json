@@ -1,0 +1,27 @@
+{
+  "phase": "training",
+  "measurements": {
+    "pairs": 15,
+    "updates": 5,
+    "trainable_parameters": 58363904,
+    "distinct_task_families": 13,
+    "by_language": {
+      "javascript": 4,
+      "python": 3,
+      "cpp": 8
+    },
+    "pipeline_seconds": 124.84204649925232,
+    "telemetry_samples": 25,
+    "saved_reload_greedy_ids_equal": true,
+    "overlap_with_065_dpo": {
+      "prior_pairs": 9,
+      "current_pairs": 15,
+      "previous_dpo_prompts": 9,
+      "previous_exact_dpo_pairs": 1,
+      "different_wrong_answer_or_encoding": 8,
+      "prompts_absent_from_065_dpo": 6
+    }
+  },
+  "final_test_accesses": 0,
+  "weights_public": false
+}
