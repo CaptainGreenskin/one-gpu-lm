@@ -1,0 +1,33 @@
+{
+  "design_sha256": "c486734689683f5620b8e4bcc83e36fe3c64291690a5a85f32e3eb3356222d49",
+  "source_sha256": {
+    "experiments/071-correction-span-supervision/train.py": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba",
+    "experiments/071-correction-span-supervision/design.json": "c486734689683f5620b8e4bcc83e36fe3c64291690a5a85f32e3eb3356222d49",
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4"
+  },
+  "conditions": {
+    "whole": {
+      "protocol_sha256": "f7e265563a989cbf290f442ce328f4d840198e78107e8124a4aa376db2e79ddb",
+      "training_records": 24,
+      "input_tokens": 51881,
+      "supervised_tokens": 3936,
+      "function_supervised_tokens": 1325,
+      "inputs_sha256": "9dffbb8f68167acbc77e18deb423562c5b618db545e796fcd37d1ac4d893248f",
+      "labels_sha256": "a16fdac55aeba0aabc1a8c99d8d5d5b87a719eb07c1ffca8407d379bed1ff449",
+      "registered_updates": 6
+    },
+    "span": {
+      "protocol_sha256": "2102b754d9908b6f497870354981861b348c98fe4fd6bb9a40b6436e306a40dc",
+      "training_records": 24,
+      "input_tokens": 51881,
+      "supervised_tokens": 2908,
+      "function_supervised_tokens": 297,
+      "inputs_sha256": "9dffbb8f68167acbc77e18deb423562c5b618db545e796fcd37d1ac4d893248f",
+      "labels_sha256": "1058156668ceaf601e359ba5e95196a4c6ca70becb2aacbba3d991e9702afd66",
+      "registered_updates": 6
+    }
+  },
+  "previous_optimizer_updates": 0,
+  "final_test_opened": false,
+  "weights_public": false
+}

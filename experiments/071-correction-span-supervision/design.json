@@ -1,0 +1,71 @@
+{
+  "experiment": "071-correction-span-supervision",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "conditions": [
+    "whole",
+    "span"
+  ],
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "template_protocol_sha256": "0d1edbcc31ff047a2c0266a66692ff7df015922abf259f91a6ef97307c66c86e",
+  "engine_sha256": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+  "intake_sha256": "2721cdc25fc7e7c94116f53b9aca81d77f5eacd78f48ae4abec45013bf3b84b4",
+  "encoded_pairs_identity_sha256": "ec40b69af693ba958fd2b8a5ad9223d2e805699e435990bd4ce5e8830ff2361a",
+  "rights_identity_sha256": "f7526e48961e3ae09d52598c84b5fe27ac39ff00701365e8f96acb70c949a4da",
+  "training_rows_sha256": "e987b93f9a5cdfbea80fc2d120fec1c3632c238eb7c8179b8d46e3dc4fb85d2e",
+  "replay_records_sha256": "7cb814c4541300dcd059f66489cea446a8b12a69e197269a05e305af63a9ca1b",
+  "training_repair_bank_commit": "db436a1fa666c82c82d2620f998b332b84ec8d82",
+  "admitted_training_pairs": 8,
+  "verified_native_cases_per_program_bank": 784,
+  "repository_actions": 16,
+  "training_records_per_condition": 24,
+  "optimizer_updates_per_condition": 6,
+  "epochs": 1,
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "function_supervised_tokens": {
+    "whole": 1325,
+    "span": 297
+  },
+  "primary_condition": "span",
+  "whole_objective": "Mean next-token cross-entropy over all assistant tokens of each admitted positive answer.",
+  "span_objective": "On each repair, omit the maximal common prefix and nonoverlapping suffix of the archived wrong answer and the verified repair. Supervise the contiguous chosen edit and the first following retained token, including EOS when applicable.",
+  "controls": "Both arms start from the identical 065 tensors. They consume identical positive IDs, actions, causal histories, order, optimizer settings and six updates. The wrong program only identifies target positions. Repository actions retain their original complete assistant loss. Each record receives equal weight within its four-record update.",
+  "transfer": {
+    "tasks": 12,
+    "languages": {
+      "python": 4,
+      "javascript": 4,
+      "cpp": 4
+    },
+    "native_assertions": 77,
+    "dataset_sha256": "e6a7e3f9cfe093ab8ea67dde6f463b1444d11186dec0220d336f5ccdfae25b4d",
+    "normalized_prompt_matches": 0
+  },
+  "transfer_arms": [
+    "base",
+    "065",
+    "whole",
+    "span"
+  ],
+  "transfer_selection": "Use all twelve unseen development functions for a paired descriptive comparison. The span condition is the prospectively designated primary checkpoint.",
+  "existing_function_gate": "Existing 27: strictly exceed 065 in total and report all initial, composed and independent paired regressions. On the separately frozen nine from 067, match or exceed both controls. Advance to independent six-family repository development only if both panels qualify.",
+  "repository_gate": "Require the previous six-repository equal-budget gate with the full base comparison, followed by a fresh independently sealed official final only upon success.",
+  "calls_per_function_per_arm": 1,
+  "decode": "greedy",
+  "max_input_tokens": 8192,
+  "max_generated_tokens": 512,
+  "final_test_opened": false,
+  "weights_public": false
+}
