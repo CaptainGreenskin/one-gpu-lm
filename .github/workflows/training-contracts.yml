@@ -36,4 +36,5 @@ jobs:
       - run: python experiments/068-runtime-contract-repairs/report.py
       - run: python experiments/069-grounded-function-distillation/report.py
       - run: python experiments/070-function-epoch-sweep/report.py
+      - run: python experiments/070-function-epoch-sweep/check_training_contracts.py
       - run: python -m unittest tests.test_verified_repair_closure

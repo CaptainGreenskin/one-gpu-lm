@@ -12,6 +12,6 @@ We re-executed the five archived answers for each of eight familiar training pro
 
 All 40 responses were matched to the generation requests, token prefixes and served weights. Programs with identical bytes for the same prompt shared one native execution. One JavaScript contract also required that the input remain unchanged on added cases. The other JavaScript contract involving invalid expressions checked whether an error was thrown.
 
-These tasks had already appeared in training. The counts describe behavior across new input values for those tasks. They do not estimate success on an unseen repository. The supplemental cases share eight specifications, so individual cases are not independent model trials.
+All eight specifications had appeared in training. These counts measure how each answer behaves on new inputs from the same specifications. Generalization to unseen repositories requires a separate repository evaluation.
 
 Run `python3 experiments/070-function-epoch-sweep/check_training_contracts.py` from the repository root to reproduce the numerical summary. [Per-task receipts](contract-replay.csv) · [Source measurements](replay-audit.json) · [Chart](training-contracts.png)
