@@ -4,6 +4,7 @@ import csv
 from hashlib import sha256
 import json
 from pathlib import Path
+from statistics import median
 from tempfile import TemporaryDirectory
 
 import check_native_module as checker
@@ -109,6 +110,31 @@ def audit_changed_answers(path, rows):
             assert observation['passed_cases'] == int(row['passed_cases']) <= change['cases']
 
 
+def margin_counts(values, tolerance):
+    return {'positive': sum(v > tolerance for v in values),
+            'tied': sum(abs(v) <= tolerance for v in values),
+            'negative': sum(v < -tolerance for v in values), 'median': median(values)}
+
+
+def audit_edit_scores(path):
+    design = load(ROOT / 'native-edit-design.json')
+    summary = load(path / 'summary.json')
+    rows = csv_rows(path / 'margins.csv')
+    assert len(rows) == design['pairs'] and [int(row['slot']) for row in rows] == list(range(1, len(rows) + 1))
+    assert Counter(row['language'] for row in rows) == design['languages']
+    assert all(0 < int(row['control_tests_passed']) < int(row['reference_tests']) for row in rows)
+    assert sum(int(row['reference_tests']) for row in rows) == design['passed_reference_tests']
+    assert sum(int(row['control_tests_passed']) for row in rows) == design['passed_control_tests']
+    assert summary['forward_passes'] == design['forward_passes'] == 3 * len(rows)
+    assert summary['new_generations'] == summary['optimizer_updates'] == summary['final_test_accesses'] == 0
+    tolerance = design['absolute_tie_tolerance_nats']
+    for model in design['model_order']:
+        assert summary['by_model'][model] == margin_counts([float(row[model]) for row in rows], tolerance)
+    differences = [float(row['072']) - float(row['065']) for row in rows]
+    assert summary['delta_072_vs_065'] == margin_counts(differences, tolerance)
+    assert summary['scoring_rule_sha256'] == digest(ROOT / 'native-edit-design.json')
+
+
 def audit_development(path):
     summary = load(path / 'summary.json')
     rows = csv_rows(path / 'development.csv')
@@ -142,4 +168,6 @@ if __name__ == '__main__':
             audit_training(entry.parent, registration)
     for entry in ROOT.glob('results/*/development.csv'):
         audit_development(entry.parent)
+    for entry in ROOT.glob('results/*/margins.csv'):
+        audit_edit_scores(entry.parent)
     print('Verified native module admissions and available 072 training and development measurements.')

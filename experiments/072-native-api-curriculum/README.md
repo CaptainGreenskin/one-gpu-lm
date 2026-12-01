@@ -29,3 +29,5 @@ python3 -B experiments/072-native-api-curriculum/report.py
 **072 完成单卡训练并通过两次恢复检查。** [数据与曲线](results/2026-12-02-training/)
 
 **072 在原有 27 题通过 15 道，另 9 题通过 3 道。** [数据与曲线](results/2026-12-02-function-development/)
+
+**在 62 个训练模块的首个差异位置上，065 和 072 分别在 60 和 60 对中更偏好正确 token。** [数据与曲线](results/2026-12-02-native-edit-scores/)
