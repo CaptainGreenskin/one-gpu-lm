@@ -15,3 +15,5 @@ From the repository root, run `python3 experiments/070-function-epoch-sweep/repo
 **Measured training.** The three corrected-data runs completed 16, 32 and 64 optimizer steps. The combined measured training-loop time was 10.90 minutes. All three saved adapters passed an independent tensor restore. [Training curves and costs](results/2026-12-02-training/)
 
 A post-training reference audit found that one Python target changed literal underscores and dropped trailing tab characters. It passed 18/18 original cases and 22/72 added cases. All three frozen runs used that recorded target. The future correction passed 72/72 added cases. [Native replay and archive hashes](../069-grounded-function-distillation/results/2026-12-02-verified-repair-pairs/transpose-source-audit.json)
+
+**Measured sweep.** On the 18 calibration functions, base, 065 and the 1-, 2- and 4-epoch adapters solved 11, 11, 11, 8, 11, respectively. Training-error acquisition was 0, 2, 3, 4 of 20. The registered rule selected 1 epoch(s). [Paired results, costs and curves](results/2026-12-02-epoch-comparison/)
