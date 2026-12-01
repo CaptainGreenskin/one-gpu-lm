@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 067 · 用 065 自己的函数误答继续训练 | [采集与准入规则](../experiments/067-on-policy-function-corrections/collection-policy.json) · [九道新开发题的对照设计](../experiments/067-on-policy-function-corrections/independent-development-design.json) · [偏好训练配置](../experiments/067-on-policy-function-corrections/recipe.json) |
 | 066 · 多语言函数示范与仓库操作回放 | [训练登记](../experiments/066-multilingual-function-practice/training-registration.json) · [训练题采样](../experiments/066-multilingual-function-practice/results/2026-12-01-parent-collection/) · [续训曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [配对开发结果](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/) |
 | 065 · 用真实误答做偏好训练 | [训练曲线](../experiments/065-observed-function-dpo/results/2026-11-29-training/) · [27 道函数题的配对结果](../experiments/065-observed-function-dpo/results/2026-11-29-function-development/) · [仓库开发对照登记](../experiments/065-observed-function-dpo/development-registration.json) · [最终验收登记](../experiments/065-observed-function-dpo/final-registration.json) · [180 组仓库开发对照](../experiments/065-observed-function-dpo/results/2026-12-01-development/) · [独立最终验收与曲线](../experiments/065-observed-function-dpo/results/2026-12-01-final/) |
 | 063–064 · 函数偏好样本如何选 | [063 候选答案与上下文诊断](../experiments/063-function-preference/) · [064 从实际生成中采集并验证误答](../experiments/064-observed-function-errors/) |
