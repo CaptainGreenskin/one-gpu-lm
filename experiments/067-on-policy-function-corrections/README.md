@@ -9,3 +9,7 @@ A candidate correction pairs a fully passing reference with an observed answer t
 Run `python experiments/067-on-policy-function-corrections/report.py` at the repository root to verify the public registration. The per-pool designs record the data hashes, adapter hashes and inference budget. The release benchmark stays sealed throughout collection.
 
 The independent development registration covers nine new functions in Python, JavaScript and C++17. All 45 reference assertions passed and all nine deliberately defective controls failed during CPU admission. The registered comparison evaluates the base, 065 and a prospective 067 adapter with identical prompts and budgets.
+
+On the 72 training prompts, 065 solved 38 and produced ten complete partial-pass wrong answers. Twelve other responses were classified as runtime errors. Replaying those twelve on CPU reproduced the same failure reason and the same passing-assertion count on all twelve. Ten had finished below the token limit. These runtime errors were excluded from 067 training. [Paired collection](results/2026-12-01-collection/) · [Runtime replay](training-runtime-replay.json)
+
+The 067 adapter took five updates on 15 preference pairs across 13 task families. Six prompts were new to DPO, eight reused an earlier DPO prompt with a different rejected answer or encoding, and one entire pair repeated. The saved adapter passed GPU reload and off-workstation tensor verification. [Training measurements and curve](results/2026-12-01-training/)

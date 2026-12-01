@@ -1,0 +1,24 @@
+{
+  "analysis": "Retrospective training-only CPU replay of every 065 answer classified as runtime_error at collection.",
+  "collection_commit": "3c04d52b2290bfdd8cbee69282145ec0cf238876",
+  "replayed_tasks": 12,
+  "reproduced_same_reason_and_pass_count": 12,
+  "tasks_below_generation_limit": 10,
+  "by_language": {
+    "python": 9,
+    "javascript": 3
+  },
+  "tasks_exhibiting_each_exception_class": {
+    "IndexError": 1,
+    "KeyError": 2,
+    "SyntaxError": 1,
+    "TypeError": 3,
+    "ValueError": 2,
+    "unclassified_process_error": 3
+  },
+  "classification": "Counts describe tasks, not assertion totals. Unclassified process errors had no recognized exception label.",
+  "additional_model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "used_to_select_067_pairs": false
+}
