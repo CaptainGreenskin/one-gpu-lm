@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+**2026-12-02 · 071 修复片段监督。** 两种监督方式各完成 6 次更新，两份适配器均已在训练工作站之外恢复。 [测量与曲线](../experiments/071-correction-span-supervision/results/2026-12-02-training/)
+
 **2026-12-02 · 070 训练遍数。** 已选 070 在原有 27 题通过 14，另 9 题通过 4。本轮结束于函数开发门槛。 [测量与曲线](../experiments/070-function-epoch-sweep/results/2026-12-02-function-development/)
 
 **2026-12-01 · 069 执行反馈蒸馏。** 已有 27 题中底座、065、069 各过 14、16、13 道，另 9 题各过 7、5、4 道。069 未达到已登记的函数开发门槛。 [匿名结果与曲线](../experiments/069-grounded-function-distillation/results/2026-12-01-function-development/)

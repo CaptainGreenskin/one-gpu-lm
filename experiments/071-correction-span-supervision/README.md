@@ -7,3 +7,5 @@ Two adapters start from the same 065 weights. Each sees the same eight positive 
 Both conditions run one pass and six optimizer updates. The primary checkpoint uses the correction-span rule. Twelve newly authored development functions measure transfer for the base model, 065 and both trained arms with one greedy response each. The primary checkpoint also faces the established 27-function and separate nine-function development panels. The existing six-repository development and independent final release criteria apply.
 
 Run `python3 experiments/071-correction-span-supervision/report.py` from the repository root to reproduce the registration checks and the available measurements. [Training and evaluation design](design.json) · [Matched native registration](training-registration.json)
+
+**Measured training.** Both objectives completed six updates from identical starting weights on 51,881 input tokens per run. Both saved adapters passed independent recovery. [Measurements, provenance and curve](results/2026-12-02-training/)

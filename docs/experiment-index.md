@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 071 · 比较整段答案和修复片段监督 | [等预算对照与曲线](../experiments/071-correction-span-supervision/) |
 | 070 · 比较相同训练记录的 1、2、4 遍 | [规则、曲线和同预算对照](../experiments/070-function-epoch-sweep/) |
 | 069 · 将带执行反馈的修复蒸馏为单轮答案 | [规则、曲线与匿名结果](../experiments/069-grounded-function-distillation/) |
 | 068 · 用一次真实报错帮助 065 纠错 | [配对规则与曲线](../experiments/068-runtime-contract-repairs/) · [逐题结果](../experiments/068-runtime-contract-repairs/results/2026-12-01/attempts.csv) · [单轮蒸馏样本核验](../experiments/068-runtime-contract-repairs/results/2026-12-01/distillation-intake.json) |
