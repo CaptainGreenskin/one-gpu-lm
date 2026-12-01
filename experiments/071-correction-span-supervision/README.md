@@ -11,3 +11,5 @@ Run `python3 experiments/071-correction-span-supervision/report.py` from the rep
 **Measured training.** Both objectives completed six updates from identical starting weights on 51,881 input tokens per run. Both saved adapters passed independent recovery. [Measurements, provenance and curve](results/2026-12-02-training/)
 
 **Measured transfer.** On twelve new functions the base, 065, whole-answer and correction-span arms solved 2, 4, 5, 5 respectively. [Paired scores and curves](results/2026-12-02-independent-transfer/)
+
+**组合开发题错误回放。** 24 份原始输出在 CPU 上重新执行。[错误类型、预算与逐题结果](results/2026-12-02-composed-errors/)
