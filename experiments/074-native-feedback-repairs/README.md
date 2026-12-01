@@ -18,3 +18,5 @@
 候选从 065 接着做一次 DPO 训练，沿用 067 的优化器设置。先按相同预算比较 27 道和另留的 9 道函数开发题。两组分别达到 17/27 和 7/9 后，进入六个仓库家族的开发对照。仓库开发也过关后，才开启一套新的独立最终测试。最终验收、许可审查和权重恢复校验均通过后，才向 ModelScope 上传适配器。[优化器配方](../067-on-policy-function-corrections/recipe.json) · [开发门槛](function-development-design.json) · [模型发布记录](../../docs/modelscope-release.md)
 
 从仓库根目录运行 `python3 -B experiments/074-native-feedback-repairs/report.py`，可核对分组规则、两种提示的差别和生成预算。逐题结果公布后，同一命令会复算两组各自修对的题数，以及只有一组修对的题数。
+
+065 仅复查代码修对 1/18 个训练模块，额外给一条实际报错后修对 5/18 个。 [测量记录与曲线](results/2026-12-02-native-repairs/)
