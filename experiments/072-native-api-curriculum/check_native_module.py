@@ -119,6 +119,10 @@ FLAGS = ['-std=c++17','-g0','-pthread','-DCATCH_CONFIG_NO_POSIX_SIGNALS','-DEXER
 JEST_CONFIG = json.dumps({'rootDir':'/work','testEnvironment':'node','transform':{},'cacheDirectory':'/tmp/jest'})
 
 
+def read_file(path):
+    return json.loads(path.read_bytes())
+
+
 def counts(passed,failed,skipped,reason='completed'):
     return {'passed':passed,'failed':failed,'skipped':skipped,'tests':passed+failed+skipped,'reason':reason}
 

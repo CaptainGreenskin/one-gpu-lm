@@ -1,0 +1,57 @@
+{
+  "phase": "complete",
+  "checker_sha256": "6fa051be0f5f98a74bbac8933f16693aaa44b2c837650e21680921ffff5bee42",
+  "model_generations": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "checks": [
+    {
+      "language": "cpp",
+      "candidate": "reference",
+      "exit_code": 0,
+      "passed": 6,
+      "tests": 6,
+      "reason": "completed"
+    },
+    {
+      "language": "cpp",
+      "candidate": "starter",
+      "exit_code": 1,
+      "passed": 0,
+      "tests": 0,
+      "reason": "compile_error"
+    },
+    {
+      "language": "javascript",
+      "candidate": "reference",
+      "exit_code": 0,
+      "passed": 9,
+      "tests": 9,
+      "reason": "completed"
+    },
+    {
+      "language": "javascript",
+      "candidate": "starter",
+      "exit_code": 1,
+      "passed": 0,
+      "tests": 9,
+      "reason": "completed"
+    },
+    {
+      "language": "python",
+      "candidate": "reference",
+      "exit_code": 0,
+      "passed": 8,
+      "tests": 8,
+      "reason": "completed"
+    },
+    {
+      "language": "python",
+      "candidate": "starter",
+      "exit_code": 1,
+      "passed": 0,
+      "tests": 8,
+      "reason": "completed"
+    }
+  ]
+}
