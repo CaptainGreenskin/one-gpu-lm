@@ -1,0 +1,48 @@
+{
+  "experiment": "069-grounded-function-distillation",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "replay_protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+  "intake_sha256": "28e3e57da1b7d1fc87fbe03ece685b069d261ab60d31bcff49603af54c7b548c",
+  "function_sha256": "e71c8a9f323a62d0336fd5dab2a40d578305c0e57a8677c130f6308758cac021",
+  "assertions": 610,
+  "rights_sha256": "92851c79938e66cfdc97572b7c8d8fbd517f6989fc89ab3bddb1bc5aa674ef2f",
+  "original_license_sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+  "reference_trainer_sha256": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+  "collection_design_sha256": "2000c48a6d02103383c17c9b70b0e635d8a7a84f7ecb831fcfda1744004f7c3b",
+  "function_count": 48,
+  "target_kinds": {
+    "069_teacher": 12,
+    "verified_fallback": 13,
+    "068_teacher": 2,
+    "new_original": 21
+  },
+  "new_authored_contracts": 21,
+  "languages": {
+    "python": 21,
+    "javascript": 12,
+    "cpp": 15
+  },
+  "repository_replay_records": 16,
+  "total_records": 64,
+  "optimizer_updates": 16,
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "batching": "One pass. Cycle through remaining language queues in deterministic order, three distinct function contracts and one historical executed repository action per update. No repository episode repeats.",
+  "supervision": "Assistant-only cross-entropy on one-turn code or audited repository actions, starting from the exact 065 LoRA.",
+  "development_gate": "Existing 27: strictly exceed 065 in total and report all initial, composed and independent paired regressions. On the separately frozen nine from 067, match or exceed both controls. Advance to independent six-family repository development only if both panels qualify.",
+  "final_test_opened": false,
+  "weights_public": false
+}
