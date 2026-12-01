@@ -1,0 +1,110 @@
+{
+  "changes": [
+    {
+      "cases": 4,
+      "language": "python",
+      "models": {
+        "065": {
+          "errors": {},
+          "output_tokens": 115,
+          "passed": true,
+          "passed_cases": 4,
+          "reason": "ok"
+        },
+        "072": {
+          "errors": {
+            "SyntaxError": 4
+          },
+          "output_tokens": 512,
+          "passed": false,
+          "passed_cases": 0,
+          "reason": "runtime_error"
+        }
+      },
+      "slot": 3,
+      "suite": "initial"
+    },
+    {
+      "cases": 5,
+      "language": "python",
+      "models": {
+        "065": {
+          "errors": {},
+          "output_tokens": 486,
+          "passed": true,
+          "passed_cases": 5,
+          "reason": "ok"
+        },
+        "072": {
+          "errors": {
+            "TypeError": 5
+          },
+          "output_tokens": 484,
+          "passed": false,
+          "passed_cases": 0,
+          "reason": "runtime_error"
+        }
+      },
+      "slot": 2,
+      "suite": "composed"
+    },
+    {
+      "cases": 5,
+      "language": "python",
+      "models": {
+        "065": {
+          "errors": {
+            "SyntaxError": 5
+          },
+          "output_tokens": 512,
+          "passed": false,
+          "passed_cases": 0,
+          "reason": "runtime_error"
+        },
+        "072": {
+          "errors": {},
+          "output_tokens": 509,
+          "passed": true,
+          "passed_cases": 5,
+          "reason": "ok"
+        }
+      },
+      "slot": 4,
+      "suite": "composed"
+    },
+    {
+      "cases": 5,
+      "language": "cpp",
+      "models": {
+        "065": {
+          "errors": {
+            "unexpected_end": 1
+          },
+          "output_tokens": 512,
+          "passed": false,
+          "passed_cases": 0,
+          "reason": "compile_error"
+        },
+        "072": {
+          "errors": {},
+          "output_tokens": 186,
+          "passed": true,
+          "passed_cases": 5,
+          "reason": "ok"
+        }
+      },
+      "slot": 11,
+      "suite": "composed"
+    }
+  ],
+  "final_test_accesses": 0,
+  "local_scores_sha256": {
+    "065": "775a720a2adf8b88c83f1c98b9370e9ac9ec1da39a9dd551bac0b9a8b79e293d",
+    "072": "8d99c0d09346d37e0a8191fee9ddb02f5b657d3aa52bcaffe0f985efbbe05c6a"
+  },
+  "native_rescores": 8,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "screened_tasks": 18,
+  "worker_sha256": "017f989144e1deecc64e742533ef62bf81e112bf1b44901ef877f92b3344f914"
+}
