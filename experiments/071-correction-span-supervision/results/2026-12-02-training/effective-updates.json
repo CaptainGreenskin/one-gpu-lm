@@ -1,0 +1,27 @@
+{
+  "modules": 496,
+  "tensors": 992,
+  "lora_parameters": 58363904,
+  "rank": 8,
+  "scaling": 2.0,
+  "parent_adapter_norm": 1.0740792071322494,
+  "whole_delta_norm": 0.10048836332200735,
+  "span_delta_norm": 0.09634004979384497,
+  "between_arms_norm": 0.1046489295386056,
+  "whole_span_inner_product": 0.00421395895192032,
+  "whole_span_cosine": 0.4352789462870682,
+  "changed_modules": {
+    "whole_vs_parent": 496,
+    "span_vs_parent": 496,
+    "between_arms": 496
+  },
+  "adapter_safetensors_sha256": {
+    "parent": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d",
+    "whole": "7d6b90e8e1e221401a83d6a4a7e8310c64223b23c1c63c9eca496a7e0854d938",
+    "span": "ae8a7e8596ac81c01820c5241a8eebc1c70dea0b752fe46397347de911d7ff35"
+  },
+  "algorithm_sha256": "e2227a8654bb66bd87aee8a56c645a5b198ba3ba76b49398350443f94f1e09f0",
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0
+}
