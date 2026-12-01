@@ -13,3 +13,10 @@ The independent development registration covers nine new functions in Python, Ja
 On the 72 training prompts, 065 solved 38 and produced ten complete partial-pass wrong answers. Twelve other responses were classified as runtime errors. Replaying those twelve on CPU reproduced the same failure reason and the same passing-assertion count on all twelve. Ten had finished below the token limit. These runtime errors were excluded from 067 training. [Paired collection](results/2026-12-01-collection/) · [Runtime replay](training-runtime-replay.json)
 
 The 067 adapter took five updates on 15 preference pairs across 13 task families. Six prompts were new to DPO, eight reused an earlier DPO prompt with a different rejected answer or encoding, and one entire pair repeated. The saved adapter passed GPU reload and off-workstation tensor verification. [Training measurements and curve](results/2026-12-01-training/)
+
+| Development functions passed | Base | 065 | 067 |
+| --- | ---: | ---: | ---: |
+| Existing 27 | 14 | 16 | 15 |
+| Fresh 9 | 7 | 5 | 6 |
+
+On the existing panel, 067 gained four tasks and lost five relative to 065. On the fresh panel it gained three and lost two. The comparison missed its prespecified promotion target, so 065 remains the research parent. The 067 independent final stayed sealed. [Paired results and curve](results/2026-12-01-function-development/) · [Matched request audit](development-receipt-audit.json) · [Promotion decision](development-decision.json)
