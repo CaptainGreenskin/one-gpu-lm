@@ -1,0 +1,61 @@
+{
+  "experiment": "067-on-policy-function-corrections",
+  "function_development_passed": false,
+  "panels": {
+    "initial": {
+      "tasks": 6,
+      "passed": {
+        "base": 6,
+        "065": 6,
+        "067": 5
+      },
+      "gains_vs_065": 0,
+      "regressions_vs_065": 1
+    },
+    "composed": {
+      "tasks": 12,
+      "passed": {
+        "base": 1,
+        "065": 3,
+        "067": 3
+      },
+      "gains_vs_065": 2,
+      "regressions_vs_065": 2
+    },
+    "independent": {
+      "tasks": 9,
+      "passed": {
+        "base": 7,
+        "065": 7,
+        "067": 7
+      },
+      "gains_vs_065": 2,
+      "regressions_vs_065": 2
+    },
+    "fresh": {
+      "tasks": 9,
+      "passed": {
+        "base": 7,
+        "065": 5,
+        "067": 6
+      },
+      "gains_vs_065": 3,
+      "regressions_vs_065": 2
+    },
+    "existing": {
+      "tasks": 27,
+      "passed": {
+        "base": 14,
+        "065": 16,
+        "067": 15
+      },
+      "gains_vs_065": 4,
+      "regressions_vs_065": 5
+    }
+  },
+  "training_result_commit": "082541499b44c79b214082f94091dd170b39763d",
+  "function_development_commit": "4e8c149b33ab93b9ec016f9e9f0589e636362a14",
+  "next_action": "Retain 065 as the research parent. Close this candidate at the function development gate.",
+  "new_final_opened": false,
+  "weights_published": false
+}

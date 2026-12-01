@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**2026-12-01 · 067 从 065 采集训练误答。** 采集覆盖 72 道既有训练题，保留能运行、通过部分断言且在其他断言上返回错误答案的样本。新的开发对照包含三种语言各 3 道题，参考实现已通过全部 45 个断言。该轮最终测试继续封存。[实验与复核方法](../experiments/067-on-policy-function-corrections/)
+**2026-12-01 · 067 完成函数开发对照。** 已有 27 题上，底座、065、067 分别通过 14、16、15 道。新留出的 9 题上分别通过 7、5、6 道。本轮止于函数开发门槛，保留 065 作为研究起点。 [训练题逐项对照](../experiments/067-on-policy-function-corrections/results/2026-12-01-collection/) · [偏好训练曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-training/) · [36 道开发题与曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-function-development/) · [候选决定](../experiments/067-on-policy-function-corrections/development-decision.json)
 
 **2026-12-01 · 066 在函数开发对照后收尾，保留 065 作为后续训练起点。** 同预算下，底座通过 14/27 道，065 通过 16/27 道，066 通过 15/27 道。066 相对 065 新增 3 道成功，同时失去 4 道原有成功。066 的独立最终测试继续封存，权重已在工作站外恢复验证。[续训记录](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [配对结果与曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/) · [候选选择与回执核对](../experiments/066-multilingual-function-practice/development-decision.json)
 
