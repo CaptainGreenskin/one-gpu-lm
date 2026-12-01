@@ -138,6 +138,31 @@ def development(folder):
             'final_test_accesses':0,'weights_published':False}
 
 
+def training_fit(folder,design):
+    rows=csv_rows(folder/'matched-training.csv')
+    assert [int(r['slot']) for r in rows]==list(range(1,design['training_functions']+1))
+    assert dict(Counter(r['kind'] for r in rows))==design['target_kinds']
+    assert dict(Counter(r['language'] for r in rows))==design['languages']
+    assert sum(int(r['cases']) for r in rows)==design['native_assertions']
+    def summary(group):
+        result={'functions':len(group),'native_assertions':sum(int(r['cases']) for r in group)}
+        for arm in ('parent','candidate'):
+            total=0; solved=0
+            for r in group:
+                passed=int(r[arm+'_passed']); n=int(r['cases'])
+                assert 0<=passed<=n and (passed==n)==(r[arm+'_reason']=='ok')
+                assert 0<int(r[arm+'_tokens'])<=design['max_generated_tokens']
+                total+=passed;solved+=passed==n
+            result[arm]={'functions_solved':solved,'passing_assertions':total,
+                         'at_output_cap':sum(int(r[arm+'_hit_cap']) for r in group)}
+        result['unchanged_programs']=sum(int(r['same_program']) for r in group)
+        result['exact_training_targets']=sum(int(r['matches_training_target']) for r in group)
+        return result
+    return {'all':summary(rows),'by_training_target':{k:summary([r for r in rows if r['kind']==k])
+            for k in sorted(design['target_kinds'])},'selection':'Previously failed, byte-identical training prompts',
+            'final_test_accesses':0,'weights_public':False}
+
+
 if __name__=='__main__':
     spec=registration()
     for path in sorted(ROOT.glob('results/*/records.csv')):
@@ -146,4 +171,12 @@ if __name__=='__main__':
     for path in sorted(ROOT.glob('results/*/matched-functions.csv')):
         assert development(path.parent)==read(path.with_name('summary.json'))
         assert path.with_name('matched-functions.png').is_file()
+    if (ROOT/'training-fit-design.json').exists():
+        fit=read(ROOT/'training-fit-design.json')
+        assert fit['new_candidate_calls']==fit['training_functions']==sum(fit['target_kinds'].values())
+        assert fit['new_control_calls']==fit['optimizer_updates']==fit['final_test_accesses']==0
+        assert fit['sample_calls_per_task']==1 and not fit['weights_public']
+        for path in sorted(ROOT.glob('results/*/matched-training.csv')):
+            assert training_fit(path.parent,fit)==read(path.with_name('summary.json'))
+            assert path.with_name('matched-training.png').is_file()
     print('Verified the grounded distillation registration and available results.')

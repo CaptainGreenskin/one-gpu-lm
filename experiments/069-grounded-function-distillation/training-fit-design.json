@@ -1,0 +1,45 @@
+{
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "1db9dfe003f53b991cfa444271da8b287673e2b0cfc8e1e70d2af9cbfb759139"
+  },
+  "control_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "input_sha256": "1eba1d0e77c4d75ef0189b77338fc47446481b75059226e673eda4ba0c6152ab",
+  "enrollment_sha256": "ab8c7d64df44fb6664f3f5e6e0a91719eacf6e138dc315574a6611d41d6612af",
+  "complete_student_input_sha256": "1a63d79ca09e408aec4d286eb687a596b37ff7b9fa51948af6571102ed9d7044",
+  "training_functions": 20,
+  "total_training_functions": 48,
+  "native_assertions": 312,
+  "languages": {
+    "python": 9,
+    "cpp": 8,
+    "javascript": 3
+  },
+  "target_kinds": {
+    "069_teacher": 7,
+    "verified_fallback": 11,
+    "068_teacher": 2
+  },
+  "start_condition": "Run after a verified miss on the frozen 069 function development gate.",
+  "selection": "Every 069 training function with a byte-identical plain prompt and existing 065 training request from the two 067 collection pools. This is a historical-error subset of the training set.",
+  "comparison": "Replay all 312 assertions on the archived parent answers and newly generated student answers; match payload hashes and actual input-token prefixes across arms. Each arm received only the original single user message.",
+  "interpretation": "Within-training acquisition only. Report fully passing programs, passing assertions, cap hits, copied answers and target-source splits. Neither release gates nor independent generalization estimates use these results.",
+  "sample_calls_per_task": 1,
+  "decode": "greedy",
+  "new_candidate_calls": 20,
+  "new_control_calls": 0,
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "generation_timeout_seconds": 180,
+  "late_receipt_seconds": 180,
+  "maximum_pipeline_seconds": 3600,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
