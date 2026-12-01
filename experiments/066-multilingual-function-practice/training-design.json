@@ -1,0 +1,38 @@
+{
+  "experiment": "066-multilingual-function-practice",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "replay_protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+  "intake_sha256": "1a87c6cc17335d938edd9c074c10407dce63fe3c62435a8ebaa62187192a6216",
+  "function_sha256": "480d6857bd5465833d237797d58bf6879e17fdf5c268381408a472227c1305e3",
+  "assertions": 720,
+  "original_license_sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+  "admitted_reference_records": 36,
+  "repository_replay_records": 12,
+  "training_budget": {
+    "passes": 1,
+    "optimizer_updates": 12,
+    "total_training_records": 48,
+    "candidates": 1
+  },
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "objective": "Mean per-record assistant-only next-token cross entropy, starting from the exact audited 065 LoRA.",
+  "batching": "One original function per language in each update, with three distinct algorithm families, plus one executed earlier repository action. Rotate through action groups, use distinct replay episodes.",
+  "selection": "Keep every admitted positive target independently of the parent sample result. Use no developer or final prompts as training targets.",
+  "development": "Re-score the registered 27 function development tasks with the native 8192/512 profile. Report base, 065, and 066 with matched improvements and regressions. Use separate repository development and a fresh sealed final for any release decision.",
+  "final_test_opened": false,
+  "weights_public": false
+}
