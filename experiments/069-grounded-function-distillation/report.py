@@ -163,6 +163,72 @@ def training_fit(folder,design):
             'final_test_accesses':0,'weights_public':False}
 
 
+def replay_training_contracts(folder):
+    evidence = read(folder/'contract-replays.json')
+    original = ROOT/'results'/evidence['original_results_directory']/'matched-training.csv'
+    assert sha256(original.read_bytes()).hexdigest() == evidence['original_score_csv_sha256']
+    expected = {int(row['slot']): row for row in csv_rows(original) if row['candidate_reason'] == 'ok'}
+    tasks = evidence['tasks']
+    assert len(tasks) == len(expected) and {t['slot'] for t in tasks} == set(expected)
+    assert evidence['new_model_calls'] == evidence['final_test_accesses'] == 0
+    assert not evidence['used_for_checkpoint_selection']
+    totals = {split: {arm: Counter() for arm in ('065','069','reference')}
+              for split in ('original','supplemental')}
+    receipts = set()
+    for task in tasks:
+        prior = expected[task['slot']]
+        assert task['language'] == prior['language'] and task['original_cases'] == int(prior['cases'])
+        receipts.update((task['parent_receipt'],task['child_receipt']))
+        js = task['language'] == 'javascript'
+        modes = ('value_and_input',) if js else ('native','ubsan')
+        control = 'mutation_control' if js else 'constant_control'
+        runs = {(row['arm'],row['mode']): row for row in task['records']}
+        assert len(runs) == len(task['records'])
+        assert set(runs) == {(arm,mode) for arm in ('065','069','reference',control) for mode in modes}
+        for arm in ('065','069','reference',control):
+            assert len({runs[arm,mode]['program_sha256'] for mode in modes}) == 1
+            for split in totals:
+                n = task[split+'_cases']
+                assert n > 0
+                for mode in modes:
+                    measured = runs[arm,mode]['groups'][split]
+                    assert 0 <= measured['all_contracts'] <= measured['correct_returns'] <= measured['valid_returns'] <= n
+                    assert measured['cases'] == sum(measured['outcomes'].values()) == n
+                    assert measured['all_contracts'] == measured['outcomes'].get('ok',0)
+                native = runs[arm,modes[0]]['groups'][split]
+                checked = runs[arm,modes[-1]]['groups'][split]
+                if arm == control:
+                    if js:
+                        reference = runs['reference',modes[0]]['groups'][split]
+                        assert native['correct_returns'] == reference['correct_returns']
+                        assert native['unchanged_inputs'] == native['all_contracts'] == 0
+                    continue
+                if split == 'original' and arm in ('065','069'):
+                    assert native['correct_returns'] == int(prior['parent_passed' if arm == '065' else 'candidate_passed'])
+                totals[split][arm].update(cases=n, correct_returns=native['correct_returns'],
+                                          additional_check_passes=checked['all_contracts'],
+                                          functions=int(native['correct_returns'] == checked['all_contracts'] == n))
+    assert len(receipts) == 2*len(tasks) and all(len(receipt)==64 for receipt in receipts)
+    diagnosis = read(folder/'javascript-output-length.json')
+    js_task, = (t for t in tasks if t['slot'] == diagnosis['slot'] and t['language'] == 'javascript')
+    student, = (r for r in js_task['records'] if r['arm'] == '069')
+    assert diagnosis['archived_request'] == js_task['child_receipt']
+    assert diagnosis['supplemental_probes_sha256'] == js_task['probes_sha256']
+    assert student['program_sha256'] == diagnosis['recorded_program_sha256'] != diagnosis['single_edit_sha256']
+    assert diagnosis['new_model_calls'] == diagnosis['optimizer_updates'] == diagnosis['final_test_accesses'] == 0
+    assert not diagnosis['used_for_070_selection']
+    for split, values in diagnosis['groups'].items():
+        assert values['old_correct'] + values['mismatches'] == values['cases']
+        assert values['shorter_expected'] == values['trailing_null_only'] == values['mismatches']
+        assert values['unchanged_inputs_both'] == values['new_correct'] == values['cases']
+        if split in student['groups']:
+            assert student['groups'][split]['correct_returns'] == values['old_correct']
+            assert student['groups'][split]['cases'] == values['cases']
+    return {'tasks':len(tasks),'distinct_archived_generations':len(receipts),
+            'splits':{s:{a:dict(counts) for a,counts in arms.items()} for s,arms in totals.items()},
+            'new_model_calls':0,'final_test_accesses':0,'used_for_checkpoint_selection':False}
+
+
 if __name__=='__main__':
     spec=registration()
     for path in sorted(ROOT.glob('results/*/records.csv')):
@@ -179,4 +245,7 @@ if __name__=='__main__':
         for path in sorted(ROOT.glob('results/*/matched-training.csv')):
             assert training_fit(path.parent,fit)==read(path.with_name('summary.json'))
             assert path.with_name('matched-training.png').is_file()
+    for path in sorted(ROOT.glob('results/*/contract-replays.json')):
+        assert replay_training_contracts(path.parent) == read(path.with_name('summary.json'))
+        assert path.with_name('contract-checks.png').is_file()
     print('Verified the grounded distillation registration and available results.')

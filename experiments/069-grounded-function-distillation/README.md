@@ -19,3 +19,5 @@ We extended the check to all seven newly authored C++ references, covering 70 re
 If 069 misses the function development gate, a registered diagnostic checks how many previously failed training functions it learned. Exactly 20 of the 48 training prompts already have a matching plain-prompt 065 response. We reuse those 20 responses, generate one 069 response per prompt and replay both on the same 312 assertions. Success on these selected training examples measures learning on familiar requests. The 36 development functions measure transfer. [Training diagnostic design](training-fit-design.json)
 
 **Measured training fit.** The parent solved 0/20 of these previously failed training functions, and 069 solved 3/20 on the same plain prompts. The number of passing assertions moved from 120 to 154 out of 312. 6 extracted programs were identical. [Paired training replays and curve](results/2026-12-02-training-fit/)
+
+On new inputs for all three historical training successes, 069 passed 2/3 complete specifications. A shrinking JavaScript output accounted for 18 missed cases. [Contract checks and single-line replay](results/2026-12-02-training-contracts/)

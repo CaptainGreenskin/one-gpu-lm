@@ -1,0 +1,572 @@
+{
+  "original_results_directory": "2026-12-02-training-fit",
+  "original_commit": "2000dbac3dc1c8bb6dc4d662946e622acec01712",
+  "original_score_csv_sha256": "154862b830b67bf852ee2b26e2cec43a311606a35db2c97f2f6ae25de732f028",
+  "cpu_replay_protocol_sha256": "83db71c164c8c3d07f7c6154c761a1c815dde9ec2304a1b9f6c69d34927fbe83",
+  "selection": "All fully solved 069 training answers in the earlier matched twenty.",
+  "tasks": [
+    {
+      "slot": 7,
+      "language": "cpp",
+      "original_cases": 11,
+      "supplemental_cases": 121,
+      "probes_sha256": "8e2007bfe97f88dd139ab543c17e84c4093efe4fd0fa461848e6284407c46968",
+      "parent_receipt": "817e275573136a009da65f1b638d7e7c0f4cefc27131b6f3300fde14b9d599c2",
+      "child_receipt": "aedad2d4a90f11058e7e0afa2f926e7f37b9ae8a7d4f4540507ac9b862d06f9e",
+      "records": [
+        {
+          "arm": "reference",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 121,
+              "all_contracts": 121,
+              "outcomes": {
+                "ok": 121
+              }
+            }
+          },
+          "program_sha256": "6faa420bf8e387d889d3bac50ea3c69edfba9f0be1f344152d16253dd5ff054e"
+        },
+        {
+          "arm": "reference",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 121,
+              "all_contracts": 121,
+              "outcomes": {
+                "ok": 121
+              }
+            }
+          },
+          "program_sha256": "6faa420bf8e387d889d3bac50ea3c69edfba9f0be1f344152d16253dd5ff054e"
+        },
+        {
+          "arm": "065",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 8,
+              "all_contracts": 8,
+              "outcomes": {
+                "ok": 8,
+                "wrong_answer": 3
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 107,
+              "all_contracts": 107,
+              "outcomes": {
+                "ok": 107,
+                "wrong_answer": 14
+              }
+            }
+          },
+          "program_sha256": "3ebd9162f1163a925a389a82a67589b2483846d7a5a023a8b6c287e79fa59e01"
+        },
+        {
+          "arm": "065",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 8,
+              "all_contracts": 8,
+              "outcomes": {
+                "ok": 8,
+                "wrong_answer": 3
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 120,
+              "correct_returns": 106,
+              "all_contracts": 106,
+              "outcomes": {
+                "ok": 106,
+                "undefined_behavior": 1,
+                "wrong_answer": 14
+              }
+            }
+          },
+          "program_sha256": "3ebd9162f1163a925a389a82a67589b2483846d7a5a023a8b6c287e79fa59e01"
+        },
+        {
+          "arm": "069",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 121,
+              "all_contracts": 121,
+              "outcomes": {
+                "ok": 121
+              }
+            }
+          },
+          "program_sha256": "9096af39bac99f95da185ec6d8fcf7fa810378ef7fa8ce9c268c6c3692155003"
+        },
+        {
+          "arm": "069",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 121,
+              "all_contracts": 121,
+              "outcomes": {
+                "ok": 121
+              }
+            }
+          },
+          "program_sha256": "9096af39bac99f95da185ec6d8fcf7fa810378ef7fa8ce9c268c6c3692155003"
+        },
+        {
+          "arm": "constant_control",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 1,
+              "all_contracts": 1,
+              "outcomes": {
+                "ok": 1,
+                "wrong_answer": 10
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 9,
+              "all_contracts": 9,
+              "outcomes": {
+                "ok": 9,
+                "wrong_answer": 112
+              }
+            }
+          },
+          "program_sha256": "8224039d6b38a7cfa52a4a58eb010bec17eddfbee38115c96e42236c123be947"
+        },
+        {
+          "arm": "constant_control",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 1,
+              "all_contracts": 1,
+              "outcomes": {
+                "ok": 1,
+                "wrong_answer": 10
+              }
+            },
+            "supplemental": {
+              "cases": 121,
+              "valid_returns": 121,
+              "correct_returns": 9,
+              "all_contracts": 9,
+              "outcomes": {
+                "ok": 9,
+                "wrong_answer": 112
+              }
+            }
+          },
+          "program_sha256": "8224039d6b38a7cfa52a4a58eb010bec17eddfbee38115c96e42236c123be947"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "language": "javascript",
+      "original_cases": 11,
+      "supplemental_cases": 147,
+      "probes_sha256": "e76444bdfbde7c8160a1adb3d61a133804b812cf60c8313d65f8c7139cb0d24d",
+      "parent_receipt": "13bcd348be75e414606673c0fa953b481c9930fcc5ee0e9ddbe11b90214f8dbe",
+      "child_receipt": "494f17876020463c8ca778af42afc13aad63bbf0949159ad29ee672a2da67d31",
+      "records": [
+        {
+          "arm": "reference",
+          "mode": "value_and_input",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              },
+              "unchanged_inputs": 11
+            },
+            "supplemental": {
+              "cases": 147,
+              "valid_returns": 147,
+              "correct_returns": 147,
+              "all_contracts": 147,
+              "outcomes": {
+                "ok": 147
+              },
+              "unchanged_inputs": 147
+            }
+          },
+          "program_sha256": "a655b01adb80102b1de7a0cd065a8c5fc96d1bd4653104f182ead74894347327"
+        },
+        {
+          "arm": "065",
+          "mode": "value_and_input",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 1,
+              "all_contracts": 1,
+              "outcomes": {
+                "ok": 1,
+                "wrong_answer": 10
+              },
+              "unchanged_inputs": 11
+            },
+            "supplemental": {
+              "cases": 147,
+              "valid_returns": 147,
+              "correct_returns": 0,
+              "all_contracts": 0,
+              "outcomes": {
+                "wrong_answer": 147
+              },
+              "unchanged_inputs": 147
+            }
+          },
+          "program_sha256": "c60dfa2206e1daf6912baaca5e45ca9331109570293bf6440a634394fd99ec61"
+        },
+        {
+          "arm": "069",
+          "mode": "value_and_input",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 11,
+              "outcomes": {
+                "ok": 11
+              },
+              "unchanged_inputs": 11
+            },
+            "supplemental": {
+              "cases": 147,
+              "valid_returns": 147,
+              "correct_returns": 129,
+              "all_contracts": 129,
+              "outcomes": {
+                "ok": 129,
+                "wrong_answer": 18
+              },
+              "unchanged_inputs": 147
+            }
+          },
+          "program_sha256": "c9a9d168e932380bcd9dd59aa0d58909475f0cb98f0f0a87a8ca04e28d7d8171"
+        },
+        {
+          "arm": "mutation_control",
+          "mode": "value_and_input",
+          "groups": {
+            "original": {
+              "cases": 11,
+              "valid_returns": 11,
+              "correct_returns": 11,
+              "all_contracts": 0,
+              "outcomes": {
+                "correct_return_changed_input": 11
+              },
+              "unchanged_inputs": 0
+            },
+            "supplemental": {
+              "cases": 147,
+              "valid_returns": 147,
+              "correct_returns": 147,
+              "all_contracts": 0,
+              "outcomes": {
+                "correct_return_changed_input": 147
+              },
+              "unchanged_inputs": 0
+            }
+          },
+          "program_sha256": "2403ffe46f08d40119ee61877758e4b2d57e38a5addede9cce11a40c5af20d39"
+        }
+      ]
+    },
+    {
+      "slot": 13,
+      "language": "cpp",
+      "original_cases": 12,
+      "supplemental_cases": 109,
+      "probes_sha256": "26a152b0c8c78fae5efc4dcc1963038b714687361c4f4abd03581dda214cb3f1",
+      "parent_receipt": "244bf473e0a3e650f7cc5a8bf81b08543bf8a75d1c299bb448ba52e5b250eab2",
+      "child_receipt": "2c4d028a3198cd176e2ef4daa5b2d93b4d8f408802f598cf8588af85c3c4f63f",
+      "records": [
+        {
+          "arm": "reference",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 12,
+              "all_contracts": 12,
+              "outcomes": {
+                "ok": 12
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 109,
+              "all_contracts": 109,
+              "outcomes": {
+                "ok": 109
+              }
+            }
+          },
+          "program_sha256": "16d3f8293acc8eda58a0eb417f8dcc0eb8324c987e1a2933dd9a10e2bea3904e"
+        },
+        {
+          "arm": "reference",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 12,
+              "all_contracts": 12,
+              "outcomes": {
+                "ok": 12
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 109,
+              "all_contracts": 109,
+              "outcomes": {
+                "ok": 109
+              }
+            }
+          },
+          "program_sha256": "16d3f8293acc8eda58a0eb417f8dcc0eb8324c987e1a2933dd9a10e2bea3904e"
+        },
+        {
+          "arm": "065",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 8,
+              "all_contracts": 8,
+              "outcomes": {
+                "ok": 8,
+                "wrong_answer": 4
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 94,
+              "all_contracts": 94,
+              "outcomes": {
+                "ok": 94,
+                "wrong_answer": 15
+              }
+            }
+          },
+          "program_sha256": "713fb9014b95487b2e81ac117ae07ee81ee0c10664208348dcdf5d426c3dfbb4"
+        },
+        {
+          "arm": "065",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 8,
+              "all_contracts": 8,
+              "outcomes": {
+                "ok": 8,
+                "wrong_answer": 4
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 94,
+              "all_contracts": 94,
+              "outcomes": {
+                "ok": 94,
+                "wrong_answer": 15
+              }
+            }
+          },
+          "program_sha256": "713fb9014b95487b2e81ac117ae07ee81ee0c10664208348dcdf5d426c3dfbb4"
+        },
+        {
+          "arm": "069",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 12,
+              "all_contracts": 12,
+              "outcomes": {
+                "ok": 12
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 109,
+              "all_contracts": 109,
+              "outcomes": {
+                "ok": 109
+              }
+            }
+          },
+          "program_sha256": "a9a882c47085f454f2ccc636e6c186a46095b4fe31fc6368e1e11c7fadcf2941"
+        },
+        {
+          "arm": "069",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 12,
+              "all_contracts": 12,
+              "outcomes": {
+                "ok": 12
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 109,
+              "all_contracts": 109,
+              "outcomes": {
+                "ok": 109
+              }
+            }
+          },
+          "program_sha256": "a9a882c47085f454f2ccc636e6c186a46095b4fe31fc6368e1e11c7fadcf2941"
+        },
+        {
+          "arm": "constant_control",
+          "mode": "native",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 1,
+              "all_contracts": 1,
+              "outcomes": {
+                "ok": 1,
+                "wrong_answer": 11
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 20,
+              "all_contracts": 20,
+              "outcomes": {
+                "ok": 20,
+                "wrong_answer": 89
+              }
+            }
+          },
+          "program_sha256": "8224039d6b38a7cfa52a4a58eb010bec17eddfbee38115c96e42236c123be947"
+        },
+        {
+          "arm": "constant_control",
+          "mode": "ubsan",
+          "groups": {
+            "original": {
+              "cases": 12,
+              "valid_returns": 12,
+              "correct_returns": 1,
+              "all_contracts": 1,
+              "outcomes": {
+                "ok": 1,
+                "wrong_answer": 11
+              }
+            },
+            "supplemental": {
+              "cases": 109,
+              "valid_returns": 109,
+              "correct_returns": 20,
+              "all_contracts": 20,
+              "outcomes": {
+                "ok": 20,
+                "wrong_answer": 89
+              }
+            }
+          },
+          "program_sha256": "8224039d6b38a7cfa52a4a58eb010bec17eddfbee38115c96e42236c123be947"
+        }
+      ]
+    }
+  ],
+  "new_model_calls": 0,
+  "final_test_accesses": 0,
+  "used_for_checkpoint_selection": false
+}
