@@ -13,3 +13,7 @@
 三个模型在配对部分使用相同的提示 token。仓库开发和独立最终验收另有各自的门槛。[冻结的预算与分组](design.json) · [用自己的候选文件运行原生测试](../072-native-api-curriculum/#在自己的-linux-机器上复核一个模块)
 
 从项目根目录运行 `python3 -B experiments/073-native-module-rollouts/report.py`，可以核对登记的预算并复算已公开的逐模块成绩。
+
+比较三个模型的推理速度时，在结果表 `module-scores.csv` 中筛选 `group` 为 `seen` 或 `new` 的记录。这样每个模型都恰好回答相同的 36 题。对每个模型分别用 `generated_tokens` 总和除以 `generation_seconds` 总和，即得到这些请求的平均输出 token/s。整轮耗时还包含装载权重和切换模型的时间。
+
+[三个模型的逐题配对、曲线与原始硬件采样](results/2026-12-02-native-modules/)

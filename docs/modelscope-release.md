@@ -2,7 +2,7 @@
 
 **074 进展。** 对 065 首次写错的训练模块，再给一次修改机会。两组都能看到原题和自己的代码，其中一组还能看到一条实际报错。两组均以相同的完整测试计分。[纠错对照与下一版训练规则](../experiments/074-native-feedback-repairs/)
 
-**073 从空白生成完整模块。** 底座、065 和 072 在相同预算下分别写出 24 个训练模块和 12 个新主题的实现。两组分别计分，可以看出学过的实现有多少能独立写对，以及相同来源的新题能做对多少。[题目分组与原生测试](../experiments/073-native-module-rollouts/)
+**073 从空白生成完整模块。** 在 24 个训练模块上，底座、065、072 完整通过 15、15、14 个。在同来源的 12 个新主题上分别通过 7、7、5 个。[逐题结果与曲线](../experiments/073-native-module-rollouts/results/2026-12-02-native-modules/)
 
 **2026-12-02 · 072 原生模块训练。** 单卡完成 30 次参数更新，训练环节用时 181.6 秒，992 个适配器张量已在工作站外恢复校验。原有开发题通过 15/27，另行留出的开发题通过 3/9，低于 17/27 和 7/9 的门槛。此次独立最终测试访问次数为零，权重保留在私有备份中。[训练回执](../experiments/072-native-api-curriculum/results/2026-12-02-training/) · [完整开发对照](../experiments/072-native-api-curriculum/results/2026-12-02-function-development/) · [八份答案的原生回放](../experiments/072-native-api-curriculum/results/2026-12-02-function-development/changed-answers.md)
 

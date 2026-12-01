@@ -7,7 +7,7 @@
 | 实验 | 公开记录 |
 | --- | --- |
 | 074 · 看到真实报错后能多修对几题？ | [同题两种提示、偏好样本与开发门槛](../experiments/074-native-feedback-repairs/) |
-| 073 · 从空白生成完整代码模块 | [训练过的模块、新主题与三组模型的计分规则](../experiments/073-native-module-rollouts/) |
+| 073 · 从空白生成完整代码模块 | [训练拟合、新主题与逐题曲线](../experiments/073-native-module-rollouts/results/2026-12-02-native-modules/) |
 | 072 · 原生 API 样本与 27B 微调 | [原生测试、训练与开发评测](../experiments/072-native-api-curriculum/) |
 | 071 · 比较整段答案和修复片段监督 | [等预算对照与曲线](../experiments/071-correction-span-supervision/) |
 | 070 · 比较相同训练记录的 1、2、4 遍 | [规则、曲线和同预算对照](../experiments/070-function-epoch-sweep/) |

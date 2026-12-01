@@ -1,0 +1,170 @@
+{
+  "registration_commit": "19d82214253b2ddebc4b44ef2a4074287a675373",
+  "cohort_sha256": "ce6d35d196fbfd6450531da743dfa54f86238a2b5384e947d49e9652a9c07ab0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "panels": {
+    "seen": {
+      "tasks": 24,
+      "passed": {
+        "065": 15,
+        "base": 15,
+        "072": 14
+      },
+      "outcomes": {
+        "065": {
+          "passed": 15,
+          "compile_error": 3,
+          "partial": 4,
+          "module_load_error": 1,
+          "wrong_answer": 1
+        },
+        "base": {
+          "passed": 15,
+          "compile_error": 4,
+          "partial": 1,
+          "module_load_error": 3,
+          "wrong_answer": 1
+        },
+        "072": {
+          "passed": 14,
+          "compile_error": 3,
+          "partial": 6,
+          "wrong_answer": 1
+        }
+      },
+      "paired_changes": {
+        "065_vs_base": {
+          "gains": 1,
+          "losses": 1
+        },
+        "072_vs_base": {
+          "gains": 0,
+          "losses": 1
+        },
+        "072_vs_065": {
+          "gains": 0,
+          "losses": 1
+        }
+      }
+    },
+    "new": {
+      "tasks": 12,
+      "passed": {
+        "065": 7,
+        "base": 7,
+        "072": 5
+      },
+      "outcomes": {
+        "065": {
+          "passed": 7,
+          "partial": 4,
+          "module_load_error": 1
+        },
+        "base": {
+          "passed": 7,
+          "partial": 2,
+          "module_load_error": 3
+        },
+        "072": {
+          "passed": 5,
+          "partial": 7
+        }
+      },
+      "paired_changes": {
+        "065_vs_base": {
+          "gains": 0,
+          "losses": 0
+        },
+        "072_vs_base": {
+          "gains": 0,
+          "losses": 2
+        },
+        "072_vs_065": {
+          "gains": 0,
+          "losses": 2
+        }
+      }
+    },
+    "collection": {
+      "tasks": 64,
+      "passed": {
+        "065": 32
+      },
+      "outcomes": {
+        "065": {
+          "partial": 21,
+          "passed": 32,
+          "wrong_answer": 1,
+          "module_load_error": 8,
+          "compile_error": 2
+        }
+      }
+    }
+  },
+  "parent_training_first_answers": {
+    "training_modules": 88,
+    "passed": 47,
+    "observed_unsuccessful": {
+      "compile_error": 5,
+      "partial": 25,
+      "module_load_error": 9,
+      "wrong_answer": 2
+    },
+    "below_cap_unsuccessful": 30
+  },
+  "physical_requests": 172,
+  "matched_modules": 36,
+  "request_costs": {
+    "base": {
+      "physical_requests": 36,
+      "input_tokens": 21690,
+      "generated_tokens": 10969,
+      "at_output_cap": 8,
+      "request_seconds": 895.663530618709
+    },
+    "065": {
+      "physical_requests": 100,
+      "input_tokens": 63837,
+      "generated_tokens": 25766,
+      "at_output_cap": 12,
+      "request_seconds": 3940.4671755108284
+    },
+    "072": {
+      "physical_requests": 36,
+      "input_tokens": 21690,
+      "generated_tokens": 8220,
+      "at_output_cap": 0,
+      "request_seconds": 1246.77063833992
+    }
+  },
+  "gpu_started_utc": "2026-12-01T21:14:36.966332+00:00",
+  "gpu_finished_utc": "2026-12-01T22:58:11.375013+00:00",
+  "grader_finished_utc": "2026-12-01T22:58:13.760208+00:00",
+  "gross_gpu_worker_seconds": 6214.408681,
+  "hardware": {
+    "samples": 1225,
+    "last_collector_samples": 1225,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-01T21:15:18.487838+00:00",
+    "sampled_until_utc": "2026-12-01T22:58:09.898352+00:00",
+    "sample_span_seconds": 6171.410514,
+    "median_gap_seconds": 5.0420765,
+    "max_gap_seconds": 5.055567,
+    "sample_means": {
+      "temperature_c": 44.13387755102041,
+      "power_w": 198.9670775510204,
+      "utilization_percent": 34.10285714285714,
+      "memory_used_mib": 53916.74040816326
+    },
+    "peaks": {
+      "temperature_c": 62.0,
+      "power_w": 328.64,
+      "utilization_percent": 86.0,
+      "memory_used_mib": 54907.0
+    }
+  },
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
