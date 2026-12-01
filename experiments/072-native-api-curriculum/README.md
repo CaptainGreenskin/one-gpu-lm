@@ -17,3 +17,5 @@ python3 experiments/072-native-api-curriculum/check_native_module.py \
 Python 使用标准库 unittest。JavaScript 使用 Node 和 Jest 30.2.0，并通过 --node 与 --jest-modules 指定本地已安装的运行时。执行时启用练习中默认跳过的 JavaScript 用例以及 C++ 的完整用例。每次执行都在断网的临时目录中进行。
 
 训练资料的上游提交见汇总 JSON。仓库提供核验代码、曲线与匿名计数。[Python 上游](https://github.com/exercism/python) · [JavaScript 上游](https://github.com/exercism/javascript) · [C++ 上游](https://github.com/exercism/cpp)
+
+**072 完成单卡训练并通过两次恢复检查。** [数据与曲线](results/2026-12-02-training/)
