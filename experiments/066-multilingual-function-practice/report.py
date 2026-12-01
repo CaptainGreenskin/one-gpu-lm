@@ -15,6 +15,14 @@ MODELS = ("base","065","066")
 SUITES = {"initial":6,"composed":12,"independent":9}
 
 
+def interface_group(cases):
+    if not cases:
+        raise ValueError("Expected executed function assertions")
+    vector=all(isinstance(c["input"],list) and all(type(x) is int for x in c["input"]) for c in cases)
+    integer=all(type(c["expected"]) is int for c in cases)
+    return "integer_vector_to_integer" if vector and integer else "other_input_or_output_shape"
+
+
 def check(ok, message):
     if not ok:
         raise ValueError(message)
@@ -86,7 +94,21 @@ def verify_development(folder):
                 pair["gains"]+=later>earlier
                 pair["losses"]+=later<earlier
         groups[suite]={"tasks":n,"models":group,"paired_066_against":pairs}
+    secondary=json.loads((Path(__file__).parent/"development-interface-groups.json").read_bytes())
+    assignments=secondary["anonymous_slots"]
+    expected={(s,i) for s,n in SUITES.items() for i in range(1,n+1)}
+    check(len(assignments)==len(expected) and {(r["suite"],r["slot"]) for r in assignments}==expected,
+          "The interface groups must partition all development tasks")
+    interfaces={}
+    for label in ("integer_vector_to_integer","other_input_or_output_shape"):
+        slots=[(r["suite"],r["slot"]) for r in assignments if r["group"]==label]
+        check(len(slots)==secondary["counts"][label],"Interface assignment differs from the preregistration")
+        score={m:[int(data[s,m,i]["passed"]) for s,i in slots] for m in MODELS}
+        prior,new=score["065"],score["066"]
+        interfaces[label]={"tasks":len(slots),"passed":{m:sum(v) for m,v in score.items()},
+                           "gains_vs_065":sum(b>a for a,b in zip(prior,new)),"losses_vs_065":sum(b<a for a,b in zip(prior,new))}
     return {"tasks":sum(SUITES.values()),"model_generations_066":sum(SUITES.values()),"suites":groups,
+            "by_interface":interfaces,
             "total_passed":{m:sum(x["models"][m]["passed"] for x in groups.values()) for m in MODELS}}
 
 
