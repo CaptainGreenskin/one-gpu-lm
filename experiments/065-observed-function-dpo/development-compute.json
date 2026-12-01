@@ -1,0 +1,60 @@
+{
+  "interrupted_attempt": {
+    "prefix_controller_sha256": "9dfaf1b39f70d4ed5609d561e9299fff1e051ace886a2e1ca68a2c733f82da8a",
+    "prefix_archive_sha256": "30982b18ddaab526a7ec482fd528a5a5f41ea3162b235fe900b963deb5c5d458",
+    "interruption_archive_sha256": "7371633d46626dbe23b38660275818d4f81f341b43630d68cd5fc0c7081d08d2",
+    "completed_rollouts": 157,
+    "complete_pairs": 77,
+    "accepted_requests": 1762,
+    "finished_generations": 1761,
+    "known_input_tokens": 6400227,
+    "known_generated_tokens": 113012,
+    "unknown_generation_costs": 1,
+    "first_sample": "2026-11-29T01:55:02.783747+00:00",
+    "last_sample": "2026-11-29T06:15:04.270444+00:00",
+    "telemetry_sha256": "0a1b443d83bccb0d9f39fe019a23540048e353a4937d58a268ab83a2cc5d5f2e",
+    "hardware": {
+      "samples": 3094,
+      "first_to_last_seconds": 15601.486696958542,
+      "maximum_gap_seconds": 5.510242938995361,
+      "sampled_gpu_energy_kwh": 1.051148954800515,
+      "utilization_percent": {
+        "mean": 41.170006464124114,
+        "maximum": 100.0
+      },
+      "memory_used_mib": {
+        "mean": 59514.80607627666,
+        "maximum": 64523.0
+      },
+      "temperature_c": {
+        "mean": 50.08694246929541,
+        "maximum": 67.0
+      },
+      "power_w": {
+        "mean": 242.51968648998061,
+        "maximum": 562.93
+      }
+    },
+    "entered_development_decision": false
+  },
+  "scored_attempt": {
+    "audit_sha256": "72d3b0428d3731ceac6960fcc8b109ed65487c3d0a9451e201951f4c8bb9ca8d",
+    "controller_sha256": "308afdd03bb3a91c5caff18cb1b1ac32c7ac5258fee11afa74ed6b9f522f8ac3",
+    "development_protocol_sha256": "7d1ecc8d9bd050c1f5857cec27a40caf2b8d08e071deef8ca212c87e3602b69e",
+    "started_at": "2026-11-30T15:52:21.956+08:00",
+    "finished_at": "2026-12-01T02:01:23.870+08:00",
+    "seconds_before_original_cutoff": 28418.837696552277,
+    "scored_rollouts": 360,
+    "complete_pairs": 180,
+    "verified_requests": 4033,
+    "input_tokens": 14617333,
+    "generated_tokens": 264651,
+    "hardware_sample_span_seconds": 36537.8401260376,
+    "hardware_samples": 7245,
+    "independently_restored_archive_sha256": "ca4a717105441264e74024958a05186ae9045b2062eef046a7084d50f5143795"
+  },
+  "total_accepted_requests": 5795,
+  "total_known_input_tokens_for_finished_requests": 21017560,
+  "total_known_generated_tokens": 377663,
+  "accepted_generations_with_unknown_cost": 1
+}
