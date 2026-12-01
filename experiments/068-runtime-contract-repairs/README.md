@@ -1,0 +1,9 @@
+# Can a native error message help a 27B model repair its own code?
+
+The 065 adapter produced twelve reproducible runtime failures on two **training** pools. We replayed each original program against every original case. Seven complete drafts had both a usable task contract and an identifiable failure. Two drafts reached the generation cap, two specifications requested both encoding and decoding without choosing an operation, and one omitted the names of fields inside a nested object.
+
+For each of the seven retained tasks, 065 gets its original prompt and its own original code back. In **review**, it is asked to correct the implementation. In **feedback**, it also gets the JSON input from the first failing execution and one observed diagnostic. Both arms use one greedy completion with an 8,192-token input cap and a 512-token output cap. Arm order alternates across tasks. The first attempt is shared. Actual input lengths can differ.
+
+Both answers face the same 66 original cases and 42 newly authored probes, six per task. Each program is scored on its own cases. The new inputs stay hidden from the model. An independently edited repair and the pinned reference are run on the same cases before collection. The primary outcome is how many tasks pass **every** original and additional case. Paired gains and losses, capped answers, and retention of previously correct cases are reported separately. These seven previously failed training tasks measure recovery when given a second attempt. Deployment quality still requires independent development and final evaluations.
+
+The [frozen design](collection-design.json) records the base revision, adapter hashes, input digest, arm definitions and budgets. [feedback.py](feedback.py) constructs both requests. Run `python report.py` in this directory to check the design and any published anonymous results. The private execution record includes source and request hashes for each draft.

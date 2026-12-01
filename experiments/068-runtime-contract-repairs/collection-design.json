@@ -1,0 +1,54 @@
+{
+  "experiment": "068-runtime-contract-repairs",
+  "pretrained_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_experiment": "065",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "previously_reproduced_runtime_errors": 12,
+  "eligibility": {
+    "included": 7,
+    "two_operations_without_selector": 2,
+    "generation_limit": 2,
+    "unspecified_nested_input_fields": 1
+  },
+  "included_languages": {
+    "python": 5,
+    "javascript": 2
+  },
+  "included_root_causes": {
+    "zero_step": 1,
+    "empty_container": 1,
+    "quadratic_search": 1,
+    "multiword_operator": 1,
+    "mapping_as_sequence": 3
+  },
+  "original_training_tasks": 7,
+  "original_native_cases": 66,
+  "additional_hidden_training_probes": 42,
+  "previously_passing_cases": 41,
+  "training_functions": 14,
+  "native_assertions": 216,
+  "input_sha256": "6f08e3b8b0acc12eabfb5218ea33043a516d89fad4bdf2ea6d8d9e31a9ce0732",
+  "reviewed_sources_sha256": "088527c3b4da206b7f3605e12a89514b216c9fc73c711a6666f1862f8018617c",
+  "comparison_arms": [
+    "review",
+    "feedback"
+  ],
+  "design": "Both arms receive the same original training request and the same actual first response. Only feedback adds the first native runtime failure, its JSON input and a sanitized diagnostic. Neither arm sees an expected output or the six additional inputs. Alternate the order of the arms by task.",
+  "endpoint": "Paired complete solutions on all native training cases plus six additional private cases per task. Also report original-only results, error outcomes, generated tokens and capped answers. A complete answer below the generation cap that passes every case is eligible for distillation.",
+  "inference": "One fresh greedy call per arm. The previous 065 response is shared. The token caps and serving profile match.",
+  "development_normalized_prompt_overlap": 0,
+  "development_prompts_screened": 36,
+  "max_generated_tokens": 512,
+  "max_input_tokens": 8192,
+  "generation_timeout_seconds": 180,
+  "late_receipt_seconds": 180,
+  "maximum_pipeline_seconds": 3600,
+  "model_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
