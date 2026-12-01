@@ -1,0 +1,98 @@
+{
+  "scope": "Seven original C++ training references, including the window already checked. Additional cases use representable outputs. Scheduling probes also have representable finish times.",
+  "toolchain": "Linux g++ -std=c++17 -O1 -fsanitize=undefined -fno-sanitize-recover=undefined",
+  "post_registration": true,
+  "trained_on_registered_versions": true,
+  "totals": {
+    "original_cases": 70,
+    "supplemental_cases": 27,
+    "registered_original_pass": 70,
+    "registered_supplemental_pass": 21,
+    "registered_supplemental_signed_overflows": 6,
+    "future_reference_pass": 97,
+    "checked_tasks": 7,
+    "affected_tasks": 2
+  },
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "training_references": [
+    {
+      "slot": 1,
+      "original_cases": 10,
+      "supplemental_cases": 5,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 5,
+      "registered_supplemental_signed_overflows": 0,
+      "future_reference_pass": 15,
+      "registered_target_sha256": "dd695ff968eb7096f8df7f8d455cbe8b2d49e83fdf3407baf01c94e5e05da2c0",
+      "future_reference_sha256": "dd695ff968eb7096f8df7f8d455cbe8b2d49e83fdf3407baf01c94e5e05da2c0"
+    },
+    {
+      "slot": 2,
+      "original_cases": 10,
+      "supplemental_cases": 3,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 0,
+      "registered_supplemental_signed_overflows": 3,
+      "future_reference_pass": 13,
+      "registered_target_sha256": "e73a6ae8b1c21185ce90d48ce0d51310837f608da37e7bc7698ed64e9221be06",
+      "future_reference_sha256": "90e4bf9492076e05f83fffc5928d41a27e812e6aa99a70a7fc0dcca879274519"
+    },
+    {
+      "slot": 3,
+      "original_cases": 10,
+      "supplemental_cases": 4,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 4,
+      "registered_supplemental_signed_overflows": 0,
+      "future_reference_pass": 14,
+      "registered_target_sha256": "147ef240854eae4c7a14d247dc045152211d89214f99e26be7c376a74b3e3a9f",
+      "future_reference_sha256": "147ef240854eae4c7a14d247dc045152211d89214f99e26be7c376a74b3e3a9f"
+    },
+    {
+      "slot": 4,
+      "original_cases": 10,
+      "supplemental_cases": 3,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 3,
+      "registered_supplemental_signed_overflows": 0,
+      "future_reference_pass": 13,
+      "registered_target_sha256": "3336ab6499c4d026708b320f3e9f7f2445f16abfcb7bff6e7f7642f90ae24ccf",
+      "future_reference_sha256": "3336ab6499c4d026708b320f3e9f7f2445f16abfcb7bff6e7f7642f90ae24ccf"
+    },
+    {
+      "slot": 5,
+      "original_cases": 10,
+      "supplemental_cases": 3,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 3,
+      "registered_supplemental_signed_overflows": 0,
+      "future_reference_pass": 13,
+      "registered_target_sha256": "9d88d4a7a818e1cbc93b3a91223cdf99984ecd88c455ef8d8b2f2c1074678ac4",
+      "future_reference_sha256": "9d88d4a7a818e1cbc93b3a91223cdf99984ecd88c455ef8d8b2f2c1074678ac4"
+    },
+    {
+      "slot": 6,
+      "original_cases": 10,
+      "supplemental_cases": 4,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 4,
+      "registered_supplemental_signed_overflows": 0,
+      "future_reference_pass": 14,
+      "registered_target_sha256": "d6fe8624a72cbd32e1a0f91c363de9bb583d957b952ade24c9180b3a7fec56fc",
+      "future_reference_sha256": "d6fe8624a72cbd32e1a0f91c363de9bb583d957b952ade24c9180b3a7fec56fc"
+    },
+    {
+      "slot": 7,
+      "original_cases": 10,
+      "supplemental_cases": 5,
+      "registered_original_pass": 10,
+      "registered_supplemental_pass": 2,
+      "registered_supplemental_signed_overflows": 3,
+      "future_reference_pass": 15,
+      "registered_target_sha256": "6ceadfca0f344ea5e3adedd9a7b04fabe720217d4c46615323bbc6884c684d08",
+      "future_reference_sha256": "e9f524a560a9f1c118f9e882f82e5da971504ceab27313370bb4a1f44f59f554"
+    }
+  ]
+}

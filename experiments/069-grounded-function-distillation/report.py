@@ -33,6 +33,19 @@ def registration():
         assert 0<edge['registered_supplemental_signed_overflows']<=edge['supplemental_cases']
         assert edge['widened_reference_cases_passed']==edge['original_cases']+edge['supplemental_cases']
         assert edge['optimizer_updates']==edge['final_test_accesses']==0
+    if (ROOT/'supplemental-cpp-audit.json').exists():
+        extra=read(ROOT/'supplemental-cpp-audit.json')
+        rows,totals=extra['training_references'],extra['totals']
+        assert [r['slot'] for r in rows]==list(range(1,totals['checked_tasks']+1))
+        for field in ('original_cases','supplemental_cases','registered_original_pass','registered_supplemental_pass',
+                      'registered_supplemental_signed_overflows','future_reference_pass'):
+            assert sum(r[field] for r in rows)==totals[field]
+        assert totals['original_cases']==totals['registered_original_pass']
+        assert totals['supplemental_cases']==totals['registered_supplemental_pass']+totals['registered_supplemental_signed_overflows']
+        assert totals['future_reference_pass']==totals['original_cases']+totals['supplemental_cases']
+        assert sum(r['registered_target_sha256']!=r['future_reference_sha256'] for r in rows)==totals['affected_tasks']
+        assert extra['trained_on_registered_versions'] and extra['post_registration']
+        assert extra['new_model_calls']==extra['optimizer_updates']==extra['final_test_accesses']==0
     return d
 
 
@@ -104,6 +117,14 @@ def development(folder):
     expected={(s,i,m) for s,n in sizes.items() for i in range(1,n+1) for m in arms}
     assert set(answers)==expected and len(rows)==len(expected) and all(v in (0,1) for v in answers.values())
     assert all(0<int(r['output_tokens'])<=512 for r in rows)
+    reasons={'ok','wrong_answer','compile_error','runtime_error','timeout','output_limit','invalid_output'}
+    assert all(r['reason'] in reasons and (r['reason']=='ok')==bool(int(r['passed'])) and int(r['passed_cases'])>=0
+               for r in rows)
+    diagnostics={}
+    for arm in arms:
+        samples=[r for r in rows if r['model']==arm]
+        diagnostics[arm]={'first_failing_reason':dict(sorted(Counter(r['reason'] for r in samples if r['reason']!='ok').items())),
+                          'outputs_at_512_tokens':sum(int(r['output_tokens'])==512 for r in samples)}
     panels={}
     for label,suites in [*[(s,[s]) for s in sizes],('existing',['initial','composed','independent']),('all',list(sizes))]:
         keys=[(s,i) for s in suites for i in range(1,sizes[s]+1)]
@@ -112,7 +133,8 @@ def development(folder):
         losses=sum(answers[s,i,'065'] and not answers[s,i,'069'] for s,i in keys)
         panels[label]={'tasks':len(keys),'passed':passed,'gains_vs_065':gains,'regressions_vs_065':losses}
     existing,fresh=panels['existing']['passed'],panels['fresh']['passed']
-    return {'panels':panels,'function_gate_passed':existing['069']>existing['065'] and fresh['069']>=max(fresh['base'],fresh['065']),
+    return {'panels':panels,'diagnostics':diagnostics,
+            'function_gate_passed':existing['069']>existing['065'] and fresh['069']>=max(fresh['base'],fresh['065']),
             'final_test_accesses':0,'weights_published':False}
 
 
