@@ -88,6 +88,10 @@ def training(folder,design):
     assert spec['target_kinds'].get('069_teacher',0)==evidence['teacher_targets']
     assert spec['target_kinds'].get('verified_fallback',0)==evidence['fallback_targets']
     assert sum(spec['target_kinds'].values())==spec['function_count']==48
+    overlap=read(folder/'curriculum-overlap.json')
+    assert (overlap['new_project_authored_contracts']+overlap['old_tasks_with_explicit_training_contract_clarification']
+            +overlap['previous_training_prompts_reused_verbatim'])==overlap['current_contracts']==spec['function_count']
+    assert overlap['teacher_targets_from_069']==evidence['teacher_targets']
     return {'functions':spec['function_count'],'repository_actions':spec['repository_replay_records'],
             'updates':len(updates),'trainable_parameters':metrics['trainable_parameters'],'teacher':evidence}
 

@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 069 · 将带执行反馈的修复蒸馏为单轮答案 | [规则、曲线与匿名结果](../experiments/069-grounded-function-distillation/) |
 | 068 · 用一次真实报错帮助 065 纠错 | [配对规则与曲线](../experiments/068-runtime-contract-repairs/) · [逐题结果](../experiments/068-runtime-contract-repairs/results/2026-12-01/attempts.csv) · [单轮蒸馏样本核验](../experiments/068-runtime-contract-repairs/results/2026-12-01/distillation-intake.json) |
 | 067 · 用 065 自己的函数误答继续训练 | [训练题逐项对照](../experiments/067-on-policy-function-corrections/results/2026-12-01-collection/) · [偏好训练曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-training/) · [36 道开发题与曲线](../experiments/067-on-policy-function-corrections/results/2026-12-01-function-development/) · [候选决定](../experiments/067-on-policy-function-corrections/development-decision.json) |
 | 066 · 多语言函数示范与仓库操作回放 | [训练登记](../experiments/066-multilingual-function-practice/training-registration.json) · [训练题采样](../experiments/066-multilingual-function-practice/results/2026-12-01-parent-collection/) · [续训曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [配对开发结果](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/) |

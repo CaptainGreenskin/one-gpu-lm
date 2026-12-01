@@ -8,4 +8,6 @@ A full native pass below the 512-token generation cap admits a teacher target. E
 
 The [collection registration](collection-design.json) fixes the model, adapter, source hash, tests and teacher rules. [The prompt builder](prompts.py) can be reused on separately licensed training examples.
 
+**Measured training.** 065 produced 12/25 complete repairs on the counterexample-conditioned training prompts. The student trained on 48 plain function requests and 16 distinct repository actions. The saved adapter reload and off-workstation tensor checks passed. [Training curve and native scores](results/2026-12-01-training/)
+
 A supplemental C++ reference check found a limitation in one of the 21 new targets after the optimizer schedule was frozen. A sliding-window reference passed its ten registered cases. Its intermediate signed subtraction overflowed on three additional 64-bit boundary cases under the Linux undefined-behavior sanitizer. Widening the accumulator and its subtraction passed all thirteen cases. We retained that correction for future training. The registered 069 run used the original reference. [Supplemental check and both source hashes](training-reference-audit.json)
