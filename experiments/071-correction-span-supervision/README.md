@@ -9,3 +9,5 @@ Both conditions run one pass and six optimizer updates. The primary checkpoint u
 Run `python3 experiments/071-correction-span-supervision/report.py` from the repository root to reproduce the registration checks and the available measurements. [Training and evaluation design](design.json) · [Matched native registration](training-registration.json)
 
 **Measured training.** Both objectives completed six updates from identical starting weights on 51,881 input tokens per run. Both saved adapters passed independent recovery. [Measurements, provenance and curve](results/2026-12-02-training/)
+
+**Measured transfer.** On twelve new functions the base, 065, whole-answer and correction-span arms solved 2, 4, 5, 5 respectively. [Paired scores and curves](results/2026-12-02-independent-transfer/)
