@@ -1,0 +1,13 @@
+{
+  "parent": "065-observed-function-dpo",
+  "selection": "Use every eligible training pair from the three registered sources after native replay and tokenization. Each unique prompt occurs once. Multiple translations of an algorithm count as one family for reporting.",
+  "order": "Ascending SHA-256 of the UTF-8 string formed by concatenating 067-native-pair-order-v1/ with the private training ID.",
+  "objective": "DPO on the original user prompt with the exact 065 adapter as both starting policy and reference.",
+  "epochs": 1,
+  "seed": 101,
+  "beta": 0.1,
+  "learning_rate": 0.00001,
+  "pairs_per_update": 3,
+  "max_grad_norm": 1.0,
+  "published_trainer_sha256": "c978d4be7659d9ab9ac55eeb3ced81b35d04e9dd4aafd415bc967e81159d78fa"
+}
