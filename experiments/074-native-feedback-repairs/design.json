@@ -1,0 +1,53 @@
+{
+  "experiment": "074-native-feedback-repairs",
+  "schema_version": 1,
+  "parent": {
+    "protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+    "integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+    "source_manifest_sha256": "4aabf09be1c8f584f749a5e682db3349b6865da6e5dd572cf44c1dce38c3182c",
+    "rights_sha256": "e07f9724c83a64a6618cdba2b402630e073237094f280a9e4e2fb6cdb91e9b97",
+    "adapter_files_sha256": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "pair_freeze": {
+    "phase": "frozen_training_only_pairs",
+    "pairs": 30,
+    "distinct_task_families": 24,
+    "rows_sha256": "72ff2b59235f4ad1e6d6423c7422fc0f49db4ec415d03cf7e1187cbee1538cc4",
+    "source_manifest_sha256": "91b8e6878fe49145b17abaece8063dcadacf355d28bb43ea952aacc0c3df93d4",
+    "order_sha256": "5bdd1bfba692cf42ad3c7b49b19d979e80cc4ca8c6abb7b652cc1f89a375906d",
+    "language_counts": {
+      "javascript": 10,
+      "python": 15,
+      "cpp": 5
+    },
+    "positive_sources": {
+      "pinned_passing_reference": 25,
+      "verified_feedback_repair": 5
+    },
+    "native_assertions": 636,
+    "wrong_answer_assertions": 285,
+    "development_prompt_overlap": 0,
+    "parent_profile_sha256": "ac89c9d5333237a72bb88c9899149e3f58f14bc1d0726d7966409238371c1443",
+    "parent_checkpoint_verified": true,
+    "optimizer_updates": 0,
+    "final_test_accesses": 0
+  },
+  "recipe": {
+    "epochs": 1,
+    "seed": 101,
+    "beta": 0.1,
+    "learning_rate": 1e-05,
+    "pairs_per_update": 3,
+    "max_grad_norm": 1.0
+  },
+  "optimizer_updates": 10,
+  "collection_rules_sha256": "d82003d39a02a9dc45e20000ac63dc97ce7fcccb50b334bf70ea8d640d985a87",
+  "registered_second_attempts_sha256": "6312d185883255780ce0acde22e0750dec0c490094f71cb1d6993c6f8b22e4bd",
+  "training_admission_sha256": "74a86c2dd236e04809faf8406b3f0f89e06ef2a2f7e4ee9c9c966f1a319d6d1b",
+  "development_design_sha256": "b3719012d4ca5cbfba55ed7cb4a4e53c86b91467a745a9376e554746310844a4",
+  "final_test_opened": false,
+  "weights_public": false
+}
