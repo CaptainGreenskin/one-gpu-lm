@@ -1,0 +1,92 @@
+{
+  "panels": {
+    "initial": {
+      "tasks": 6,
+      "passed": {
+        "base": 6,
+        "065": 6,
+        "069": 6
+      },
+      "gains_vs_065": 0,
+      "regressions_vs_065": 0
+    },
+    "composed": {
+      "tasks": 12,
+      "passed": {
+        "base": 1,
+        "065": 3,
+        "069": 1
+      },
+      "gains_vs_065": 0,
+      "regressions_vs_065": 2
+    },
+    "independent": {
+      "tasks": 9,
+      "passed": {
+        "base": 7,
+        "065": 7,
+        "069": 6
+      },
+      "gains_vs_065": 1,
+      "regressions_vs_065": 2
+    },
+    "fresh": {
+      "tasks": 9,
+      "passed": {
+        "base": 7,
+        "065": 5,
+        "069": 4
+      },
+      "gains_vs_065": 1,
+      "regressions_vs_065": 2
+    },
+    "existing": {
+      "tasks": 27,
+      "passed": {
+        "base": 14,
+        "065": 16,
+        "069": 13
+      },
+      "gains_vs_065": 1,
+      "regressions_vs_065": 4
+    },
+    "all": {
+      "tasks": 36,
+      "passed": {
+        "base": 21,
+        "065": 21,
+        "069": 17
+      },
+      "gains_vs_065": 2,
+      "regressions_vs_065": 6
+    }
+  },
+  "diagnostics": {
+    "base": {
+      "first_failing_reason": {
+        "compile_error": 4,
+        "runtime_error": 9,
+        "wrong_answer": 2
+      },
+      "outputs_at_512_tokens": 13
+    },
+    "065": {
+      "first_failing_reason": {
+        "compile_error": 1,
+        "runtime_error": 7,
+        "wrong_answer": 7
+      },
+      "outputs_at_512_tokens": 6
+    },
+    "069": {
+      "first_failing_reason": {
+        "runtime_error": 6,
+        "wrong_answer": 13
+      },
+      "outputs_at_512_tokens": 3
+    }
+  },
+  "function_gate_passed": false,
+  "final_test_accesses": 0,
+  "weights_published": false
+}

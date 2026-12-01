@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**2026-12-01 · 069 执行反馈蒸馏。** 069 从 065 继续训练，48 道去除教师提示的函数题、16 条仓库动作，16 次更新。 [匿名结果与曲线](../experiments/069-grounded-function-distillation/results/2026-12-01-training/)
+**2026-12-01 · 069 执行反馈蒸馏。** 已有 27 题中底座、065、069 各过 14、16、13 道，另 9 题各过 7、5、4 道。069 未达到已登记的函数开发门槛。 [匿名结果与曲线](../experiments/069-grounded-function-distillation/results/2026-12-01-function-development/)
 
 **2026-12-01 · 068 测了真实报错能帮 065 修回几道训练题。** 同样给一次复查机会，只给旧代码时 7 道全部原样交回。额外给一条实际报错后修对 2/7，另外 5 道仍交回原代码。两份成功实现作为原始单轮请求的答案，再次通过各自全部用例，共 36 次。068 没有更新参数或开启最终测试，研究起点仍是 065。[配对曲线和逐题结果](../experiments/068-runtime-contract-repairs/) · [蒸馏样本核验](../experiments/068-runtime-contract-repairs/results/2026-12-01/distillation-intake.json)
 
