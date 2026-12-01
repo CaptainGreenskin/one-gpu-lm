@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**066 进展。** 27 道函数开发题中，底座通过 14 道，065 通过 16 道，066 通过 15 道。 三组采用完全相同的原始提示和生成预算。此次函数对照属于开发阶段，066 的最终测试继续封存。[续训记录](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [逐题配对与曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/)
+**2026-12-01 · 066 在函数开发对照后收尾，保留 065 作为后续训练起点。** 同预算下，底座通过 14/27 道，065 通过 16/27 道，066 通过 15/27 道。066 相对 065 新增 3 道成功，同时失去 4 道原有成功。066 的独立最终测试继续封存，权重已在工作站外恢复验证。[续训记录](../experiments/066-multilingual-function-practice/results/2026-12-01-training/) · [配对结果与曲线](../experiments/066-multilingual-function-practice/results/2026-12-01-function-development/) · [候选选择与回执核对](../experiments/066-multilingual-function-practice/development-decision.json)
 
 **2026-12-01 · 065 已完成独立最终验收，质量门槛未通过。** 在 24 道新留出题上，底座与 065 分别通过 2 道和 6 道，新增 4 道、退步 0 道。48 道历史题分别通过 11 道和 19 道，退步 0 道。9 道函数题分别通过 4 道和 4 道。本轮适配器保留为私有备份。[最终验收与提交曲线](../experiments/065-observed-function-dpo/results/2026-12-01-final/) · [预先登记的发布门槛](../experiments/065-observed-function-dpo/final-registration.json)
 

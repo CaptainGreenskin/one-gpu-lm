@@ -1,0 +1,40 @@
+{
+  "experiment": "066-multilingual-function-practice",
+  "decision": "Retain 065 as the parent for further research. Close 066 at function development.",
+  "basis": "The registered objective was higher standalone function correctness. Under the same budget, 066 had three gains and four regressions relative to 065. This comparison covers 27 development tasks.",
+  "development_result_commit": "0df8b753bf08623b5d1ed9d1fe2623fbe34908f2",
+  "development_tasks": 27,
+  "passes": {
+    "base": 14,
+    "065": 16,
+    "066": 15
+  },
+  "paired_vs_065": {
+    "gains": 3,
+    "losses": 4
+  },
+  "composed_at_512": {
+    "base": 10,
+    "065": 4,
+    "066": 2
+  },
+  "matched_request_audit": {
+    "paired_payloads": 27,
+    "paired_model_token_prefixes": 27,
+    "backend_records_checked": 54,
+    "model_generations": 0,
+    "final_test_accesses": 0
+  },
+  "training_only_counterexamples": {
+    "source_model": "065",
+    "wrong_implementations": 5,
+    "distinct_algorithm_families": 3,
+    "paired_failing_and_passing_inputs_verified": 5,
+    "native_reference_checks_passed": 10,
+    "additional_gpu_generations": 0
+  },
+  "new_repository_development_scores_066": 0,
+  "fresh_final_opened_for_066": false,
+  "weight_archive_independently_restored": true,
+  "weights_published": false
+}
