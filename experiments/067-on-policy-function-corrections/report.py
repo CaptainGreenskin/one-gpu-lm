@@ -1,7 +1,10 @@
 """Check the registered 065 error collection without access to private task contents."""
 
+from collections import Counter
+import csv
 from hashlib import sha256
 import json
+import math
 from pathlib import Path
 
 
@@ -55,6 +58,88 @@ def registration():
     return designs
 
 
+def rows(folder, name):
+    with (folder / name).open(newline="", encoding="utf-8") as source:
+        return list(csv.DictReader(source))
+
+
+def collection(folder):
+    attempts = rows(folder, "paired-training-answers.csv")
+    expected = {(d["pool"], i, m) for d in registration() for i in range(1, d["training_functions"] + 1)
+                for m in ("062", "065")}
+    by_key = {(r["pool"], int(r["slot"]), r["model"]): r for r in attempts}
+    check(set(by_key) == expected and len(by_key) == len(attempts), "Incomplete paired training collection.")
+    for (pool, slot, model), row in by_key.items():
+        other = by_key[pool, slot, "065" if model == "062" else "062"]
+        check(row["language"] == other["language"] and row["assertions"] == other["assertions"]
+              and 0 <= int(row["passed_assertions"]) <= int(row["assertions"])
+              and 0 <= int(row["output_tokens"]) <= 512, "Unmatched slot or invalid receipt.")
+    result = {}
+    for model in ("062", "065"):
+        arm = [r for r in attempts if r["model"] == model]
+        result[model] = {"tasks":len(arm), "fully_correct":sum(r["reason"] == "ok" for r in arm),
+                         "collection_eligible":sum(int(r["eligible"]) for r in arm),
+                         "at_generation_limit":sum(int(r["hit_limit"]) for r in arm),
+                         "reasons":dict(sorted(Counter(r["reason"] for r in arm).items()))}
+    changes = [(r["reason"] == "ok", by_key[p, i, "065"]["reason"] == "ok")
+               for (p,i,m),r in by_key.items() if m == "062"]
+    return {"by_model": result, "gains_065_vs_062": changes.count((False, True)),
+            "regressions_065_vs_062": changes.count((True, False)), "native_cases": 788}
+
+
+def training(folder):
+    data = read(folder / "measurements.json")
+    design = read(ROOT / "design.json")
+    frozen = read(ROOT / "training-registration.json")
+    metrics, pairs, updates, hardware = (data[k] for k in ("metrics", "records", "updates", "hardware"))
+    check(metrics["complete"] and metrics["frozen_files_unchanged"] and metrics["frozen_gradients_absent"]
+          and metrics["adapter_changed"] and metrics["saved_reload_greedy_ids_equal"] and not data["weights_public"]
+          and not data["final_test_opened"] and metrics["development_scores"] == 0, "Incomplete training audit.")
+    check(data["protocol_sha256"] == frozen["protocol_sha256"] and len(pairs) == frozen["pairs"] == design["pair_freeze"]["pairs"]
+          and len(updates) == design["optimizer_updates"] == metrics["optimizer_steps"]
+          and metrics["action_records_consumed"] == len(pairs), "Incorrect training counters.")
+    width = design["recipe"]["pairs_per_update"]
+    for i, pair in enumerate(pairs):
+        check(pair["slot"] == i + 1 and pair["update"] == i // width + 1
+              and all(math.isfinite(pair[k]) for k in ("loss","reference_margin","policy_margin")), "Invalid DPO curve.")
+    check(hardware["samples"] == metrics["telemetry"]["samples"] and hardware["samples"] > 0,
+          "Missing GPU telemetry.")
+    return {"pairs":len(pairs), "updates":len(updates), "trainable_parameters":metrics["trainable_parameters"],
+            "distinct_task_families":design["pair_freeze"]["distinct_task_families"], "by_language":dict(Counter(r["language"] for r in pairs)),
+            "pipeline_seconds":metrics["finished_epoch"] - metrics["started_epoch"], "telemetry_samples":hardware["samples"],
+            "saved_reload_greedy_ids_equal":metrics["saved_reload_greedy_ids_equal"]}
+
+
+def development(folder):
+    attempts = rows(folder, "matched-functions.csv")
+    sizes = {"initial":6, "composed":12, "independent":9, "fresh":9}
+    models = ("base", "065", "067")
+    by_key = {(r["suite"],int(r["slot"]),r["model"]):r for r in attempts}
+    expected = {(s,i,m) for s,n in sizes.items() for i in range(1,n+1) for m in models}
+    check(set(by_key) == expected and len(attempts) == len(expected), "Missing or duplicate function development result.")
+    reports = {}
+    for name, group in [(s,[s]) for s in sizes] + [("existing",["initial","composed","independent"])]:
+        openings = [(s,i) for s in group for i in range(1,sizes[s]+1)]
+        scores = {m:[] for m in models}
+        for s,i in openings:
+            check(len({by_key[s,i,m]["language"] for m in models}) == 1, "Paired languages differ.")
+            for m in models:
+                row = by_key[s,i,m]
+                check(row["passed"] in ("0","1") and 0 <= int(row["output_tokens"]) <= 512, "Invalid development result.")
+                scores[m].append(int(row["passed"]))
+        reports[name] = {"tasks":len(openings), "passed":{m:sum(v) for m,v in scores.items()},
+                         "gains_vs_065":sum(b>a for a,b in zip(scores["065"],scores["067"])),
+                         "regressions_vs_065":sum(b<a for a,b in zip(scores["065"],scores["067"]))}
+    existing, fresh = reports["existing"]["passed"], reports["fresh"]["passed"]
+    return {"panels":reports, "function_promotion_target_met":existing["067"] > existing["065"]
+            and fresh["067"] >= max(fresh["base"],fresh["065"])}
+
+
 if __name__ == "__main__":
     verified = registration()
     print(f"Verified {sum(d['training_functions'] for d in verified)} registered training functions.")
+    for file in sorted((ROOT / "results").glob("*/summary.json")):
+        summary = read(file)
+        calculate = {"collection":collection, "training":training, "function-development":development}[summary["phase"]]
+        check(calculate(file.parent) == summary["measurements"], "Public rows differ from their reported measurements.")
+        print(f"Verified {summary['phase']}.")
