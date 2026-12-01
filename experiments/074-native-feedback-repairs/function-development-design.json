@@ -1,0 +1,25 @@
+{
+  "candidate": "074",
+  "parent": "065",
+  "base": "frozen same-profile 27B",
+  "development_decoding": "greedy",
+  "per_task_requests_per_model": 1,
+  "max_input_tokens": 8192,
+  "max_new_tokens": 512,
+  "existing_functions": 27,
+  "minimum_existing_passed": 17,
+  "separate_functions": 9,
+  "minimum_separate_passed": 7,
+  "repository_if_both_functions_pass": {
+    "families": 6,
+    "tasks": 60,
+    "repeats": 3,
+    "arms": 2,
+    "minimum_improvement_points": 10,
+    "family_bootstrap_lower_bound_must_be_positive": true,
+    "maximum_family_drop_points": 10
+  },
+  "official_final": "Use a new sealed independent test after both development gates. The 065 official test has already been used.",
+  "previous_function_design_sha256": "35e5b8ffd09e6511d70206687f068ed4fbad34f1673fbe328a395e081ad575bd",
+  "source": "Reuse exact witnessed control inputs and budgets; generate the candidate on each function."
+}
