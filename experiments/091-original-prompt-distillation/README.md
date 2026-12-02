@@ -19,3 +19,5 @@
 [训练登记](design.json) · [训练实现](train.py) · [开发评分入口](development.py) · [训练题生成入口](training_fit.py)
 
 [实际训练损失与恢复证据](results/2026-12-03-training/)。
+
+[逐题开发对照和曲线](results/2026-12-03-function-development/)。
