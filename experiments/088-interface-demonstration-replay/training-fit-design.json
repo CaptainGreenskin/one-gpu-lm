@@ -1,0 +1,114 @@
+{
+  "scope": "Conditional training-only follow-up. If 088 passes development, prioritize the official path. Otherwise collect from the actual restored models.",
+  "cohorts": {
+    "085": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "085": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "06d9459cd97c9d813faa58a1dc983380fa1cc1fa047e10490d5fd2b041644c96"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "085": "328e6aeee7920955350ad4ad0624468daf3a300a41b886c21539a0a31e180352"
+      },
+      "model": "085",
+      "requests": {
+        "085": 12
+      },
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "3c772aacc4c3555410dabdb74a20802e7c679c0fe6e950b475c48692efbc4e3c"
+      },
+      "inputs_sha256": "1837ae234145d4847e8abe0ba4cefead0e45b067d8410f638362300f5c46994f",
+      "fixtures_sha256": "d3e481910598563671605ea4a31bb169255fb1bdf91c568b6d0cf92ee23dcb94",
+      "source_slots": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "official_final_accesses": 0
+    },
+    "088": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "088": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "088": "de50edaebe9598d20df039aaa0eaae8d6122e169e3d8d07c9348a05a7d5b0fd2"
+      },
+      "model": "088",
+      "requests": {
+        "088": 14
+      },
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "3c772aacc4c3555410dabdb74a20802e7c679c0fe6e950b475c48692efbc4e3c"
+      },
+      "inputs_sha256": "61068cdb7438b0561bcf3869e526b0b1d98b698026af6f10258b8b49747836fc",
+      "fixtures_sha256": "f7912735197f9e679125b901802b62d77bedd004b3d8f9f7c8cf28d3f24fb4c6",
+      "source_slots": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "official_final_accesses": 0
+    }
+  },
+  "primary": "Complete unassisted programs on the six included demonstrations, comparing 088 with 085 and parent 065. Ask only the original task, even when the demonstration was used in training.",
+  "secondary": "Report the five prior successes and three other failures separately, paired gains and regressions, original and additional case totals, exact source copy and actual inference cost.",
+  "populations": {
+    "remaining_error": 3,
+    "taught": 6,
+    "prior_success": 5
+  },
+  "reused_physical_065": 14,
+  "reused_physical_085": 2,
+  "new_model_calls": 26,
+  "calls_per_input": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "decode": "greedy",
+  "native_replays_per_new_program": 2,
+  "native_cases_per_program": 34,
+  "source_execution_commit": "df5cb446992b35ad4cedb5cfabc8445e15733a27",
+  "admitted_pair_bank_sha256": "1a6e13bd3a2c9bb6f12ba3aa0052f8678d35e494c1296db428bf931202cbfe0a",
+  "training_intake_sha256": "17df70b3ac8dac9fdbaf34fef791691953227748372ced9f6467f733f60a6b6a",
+  "original_085_archive_sha256": "df2588e0081cbe7c1aa97bc905697fc29d9d661a3a0b1b42dcef1432cff547fc",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
