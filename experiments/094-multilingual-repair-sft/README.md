@@ -11,3 +11,5 @@
 [逐题开发对照和曲线](results/2026-12-03-function-development/)。
 
 [多语言修复和未训练题型复测](results/2026-12-03-training-and-reserved/)
+
+[两版独立答卷在 240 个额外输入上的成绩](results/2026-12-03-additional-training-inputs/)
