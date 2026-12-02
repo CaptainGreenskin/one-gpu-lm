@@ -73,7 +73,9 @@ def validate():
             cohort=[r for r in programs if r['role']==role]
             for name in ('091','094','095'):
                 for r in cohort:
-                    assert (r[name+'_passed']=='True')==(int(r[name+'_passing_cases'])==int(r['cases']))
+                    complete=int(r[name+'_passing_cases'])==int(r['cases'])
+                    stable=r[name+'_replay_agrees']=='True'
+                    assert (r[name+'_passed']=='True')==(complete and stable)
                 assert sum(r[name+'_passed']=='True' for r in cohort)==summary['passed'][role][name]
         assert summary['new_model_calls']==20 and summary['new_native_replays']==40 and summary['official_final_accesses']==0
 
