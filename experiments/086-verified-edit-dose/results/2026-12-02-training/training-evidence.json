@@ -1,0 +1,709 @@
+{
+  "protocol_sha256": "0e3e38344c6d363adcdcd582e16ebb0e2b41ec6164673b067a70ca44a2fd85e4",
+  "integrity_sha256": "3b89823c443a071065a225f75eade43fdd4290589bd1295c5517d66ab6b68d4c",
+  "metrics": {
+    "started_epoch": 1796216600.168992,
+    "finished_epoch": 1796216757.2995515,
+    "training_seconds": 82.9433569170069,
+    "trainable_parameters": 58363904,
+    "input_tokens": 54350,
+    "supervised_tokens": 8390,
+    "optimizer_steps": 15,
+    "action_records_consumed": 60,
+    "peak_allocated_bytes": 73969366528,
+    "peak_reserved_bytes": 92826238976,
+    "telemetry": {
+      "samples": 32,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "saved_reload_greedy_ids_equal": true,
+    "frozen_sample_unchanged": true,
+    "frozen_gradients_absent": true,
+    "all_selected_records_consumed": true,
+    "frozen_files_unchanged": true
+  },
+  "records": [
+    {
+      "record": 1,
+      "update": 1,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 327,
+      "supervised_tokens": 248,
+      "loss": 0.3054584264755249,
+      "seconds": 2.043088731006719
+    },
+    {
+      "record": 2,
+      "update": 1,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 327,
+      "supervised_tokens": 23,
+      "loss": 2.205963373184204,
+      "seconds": 0.9074651749688201
+    },
+    {
+      "record": 3,
+      "update": 1,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 172,
+      "supervised_tokens": 66,
+      "loss": 0.02299785614013672,
+      "seconds": 0.9028656510054134
+    },
+    {
+      "record": 4,
+      "update": 1,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2884,
+      "supervised_tokens": 162,
+      "loss": 0.003928665537387133,
+      "seconds": 2.662488083995413
+    },
+    {
+      "record": 5,
+      "update": 2,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 210,
+      "supervised_tokens": 96,
+      "loss": 0.6951959133148193,
+      "seconds": 0.9064614339731634
+    },
+    {
+      "record": 6,
+      "update": 2,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 210,
+      "supervised_tokens": 79,
+      "loss": 0.8446444869041443,
+      "seconds": 0.9098103910218924
+    },
+    {
+      "record": 7,
+      "update": 2,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 172,
+      "supervised_tokens": 109,
+      "loss": 0.016462624073028564,
+      "seconds": 0.9036670939531177
+    },
+    {
+      "record": 8,
+      "update": 2,
+      "record_group_kind": "reference_edit",
+      "tokens": 2081,
+      "supervised_tokens": 265,
+      "loss": 0.4625137448310852,
+      "seconds": 1.8229814399965107
+    },
+    {
+      "record": 9,
+      "update": 3,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 191,
+      "supervised_tokens": 89,
+      "loss": 0.736707866191864,
+      "seconds": 0.8890757780172862
+    },
+    {
+      "record": 10,
+      "update": 3,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 191,
+      "supervised_tokens": 79,
+      "loss": 0.8295985460281372,
+      "seconds": 0.910504815983586
+    },
+    {
+      "record": 11,
+      "update": 3,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 211,
+      "supervised_tokens": 118,
+      "loss": 0.019257863983511925,
+      "seconds": 1.1057614390156232
+    },
+    {
+      "record": 12,
+      "update": 3,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2209,
+      "supervised_tokens": 34,
+      "loss": 0.0004070607537869364,
+      "seconds": 1.9226883620140143
+    },
+    {
+      "record": 13,
+      "update": 4,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 312,
+      "supervised_tokens": 233,
+      "loss": 0.08934493362903595,
+      "seconds": 0.8993344900081865
+    },
+    {
+      "record": 14,
+      "update": 4,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 312,
+      "supervised_tokens": 2,
+      "loss": 1.090491533279419,
+      "seconds": 0.9131417360040359
+    },
+    {
+      "record": 15,
+      "update": 4,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 95,
+      "supervised_tokens": 49,
+      "loss": 0.09878650307655334,
+      "seconds": 0.9224906690069474
+    },
+    {
+      "record": 16,
+      "update": 4,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3527,
+      "supervised_tokens": 284,
+      "loss": 0.25470587611198425,
+      "seconds": 3.203558242006693
+    },
+    {
+      "record": 17,
+      "update": 5,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 215,
+      "supervised_tokens": 98,
+      "loss": 0.48960885405540466,
+      "seconds": 0.8810030409949832
+    },
+    {
+      "record": 18,
+      "update": 5,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 215,
+      "supervised_tokens": 81,
+      "loss": 0.5919204354286194,
+      "seconds": 1.1775268549681641
+    },
+    {
+      "record": 19,
+      "update": 5,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 214,
+      "supervised_tokens": 108,
+      "loss": 0.02498084492981434,
+      "seconds": 0.8950269570341334
+    },
+    {
+      "record": 20,
+      "update": 5,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2366,
+      "supervised_tokens": 34,
+      "loss": 0.0001802895130822435,
+      "seconds": 2.060610305983573
+    },
+    {
+      "record": 21,
+      "update": 6,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 464,
+      "supervised_tokens": 374,
+      "loss": 0.1105969101190567,
+      "seconds": 0.8883695620461367
+    },
+    {
+      "record": 22,
+      "update": 6,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 464,
+      "supervised_tokens": 22,
+      "loss": 0.9558250308036804,
+      "seconds": 0.9312621980207041
+    },
+    {
+      "record": 23,
+      "update": 6,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 407,
+      "supervised_tokens": 343,
+      "loss": 0.038317855447530746,
+      "seconds": 0.9319728710106574
+    },
+    {
+      "record": 24,
+      "update": 6,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 2632,
+      "supervised_tokens": 72,
+      "loss": 0.0019260892877355218,
+      "seconds": 2.288260308036115
+    },
+    {
+      "record": 25,
+      "update": 7,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 197,
+      "supervised_tokens": 96,
+      "loss": 0.5483415722846985,
+      "seconds": 1.1932919850223698
+    },
+    {
+      "record": 26,
+      "update": 7,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 197,
+      "supervised_tokens": 88,
+      "loss": 0.5972781777381897,
+      "seconds": 0.9099580039619468
+    },
+    {
+      "record": 27,
+      "update": 7,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 417,
+      "supervised_tokens": 303,
+      "loss": 0.0758117288351059,
+      "seconds": 0.9140163889969699
+    },
+    {
+      "record": 28,
+      "update": 7,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 4396,
+      "supervised_tokens": 197,
+      "loss": 0.20223738253116608,
+      "seconds": 4.084412919997703
+    },
+    {
+      "record": 29,
+      "update": 8,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 221,
+      "supervised_tokens": 120,
+      "loss": 0.36447256803512573,
+      "seconds": 0.8835109769715928
+    },
+    {
+      "record": 30,
+      "update": 8,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 221,
+      "supervised_tokens": 113,
+      "loss": 0.38685327768325806,
+      "seconds": 0.8934521769988351
+    },
+    {
+      "record": 31,
+      "update": 8,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 100,
+      "supervised_tokens": 38,
+      "loss": 0.10878000408411026,
+      "seconds": 0.8930777900386602
+    },
+    {
+      "record": 32,
+      "update": 8,
+      "record_group_kind": "partial_repair_regression",
+      "tokens": 3295,
+      "supervised_tokens": 65,
+      "loss": 0.03584634140133858,
+      "seconds": 2.9910365259856917
+    },
+    {
+      "record": 33,
+      "update": 9,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 498,
+      "supervised_tokens": 429,
+      "loss": 0.3257582485675812,
+      "seconds": 1.0782676949747838
+    },
+    {
+      "record": 34,
+      "update": 9,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 498,
+      "supervised_tokens": 50,
+      "loss": 1.984774112701416,
+      "seconds": 0.8974810090148821
+    },
+    {
+      "record": 35,
+      "update": 9,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 195,
+      "supervised_tokens": 100,
+      "loss": 0.08617762476205826,
+      "seconds": 0.8964020810090005
+    },
+    {
+      "record": 36,
+      "update": 9,
+      "record_group_kind": "post_failure_edit",
+      "tokens": 3456,
+      "supervised_tokens": 368,
+      "loss": 0.21420986950397491,
+      "seconds": 3.0949757089838386
+    },
+    {
+      "record": 37,
+      "update": 10,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 220,
+      "supervised_tokens": 155,
+      "loss": 0.14156663417816162,
+      "seconds": 0.8860448659979738
+    },
+    {
+      "record": 38,
+      "update": 10,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 220,
+      "supervised_tokens": 8,
+      "loss": 1.6818820238113403,
+      "seconds": 0.8966788739780895
+    },
+    {
+      "record": 39,
+      "update": 10,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 368,
+      "supervised_tokens": 276,
+      "loss": 0.06261400133371353,
+      "seconds": 0.901342127006501
+    },
+    {
+      "record": 40,
+      "update": 10,
+      "record_group_kind": "explicit_submission",
+      "tokens": 3939,
+      "supervised_tokens": 34,
+      "loss": 0.00016567502461839467,
+      "seconds": 3.7093098120531067
+    },
+    {
+      "record": 41,
+      "update": 11,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 223,
+      "supervised_tokens": 116,
+      "loss": 0.6568566560745239,
+      "seconds": 0.8948047609883361
+    },
+    {
+      "record": 42,
+      "update": 11,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 223,
+      "supervised_tokens": 106,
+      "loss": 0.7170137166976929,
+      "seconds": 0.9324429940315895
+    },
+    {
+      "record": 43,
+      "update": 11,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 238,
+      "supervised_tokens": 120,
+      "loss": 0.052702490240335464,
+      "seconds": 0.9258550530066714
+    },
+    {
+      "record": 44,
+      "update": 11,
+      "record_group_kind": "reference_edit",
+      "tokens": 1672,
+      "supervised_tokens": 195,
+      "loss": 0.45969638228416443,
+      "seconds": 1.4504279859829694
+    },
+    {
+      "record": 45,
+      "update": 12,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 192,
+      "supervised_tokens": 115,
+      "loss": 0.12237916886806488,
+      "seconds": 0.882612424029503
+    },
+    {
+      "record": 46,
+      "update": 12,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 192,
+      "supervised_tokens": 16,
+      "loss": 0.3150237202644348,
+      "seconds": 0.8942765120300464
+    },
+    {
+      "record": 47,
+      "update": 12,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 572,
+      "supervised_tokens": 392,
+      "loss": 0.03180844336748123,
+      "seconds": 0.9081823530141264
+    },
+    {
+      "record": 48,
+      "update": 12,
+      "record_group_kind": "reference_edit",
+      "tokens": 1924,
+      "supervised_tokens": 165,
+      "loss": 0.38750702142715454,
+      "seconds": 1.7980864840210415
+    },
+    {
+      "record": 49,
+      "update": 13,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 381,
+      "supervised_tokens": 271,
+      "loss": 0.11838074028491974,
+      "seconds": 0.8898764599580318
+    },
+    {
+      "record": 50,
+      "update": 13,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 381,
+      "supervised_tokens": 8,
+      "loss": 0.5500068664550781,
+      "seconds": 0.9007738180225715
+    },
+    {
+      "record": 51,
+      "update": 13,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 213,
+      "supervised_tokens": 116,
+      "loss": 0.042181096971035004,
+      "seconds": 0.9000993220251985
+    },
+    {
+      "record": 52,
+      "update": 13,
+      "record_group_kind": "final_verification",
+      "tokens": 2494,
+      "supervised_tokens": 55,
+      "loss": 0.003936443477869034,
+      "seconds": 2.219851965957787
+    },
+    {
+      "record": 53,
+      "update": 14,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 345,
+      "supervised_tokens": 263,
+      "loss": 0.12688690423965454,
+      "seconds": 0.8890130210202187
+    },
+    {
+      "record": 54,
+      "update": 14,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 345,
+      "supervised_tokens": 13,
+      "loss": 0.20362144708633423,
+      "seconds": 0.9042631610063836
+    },
+    {
+      "record": 55,
+      "update": 14,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 312,
+      "supervised_tokens": 238,
+      "loss": 0.11708857119083405,
+      "seconds": 1.0998794650076889
+    },
+    {
+      "record": 56,
+      "update": 14,
+      "record_group_kind": "explicit_submission",
+      "tokens": 2471,
+      "supervised_tokens": 34,
+      "loss": 0.0001941247464856133,
+      "seconds": 2.241710926988162
+    },
+    {
+      "record": 57,
+      "update": 15,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 197,
+      "supervised_tokens": 108,
+      "loss": 0.6289845108985901,
+      "seconds": 0.8820215210434981
+    },
+    {
+      "record": 58,
+      "update": 15,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 197,
+      "supervised_tokens": 90,
+      "loss": 0.7507250308990479,
+      "seconds": 0.8939435480278917
+    },
+    {
+      "record": 59,
+      "update": 15,
+      "record_group_kind": "standalone_function_code",
+      "tokens": 419,
+      "supervised_tokens": 300,
+      "loss": 0.06758930534124374,
+      "seconds": 0.9050448710331693
+    },
+    {
+      "record": 60,
+      "update": 15,
+      "record_group_kind": "final_verification",
+      "tokens": 2513,
+      "supervised_tokens": 161,
+      "loss": 0.0016550032887607813,
+      "seconds": 2.269384899002034
+    }
+  ],
+  "updates": [
+    {
+      "step": 1,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.3067796230316162,
+      "seconds": 6.860280477965716
+    },
+    {
+      "step": 2,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 2.133314847946167,
+      "seconds": 4.657410993997473
+    },
+    {
+      "step": 3,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.4250150918960571,
+      "seconds": 4.942983145010658
+    },
+    {
+      "step": 4,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 3.2142245769500732,
+      "seconds": 6.051983179990202
+    },
+    {
+      "step": 5,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.105767011642456,
+      "seconds": 5.121941826015245
+    },
+    {
+      "step": 6,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.0427038669586182,
+      "seconds": 5.153523442975711
+    },
+    {
+      "step": 7,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 0.9755570292472839,
+      "seconds": 7.216704592981841
+    },
+    {
+      "step": 8,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 0.8188835382461548,
+      "seconds": 5.774273054965306
+    },
+    {
+      "step": 9,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 0.807135820388794,
+      "seconds": 6.076251546968706
+    },
+    {
+      "step": 10,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.652593970298767,
+      "seconds": 6.499594084976707
+    },
+    {
+      "step": 11,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.0293693542480469,
+      "seconds": 4.309618006984238
+    },
+    {
+      "step": 12,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 0.557309091091156,
+      "seconds": 4.588948318036273
+    },
+    {
+      "step": 13,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.0025334358215332,
+      "seconds": 5.016406002978329
+    },
+    {
+      "step": 14,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 0.5403903126716614,
+      "seconds": 5.240221000974998
+    },
+    {
+      "step": 15,
+      "records": 4,
+      "learning_rate": 5e-06,
+      "grad_norm": 1.5359236001968384,
+      "seconds": 5.056063247960992
+    }
+  ],
+  "hardware": {
+    "samples": 32,
+    "collector": {
+      "samples": 32,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "interval_seconds": 5,
+    "first_to_last_seconds": 156.4986548423767,
+    "maximum_gap_seconds": 5.0663580894470215,
+    "pipeline_seconds": 157.1305594444275,
+    "first_sample_delay_seconds": 0.07759904861450195,
+    "last_sample_to_finish_seconds": 0.5543055534362793,
+    "temperature_c": {
+      "mean": 35.53125,
+      "maximum": 55.0
+    },
+    "power_w": {
+      "mean": 174.745,
+      "maximum": 550.0
+    },
+    "utilization_percent": {
+      "mean": 31.15625,
+      "maximum": 100.0
+    },
+    "memory_used_mib": {
+      "mean": 54163.9375,
+      "maximum": 89247.0
+    },
+    "sampled_gpu_energy_kwh": 0.007692914988968438,
+    "energy_scope": "GPU-only sampled trapezoid estimate, includes loading; not wall electricity"
+  },
+  "weights_public": false,
+  "final_test_opened": false
+}
