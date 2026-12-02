@@ -1,0 +1,49 @@
+{
+  "cohorts": {
+    "list": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "088": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "088": "de50edaebe9598d20df039aaa0eaae8d6122e169e3d8d07c9348a05a7d5b0fd2"
+      },
+      "requests": {
+        "088": 30
+      },
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "4c2242564f4822ae70e97d4d6edb1039a4edda86b0012fa4796011a5b83ddf96"
+      },
+      "inputs_sha256": "21661845e1bbe937f018f830a0d424fac91013a0bb15856a806c9246817f1343",
+      "fixtures_sha256": "5926dcd43476420a0925f60370bcf30a3d01d9679641b185f4d638c65883978e",
+      "official_final_accesses": 0
+    }
+  },
+  "eligible_list_tasks": 15,
+  "enrollment_commit": "6112dc4e6c397c17939a083663cd3d3b6f4124b4",
+  "original_study_commit": "66fd2fd36810341379a86c4791f612c774ba33e0",
+  "same_wording_implementation_sha256": "340c752852ca9f5f1822828b85fe417737a8622526c9440ad6469a01eb098dc1",
+  "original_native_test_entries_per_arm": 660,
+  "new_model_calls_when_activated": 30,
+  "native_replays_per_answer": 2,
+  "decode": "greedy",
+  "calls_per_prompt": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "activation": "Run only if the prospective general instruction solves at least one of the six taught object-input tasks that 088 missed under the original prompt. Otherwise record a skip at zero GPU cost.",
+  "comparison": "Every eligible list task under the original and general prompts on 088. Alternate the arm order across successive source slots. No field names or task-specific hints are appended.",
+  "outcome": "Paired complete programs with two agreeing native replays, gains and regressions overall and by language. These are training-side controls preselected for a complete 065 answer.",
+  "encoding_sha256": "1d8db8e005cdda7979e1b605667b70443b31a0b8bc0228fbfc950f6fc3ae4ed7",
+  "order_sha256": "4552de5b1e6867ef27c5b542f1a1dbc22174547fc736c7ab81f8f66eced58753",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
