@@ -1,0 +1,91 @@
+{
+  "registration_commit": "dac4f399555eec7ef9c7e79797c082e454127dda",
+  "primary_outcomes": {
+    "complete": 42,
+    "eligible_partial": 7,
+    "incomplete_at_cap": 1,
+    "other_incomplete": 7
+  },
+  "conditional_teacher_outcomes": {
+    "eligible_partial": 6,
+    "incomplete_at_cap": 1
+  },
+  "verified_teacher_pairs": 0,
+  "verified_pairs_by_language": {},
+  "verified_pair_families": 0,
+  "teacher_denominator": 7,
+  "additional_tests_caught_previously_passing_parent_programs": 0,
+  "programs_measured": 57,
+  "new_model_calls": 64,
+  "original_066_format_pairs": {
+    "paired_tasks": 36,
+    "original_pass": 29,
+    "code_only_pass": 33,
+    "gains": 5,
+    "regressions": 1
+  },
+  "registered_source_cases": 957,
+  "separate_training_cases": 1368,
+  "private_pair_archive_sha256": "f59debbf1261d1feaa962ec1a533645a683199c4da59fdaab62b0b12ffd9383f",
+  "actuals": {
+    "parent": {
+      "started_utc": "2026-12-02T10:01:58.554880+00:00",
+      "finished_utc": "2026-12-02T10:29:20.525586+00:00"
+    },
+    "teacher": {
+      "started_utc": "2026-12-02T10:30:57.371005+00:00",
+      "finished_utc": "2026-12-02T10:34:36.906614+00:00"
+    }
+  },
+  "hardware": {
+    "parent": {
+      "samples": 318,
+      "last_collector_samples": 318,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T10:02:40.860157+00:00",
+      "sampled_until_utc": "2026-12-02T10:29:19.089341+00:00",
+      "sample_span_seconds": 1598.229184,
+      "median_gap_seconds": 5.042081,
+      "max_gap_seconds": 5.04911,
+      "sample_means": {
+        "temperature_c": 42.380503144654085,
+        "power_w": 184.34852201257863,
+        "utilization_percent": 31.20125786163522,
+        "memory_used_mib": 53242.53773584906
+      },
+      "peaks": {
+        "temperature_c": 45.0,
+        "power_w": 192.43,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53597.0
+      }
+    },
+    "teacher": {
+      "samples": 36,
+      "last_collector_samples": 36,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T10:31:39.850708+00:00",
+      "sampled_until_utc": "2026-12-02T10:34:36.331119+00:00",
+      "sample_span_seconds": 176.480411,
+      "median_gap_seconds": 5.042755,
+      "max_gap_seconds": 5.048703,
+      "sample_means": {
+        "temperature_c": 41.416666666666664,
+        "power_w": 229.01472222222222,
+        "utilization_percent": 43.47222222222222,
+        "memory_used_mib": 50175.52777777778
+      },
+      "peaks": {
+        "temperature_c": 50.0,
+        "power_w": 271.47,
+        "utilization_percent": 51.0,
+        "memory_used_mib": 53189.0
+      }
+    }
+  },
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
