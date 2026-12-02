@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 088 · 固定更新预算引入入参修复示范 | [108 条原样保留，12 次回放换入真实修复](../experiments/088-interface-demonstration-replay/) |
 | 087 · 从错误程序收集入参修复示范 | [对同一份答卷做最小改动并重新执行](../experiments/087-call-contract-repairs/) |
 | 086 · 一遍与两遍 | [相同训练序列的更新步数对照](../experiments/086-verified-edit-dose/) |
 | 085 · 共同学会多处修正 | [完整程序与经过执行核验的改动](../experiments/085-verified-edit-supervision/) |

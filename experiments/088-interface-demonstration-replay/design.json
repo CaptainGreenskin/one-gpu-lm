@@ -1,0 +1,115 @@
+{
+  "experiment": "088-interface-demonstration-replay",
+  "parent": "065",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "sft_template_sha256": "0d1edbcc31ff047a2c0266a66692ff7df015922abf259f91a6ef97307c66c86e",
+  "anchor_template_sha256": "6c459b14d1ec8e2a2d18180a560ec18bcea379f534af92adfca5e2932fedf9e4",
+  "reused_code_sha256": {
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+    "experiments/071-correction-span-supervision/train.py": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba",
+    "experiments/085-verified-edit-supervision/train.py": "e896189ebe8db9ccc8a79319915d7c08f8976f0048a31c8709e8660b09fba354"
+  },
+  "intake_sha256": "17df70b3ac8dac9fdbaf34fef791691953227748372ced9f6467f733f60a6b6a",
+  "review_sha256": "4fe0a14dec49da76d332c232734e60a57ea88cc27a666e80e0b87c6262792768",
+  "corrections": 15,
+  "unique_used_by_source_role": {
+    "repository_action": 22,
+    "previous_native_success": 9,
+    "localized_fix": 8,
+    "serving_success": 9,
+    "verified_project_reference": 7,
+    "verified_interface_repair": 6
+  },
+  "epochs": 2,
+  "updates": 30,
+  "total_records": 120,
+  "source_commits": [
+    "1911c15699a5c04a77dbb42f82d1c45b32eb2432",
+    "a7aadcb52a6cf35f79846872184d49aee7f995ce",
+    "df5cb446992b35ad4cedb5cfabc8445e15733a27"
+  ],
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "project_notice_revision": {
+    "revision": "a7aadcb52a6cf35f79846872184d49aee7f995ce",
+    "parent": "cde50fb1df53bb19817c6b59e75ca0d9befa5618",
+    "notices": {
+      "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+    }
+  },
+  "selection": "Preserve all control records except the six evenly spaced standalone replay positions per pass. Insert all six admitted 087 demonstrations once per pass in SHA-256 order under 088-interface-replay/v1/<epoch>/<id>. Original losses, reference-correction slots and repository actions use the 085 procedure.",
+  "loss": "Four equally weighted per-record mean cross-entropies per update: full correction, union of correction intervals, an actual successful parent program, and an executed repository action. For 083 use the failed alternatives obtained by omitting each necessary edit; for 084 use the authentic parent error. Each interval includes the first shared following token.",
+  "checkpoint": "The single final checkpoint after the two registered sweeps; no development-based selection.",
+  "development": {
+    "condition": "code_only",
+    "controls_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+    "controls_sha256": "5a0631916ec9351f5460c506ad103192794f5ad04378e1a957d8ed1992c409ec",
+    "request_builder_sha256": "d16772a52bfc52a07a37a7fdbd7d593c1f1fcdec9d3d7aa031a2cffde597b3b3",
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "cohorts": {
+      "initial": 6,
+      "composed": 12,
+      "independent": 9,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "comparison": "Use the 144 base, 065 and 085 control answers on the exact original input IDs, budget and native tests.",
+    "repository_gate": "Use the existing matched six-repository development gate only after both function gates pass.",
+    "controls_panel_sha256": "2c79266926152daa5fd6ee860f8325e1f88dc4123e025a97a7d0afd2646175a0"
+  },
+  "official": "Previously scored final cases remain ineligible as a new independent final. A newly admitted final may open only after development passes; retain the established release criteria.",
+  "optimizer_updates_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "source_087_revision": {
+    "revision": "df5cb446992b35ad4cedb5cfabc8445e15733a27",
+    "parent": "1889083923a594d5fa9a07d1fce12a438882a0de",
+    "notices": {
+      "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+    }
+  },
+  "two_pass_control": {
+    "protocol_sha256": "22ac9b9583d563382a92d98cea7b87acec6334d404e17fed3f1711f5baff679c",
+    "ids_sha256": "e62984bbd620512dbfb81afb80ac14ca9c600278269ad927c9e135bb470b7cbf",
+    "labels_sha256": "dd7cce20c52dc3688a3689ec65fc6bb3f19e3afe22c28d980dae215c9ea80fb7",
+    "integrity_sha256": "eafe1ac5f4185cf2a2c672de18cc60b490f263446baf2cf5bbf8881014657dd5",
+    "intake_sha256": "f9c3e385615801db6982b8d5473cca4e0a69cfc779682576b1009b8b73f3a70b",
+    "result_commit": "fcde261b780dff321ab7a2149bc9e5e406513c62",
+    "training_commit": "5e8ae44a90bf39173cd4f01b174d91f3ce2157fe"
+  },
+  "changed_replay_positions": [
+    7,
+    15,
+    27,
+    35,
+    47,
+    55,
+    67,
+    75,
+    87,
+    95,
+    107,
+    115
+  ],
+  "demonstrations": 6,
+  "training_pair_admission_sha256": "1a6e13bd3a2c9bb6f12ba3aa0052f8678d35e494c1296db428bf931202cbfe0a",
+  "outcome": "Test the only final 30-update adapter on the 48 registered development prompts against witnessed base, 065 and 085 responses. The 086 duration comparison remains a separate public reference."
+}
