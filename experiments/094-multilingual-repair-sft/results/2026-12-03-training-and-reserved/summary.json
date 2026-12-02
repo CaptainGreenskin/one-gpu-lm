@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "repair": {
+      "tasks": 10,
+      "parent_full": 0,
+      "candidate_full": 2,
+      "gains": 2,
+      "regressions": 0
+    },
+    "retention": {
+      "tasks": 7,
+      "parent_full": 7,
+      "candidate_full": 5,
+      "gains": 0,
+      "regressions": 2
+    },
+    "reserved": {
+      "tasks": 3,
+      "parent_full": 3,
+      "candidate_full": 2,
+      "gains": 0,
+      "regressions": 1
+    }
+  },
+  "new_model_calls": 20,
+  "new_native_replays": 40,
+  "restored_parent_calls": 20,
+  "parent_private_answer_sha256": "e5dfcf2051c7d88973d78bd9c11f3074801eb49694134650efda785a98f4b34e",
+  "candidate_private_answer_sha256": "0d38e957b9404154ab2a40fa48f3b149e6c0fe051d0955d16acc86a52e36fa77",
+  "hardware": {
+    "samples": 112,
+    "last_collector_samples": 112,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T21:10:21.116862+00:00",
+    "sampled_until_utc": "2026-12-02T21:19:40.723001+00:00",
+    "sample_span_seconds": 559.606139,
+    "median_gap_seconds": 5.041633,
+    "max_gap_seconds": 5.048354,
+    "sample_means": {
+      "temperature_c": 39.36607142857143,
+      "power_w": 177.48625,
+      "utilization_percent": 30.482142857142858,
+      "memory_used_mib": 52609.22321428572
+    },
+    "peaks": {
+      "temperature_c": 43.0,
+      "power_w": 191.41,
+      "utilization_percent": 33.0,
+      "memory_used_mib": 53601.0
+    }
+  },
+  "started_utc": "2026-12-02T21:09:39.818378+00:00",
+  "finished_utc": "2026-12-02T21:19:41.860953+00:00",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
