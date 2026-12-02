@@ -59,4 +59,16 @@ if __name__ == '__main__':
         assert groups == result['groups'] and result['model_calls'] == design['requests']['065']
         assert result['native_replays_of_generated_programs'] == 2 * result['model_calls']
         assert result['optimizer_updates'] == result['official_final_accesses'] == 0
+    for path in ROOT.glob('results/*/multilingual-intake.json'):
+        summary = json.loads(path.read_text())
+        with (path.parent / 'multilingual-intake.csv').open(newline='') as stream:
+            rows = list(csv.DictReader(stream))
+        assert len({(r['source'], r['slot']) for r in rows}) == len(rows) == summary['distinct_prompts']
+        assert {k: sum(r['language'] == k for r in rows) for k in summary['languages']} == summary['languages']
+        assert sum(int(r['native_checks']) for r in rows) == summary['native_checks']
+        assert sum(int(r['additional_checks']) for r in rows) == summary['additional_checks']
+        assert all(0 < int(r['positive_tokens']) < 512 and 0 < int(r['negative_tokens']) < 512 for r in rows)
+        assert all(10 * abs(int(r['positive_tokens']) - int(r['negative_tokens'])) <= int(r['negative_tokens']) for r in rows)
+        assert summary['cpp_failures_reviewed'] == 2 and summary['cpp_error_families'] == 1
+        assert summary['optimizer_updates'] == summary['official_final_accesses'] == summary['new_model_calls'] == 0
     print('Verified the registered training-source budget and available measured yields.')

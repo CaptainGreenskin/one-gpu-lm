@@ -9,3 +9,5 @@
 ![实际回答与编辑后的长度](lengths.png)
 
 [匿名编辑结果](repair-pairs.csv) · [按语言的新模块准入](training-reserve.csv) · [证据统计](summary.json)
+
+[八份长度接近的多语言纠错对与复核结果](multilingual-intake.md)
