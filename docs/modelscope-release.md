@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+095 用父模型实际写对的答卷自蒸馏。在相同预算下，原有题通过 13/27，另留题通过 6/9，迁移题通过 7/12，未通过函数开发门槛。七道保持题中，094 通过 5 道，095 通过 6 道。 [开发对照与曲线](../experiments/095-parent-answer-retention/results/2026-12-03-function-development/) · [保持与修复复测](../experiments/095-parent-answer-retention/results/2026-12-03-retention-and-reserved/)
+
 **094 开发结果。** 091 续训 10 步后，原有题、另留题和迁移题分别通过 16/27、5/9、7/12，未通过函数开发门槛。 [开发结果](../experiments/094-multilingual-repair-sft/results/2026-12-03-function-development/) · [训练题和预留题型复测](../experiments/094-multilingual-repair-sft/results/2026-12-03-training-and-reserved/)
 
 **093 训练数据。** 091 在 15 道可训练的新题上通过 7 道。获得 8 个新题型的已核验错答。三种语言各留出一道，基线通过 3/3。 [逐题结果、分母和曲线](../experiments/093-diverse-function-collection/results/2026-12-03-multilingual-collection/)

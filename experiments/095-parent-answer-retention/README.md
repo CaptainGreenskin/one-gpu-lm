@@ -11,3 +11,5 @@
 [实际训练损失与恢复证据](results/2026-12-03-training/)。
 
 [逐题开发对照和曲线](results/2026-12-03-function-development/)。
+
+[独立生成的训练题、保持题与预留题复测](results/2026-12-03-retention-and-reserved/)

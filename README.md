@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+095 用父模型实际写对的答卷自蒸馏。在相同预算下，原有题通过 13/27，另留题通过 6/9，迁移题通过 7/12，未通过函数开发门槛。七道保持题中，094 通过 5 道，095 通过 6 道。 [开发对照与曲线](experiments/095-parent-answer-retention/results/2026-12-03-function-development/) · [保持与修复复测](experiments/095-parent-answer-retention/results/2026-12-03-retention-and-reserved/)
+
 094 用三种语言的 10 道训练错题继续微调 091。相同推理预算下，原有题通过 16/27，另留题通过 5/9，迁移题通过 7/12，未通过本轮函数开发门槛。 [六个候选的同题对照](experiments/094-multilingual-repair-sft/results/2026-12-03-function-development/checkpoint-history.md) · [开发曲线与逐题结果](experiments/094-multilingual-repair-sft/results/2026-12-03-function-development/)
 
 092 在 CPU 上等权合成 085 与 088，原有、另留和迁移开发题分别通过 18/27、6/9、6/12。合成候选未达到预先登记的函数开发门槛（原有至少 17 道、另留至少 7 道）。 [逐题配对与两份原权重的得失](experiments/092-sibling-adapter-midpoint/results/2026-12-03-function-development/parent-agreement.md)
