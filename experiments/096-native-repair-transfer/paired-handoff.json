@@ -1,0 +1,123 @@
+{
+  "cohorts": {
+    "paired": {
+      "phase": "paired",
+      "model": "091",
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "comparison_protocol_sha256": {
+        "091": "ecc5ad6b020b9b853a17269517ffcc11a9b250fb04ceefc8ea967579491881a5"
+      },
+      "adapter_files_sha256": {
+        "091": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "8e79988c8d7c2ba6fe4dbdd4ce585459fd3393a0c7ab1eca4a4e7c5325266877"
+        }
+      },
+      "inputs_sha256": "fa5e59a48a186bacf5361ebb63a6cbcf44de5c754cc3dd5ad4213001f6e36671",
+      "fixtures_sha256": "dfb613063b66fdd4c5cf5d7a29666776145649e2b65712ab8e6ad11986e922d6",
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a",
+        "error_study_079.py": "5f42999f5d5993967825e5855896f8847715056344de7725ea481a3fd8b9d3fc",
+        "diagnose_doctest_outcomes.py": "d1318928356d191da980e783f3f9a7fe4e626604a8f135b7186e29c60a039653",
+        "fit_study.py": "8f293257615342901b5af3d651fa70d8a17e71326fa2e47b68a6660855106771",
+        "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+        "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+        "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90"
+      },
+      "requests": {
+        "091": 10
+      },
+      "modules": [
+        "m02",
+        "m02",
+        "m04",
+        "m04",
+        "m06",
+        "m06",
+        "m08",
+        "m08",
+        "m14",
+        "m14"
+      ],
+      "rules_sha256": "d7b5ffba51ba3243360ceb589ea696560b1d38b5e78e0c932debb9c3cb84770b",
+      "official_final_accesses": 0,
+      "assignments": [
+        {
+          "module": "m02",
+          "arm": "review",
+          "original_response_sha256": "a68d26e801114e49297b8b5dfadd197f22bba4347fbe543a0e06396e39270f2f",
+          "original_code_sha256": "15cdf2c78f02ec218eb63e167d10afcbf7021999f9b230f7ab30a9c3bfe50615",
+          "diagnostic_sha256": null
+        },
+        {
+          "module": "m02",
+          "arm": "feedback",
+          "original_response_sha256": "a68d26e801114e49297b8b5dfadd197f22bba4347fbe543a0e06396e39270f2f",
+          "original_code_sha256": "15cdf2c78f02ec218eb63e167d10afcbf7021999f9b230f7ab30a9c3bfe50615",
+          "diagnostic_sha256": "1e5fbb06cee3dbd629b45e55cda4095cb07f73700860e3e48ffdbfbbe17901c9"
+        },
+        {
+          "module": "m04",
+          "arm": "review",
+          "original_response_sha256": "717ba214f114aa04d295e32c05384c33f910d413b00838bcf6b706fc3f97e9f0",
+          "original_code_sha256": "5e22a86963a2aaa5dab6364c3cd61fd9e3223d4bb38954e00bb85cafac4ceda3",
+          "diagnostic_sha256": null
+        },
+        {
+          "module": "m04",
+          "arm": "feedback",
+          "original_response_sha256": "717ba214f114aa04d295e32c05384c33f910d413b00838bcf6b706fc3f97e9f0",
+          "original_code_sha256": "5e22a86963a2aaa5dab6364c3cd61fd9e3223d4bb38954e00bb85cafac4ceda3",
+          "diagnostic_sha256": "4e922e91eb04a3a4c7804770286e6ef42799e886eb092ab99729ba7cb7cf6450"
+        },
+        {
+          "module": "m06",
+          "arm": "review",
+          "original_response_sha256": "1c61bffd0d35eb1aff0c648d33e53a633983f185bbda17dd363d66f240770505",
+          "original_code_sha256": "bd277152fc905bc82bad064021ec90da0b3ff71e1e0093a1ce2b8c3005b3e74e",
+          "diagnostic_sha256": null
+        },
+        {
+          "module": "m06",
+          "arm": "feedback",
+          "original_response_sha256": "1c61bffd0d35eb1aff0c648d33e53a633983f185bbda17dd363d66f240770505",
+          "original_code_sha256": "bd277152fc905bc82bad064021ec90da0b3ff71e1e0093a1ce2b8c3005b3e74e",
+          "diagnostic_sha256": "a9551cc01c3ec0434ce466e91290bb1ade09327e0d0dd8805ff754661f20bd63"
+        },
+        {
+          "module": "m08",
+          "arm": "feedback",
+          "original_response_sha256": "53017081f4db27d856d78dbf7513a39ad18e7472002997f1c641e8843b651d9d",
+          "original_code_sha256": "50a812c604e0fb5e579f9dac0e33cd4a1f30fbd5c135abafa5b4b01e50b1edf1",
+          "diagnostic_sha256": "e736ffab47284f04582810653ce0c3cb9e789bdefe1efd860b78681b353b8f5a"
+        },
+        {
+          "module": "m08",
+          "arm": "review",
+          "original_response_sha256": "53017081f4db27d856d78dbf7513a39ad18e7472002997f1c641e8843b651d9d",
+          "original_code_sha256": "50a812c604e0fb5e579f9dac0e33cd4a1f30fbd5c135abafa5b4b01e50b1edf1",
+          "diagnostic_sha256": null
+        },
+        {
+          "module": "m14",
+          "arm": "feedback",
+          "original_response_sha256": "37121a43fa9d431ced92b027901e5c7b5c69e19acfcb12576e611e1a9813fdd5",
+          "original_code_sha256": "b038de6b67664162f1a06549c6f898e59431c8dd37b66ce52515374ff53c11ea",
+          "diagnostic_sha256": "69609ea65703c4927a573b6e68928b606d5194fd720d797a8df0d6641f5c02a3"
+        },
+        {
+          "module": "m14",
+          "arm": "review",
+          "original_response_sha256": "37121a43fa9d431ced92b027901e5c7b5c69e19acfcb12576e611e1a9813fdd5",
+          "original_code_sha256": "b038de6b67664162f1a06549c6f898e59431c8dd37b66ce52515374ff53c11ea",
+          "diagnostic_sha256": null
+        }
+      ],
+      "baseline_answers_sha256": "5dfbc8516e1db1b42760df07452202e809cbe1c99d542cbdbeb227f2cea50d78"
+    }
+  }
+}
