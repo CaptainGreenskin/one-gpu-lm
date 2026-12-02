@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 083 · 两种正确程序的对照 | [同一批错答上的局部修正与上游参考实现](../experiments/083-matched-native-corrections/) |
 | 082 · 多语言训练错答 | [17 个新增原生模块的固定预算采集](../experiments/082-multilingual-native-errors/) |
 | 081 · 异常消息与训练题面 | [固定 065 和原生测试的同题对照](../experiments/081-quoted-training-contracts/) |
 | 080 · 修正错答时保留已有行为 | [真实偏好对与保留旧行为的对照](../experiments/080-native-preference-retention/) |

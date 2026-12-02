@@ -1,0 +1,87 @@
+{
+  "experiment": "083-matched-native-corrections",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent": "065",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "source_result_commit": "debf15cb5a3e8441b46cfc3fbf0dba92fbaaf758",
+  "optimizer_template_protocol_sha256": "6c459b14d1ec8e2a2d18180a560ec18bcea379f534af92adfca5e2932fedf9e4",
+  "optimizer_source_sha256": {
+    "experiments/080-native-preference-retention/train.py": "1edde3c6de090b58318390e7fceb94da306e20b3bf34fb4c729193707e806535",
+    "experiments/080-native-preference-retention/data.py": "f15ff7e81f41b5461004529f1fb0d29fe2ba14b0170047cf147395c14e0f5a64",
+    "experiments/080-native-preference-retention/objective.py": "2234c23d75edef9094a2a5f1372f773cf8b81d53a97ec12e96c3a97d3a2e0334",
+    "experiments/080-native-preference-retention/check_objective.py": "d70fd421d42a0abac8cf36d566490cc2144c5a4d665a69e5ce4e8712ca98465c",
+    "experiments/080-native-preference-retention/paired.py": "821d4d4f1eba09ebbaba4921841bcf110b5e8186ef88812208783656c5e20154",
+    "one_gpu_lm/training/decision_preference.py": "dbf373d1b187d0a9bfcdb4eba2ea981eccb4bf1742a2702f662c56e14a058141"
+  },
+  "arms": [
+    "local",
+    "reference"
+  ],
+  "primary": "local",
+  "recipe": {
+    "epochs": 1,
+    "pairs_per_update": 2,
+    "anchor_positions": 16,
+    "top_k": 32,
+    "kl_weight": 12.0,
+    "learning_rate": 4e-06,
+    "beta": 0.1,
+    "max_grad_norm": 1.0,
+    "seed": 101,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0
+  },
+  "counts": {
+    "correction": 8,
+    "program": 57,
+    "repository": 22
+  },
+  "intake_sha256": {
+    "local": "56655fccef1fc4fcf4d8cc89d196558501fa2b024c887ee299dd99ef5b9e9ce8",
+    "reference": "7f284836306fc9426d1417d93baa68ba3702a5dcf5fb0bfbc1cfa3251a0664a7"
+  },
+  "pair_identity_sha256": "affeeedbf497c94d8c113b49cbc5a9e532f37c7e841ad5cf7beca4a9141351a1",
+  "anchors_sha256": "2ce681e8e2130186ed55768f51331761361338294a30b3a7ddd57c913ace0784",
+  "source_licenses": "The three existing pinned MIT algorithm repositories and the unchanged, previously verified repository-action pool.",
+  "comparison": "All eight actual negative responses, prefixes, wrappers, 79 anchors, 065 weights, optimizer, schedule and update count are matched. Only the positive program differs: localized verified edit or independently passing upstream reference. Different positive program lengths and contents are both part of the intervention; measure actual token costs.",
+  "split_overlap": {
+    "distinct_training_prompts": 65,
+    "development_tasks": 48,
+    "normalized_prompt_matches": 0,
+    "same_language_reference_matches": 0,
+    "development_fixtures_sha256": "4ca6eedcacdf375e12fac6148027056605bfc7ff7517981b4a253fc86096e622",
+    "scope": "Literal overlap on the 65 function training prompts, both accepted answer forms, and the 48 development references."
+  },
+  "development": {
+    "condition": "code_only",
+    "controls_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+    "controls_sha256": "5a0631916ec9351f5460c506ad103192794f5ad04378e1a957d8ed1992c409ec",
+    "request_builder_sha256": "d16772a52bfc52a07a37a7fdbd7d593c1f1fcdec9d3d7aa031a2cffde597b3b3",
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "cohorts": {
+      "initial": 6,
+      "composed": 12,
+      "independent": 9,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "comparison": "Each frozen arm gets one greedy answer for each of 48 identical development requests. Compare against immutable base and 065 controls and each other. Only the preregistered local arm can advance, independently of the reference arm outcome. Report full-task gains, losses and individual case coverage.",
+    "repository_gate": "Use the existing matched six-repository development gate only after both function gates pass.",
+    "controls_panel_sha256": "2c79266926152daa5fd6ee860f8325e1f88dc4123e025a97a7d0afd2646175a0"
+  },
+  "official": "Previously scored final cases remain ineligible as a new independent final. A newly admitted final may open only after development passes; retain the established release criteria.",
+  "optimizer_updates_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
