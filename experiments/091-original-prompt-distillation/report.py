@@ -118,6 +118,26 @@ def validate():
         assert summary['source_code_edits']==sum(r['changed']=='True' for r in records)
         assert 0<=summary['distinct_targets_after_prior_bank_and_development_check']<=summary['new_verified_pairs']-summary['development_overlap_exclusions']
         assert summary['model_generations']==summary['optimizer_updates']==summary['official_final_accesses']==0
+        coverage = path.parent/'two-bank-inputs.csv'
+        if coverage.is_file():
+            members = rows(coverage)
+            earlier, = (ROOT.parent/'087-call-contract-repairs').glob('results/*/outcomes.csv')
+            expected = {(name,r['slot']) for name,bank in [('087',rows(earlier)),('091',records)]
+                        for r in bank if r['new_verified_pair']=='True'}
+            assert len(members)==len(expected) and {(m['bank'],m['slot']) for m in members}==expected
+            for slot in {m['slot'] for m in members}:
+                assert len({(m['family_group'],m['language']) for m in members if m['slot']==slot})==1
+            prior={m['slot'] for m in members if m['bank']=='087'}
+            current=[m for m in members if m['bank']=='091']
+            tallies=read(path.parent/'two-bank-coverage.json')
+            assert tallies['087_demonstrations']==len(prior) and tallies['091_admitted_programs']==len(current)
+            assert tallies['all_distinct_inputs']==len({m['slot'] for m in members})
+            assert tallies['all_distinct_families']==len({m['family_group'] for m in members})
+            assert tallies['091_additional_inputs_vs_087']==len({m['slot'] for m in current}-prior)
+            assert tallies['091_additional_families_vs_087']==len({m['family_group'] for m in current}-
+                {m['family_group'] for m in members if m['bank']=='087'})
+            assert tallies['091_inputs_outside_prior_training']==sum(m['used_in_085_088_or_091']=='False' for m in current)
+            assert tallies['091_languages']==dict(Counter(m['language'] for m in current))
 
 
 if __name__=='__main__':
