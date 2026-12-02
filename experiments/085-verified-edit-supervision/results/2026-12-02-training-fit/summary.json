@@ -1,0 +1,71 @@
+{
+  "085_passed": {
+    "local_edits": 2,
+    "serving_errors": 0
+  },
+  "cohorts": {
+    "local_edits": 8,
+    "serving_errors": 7
+  },
+  "065_passed": {
+    "local_edits": 0,
+    "serving_errors": 0
+  },
+  "groups_preselected_from_real_errors": true,
+  "new_model_calls": 15,
+  "native_replays": 30,
+  "hardware": {
+    "local_edits": {
+      "samples": 63,
+      "last_collector_samples": 63,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T12:38:31.649120+00:00",
+      "sampled_until_utc": "2026-12-02T12:43:44.261028+00:00",
+      "sample_span_seconds": 312.611908,
+      "median_gap_seconds": 5.042218999999999,
+      "max_gap_seconds": 5.04874,
+      "sample_means": {
+        "temperature_c": 38.25396825396825,
+        "power_w": 173.6653968253968,
+        "utilization_percent": 30.38095238095238,
+        "memory_used_mib": 51818.28571428572
+      },
+      "peaks": {
+        "temperature_c": 44.0,
+        "power_w": 192.06,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53577.0
+      }
+    },
+    "serving_errors": {
+      "samples": 43,
+      "last_collector_samples": 43,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T12:44:52.155627+00:00",
+      "sampled_until_utc": "2026-12-02T12:48:23.895958+00:00",
+      "sample_span_seconds": 211.740331,
+      "median_gap_seconds": 5.041774,
+      "max_gap_seconds": 5.053179,
+      "sample_means": {
+        "temperature_c": 38.95348837209303,
+        "power_w": 166.25488372093022,
+        "utilization_percent": 28.697674418604652,
+        "memory_used_mib": 51007.86046511628
+      },
+      "peaks": {
+        "temperature_c": 44.0,
+        "power_w": 191.89,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53577.0
+      }
+    }
+  },
+  "private_archive_sha256": {
+    "local_edits": "d37e49e1aebf80c92b5b324764acb5f70477b1cfcd11a198146a9320f15d0f99",
+    "serving_errors": "df2588e0081cbe7c1aa97bc905697fc29d9d661a3a0b1b42dcef1432cff547fc"
+  },
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}

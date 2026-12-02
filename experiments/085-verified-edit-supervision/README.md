@@ -9,3 +9,5 @@
 [实际训练损失与恢复证据](results/2026-12-02-training/)。
 
 [逐题开发对照和曲线](results/2026-12-02-function-development/)。
+
+[15 道训练错题的重新作答结果](results/2026-12-02-training-fit/)。
