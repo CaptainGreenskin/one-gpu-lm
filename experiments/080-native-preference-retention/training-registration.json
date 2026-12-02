@@ -1,0 +1,26 @@
+{
+  "design_sha256": "b328df2814460ac20001d86f87c5db3c04ee47b6ce28ea3fe3ddaff4bbeb393a",
+  "protocol_sha256": "6c459b14d1ec8e2a2d18180a560ec18bcea379f534af92adfca5e2932fedf9e4",
+  "ids_sha256": "e5ead60211f6f0bd01e78924334ddb9e67d493de6d68ec824a10b50ceff66f52",
+  "labels_sha256": "fe7940a5d8ed2a692615af8e42a583511ec0aadb10ac5a8e9c5445dece72da8b",
+  "training_records": 105,
+  "registered_updates": 13,
+  "input_tokens": 95532,
+  "supervised_tokens": 13851,
+  "counts": {
+    "program": 57,
+    "correction": 26,
+    "repository": 22
+  },
+  "rules_sha256": "409a447e30aa0cb7f2fceb4c34ed7d573459c7915aff8823902cb1e035808a5e",
+  "source_sha256": {
+    "experiments/080-native-preference-retention/objective.py": "2234c23d75edef9094a2a5f1372f773cf8b81d53a97ec12e96c3a97d3a2e0334",
+    "experiments/080-native-preference-retention/check_objective.py": "d70fd421d42a0abac8cf36d566490cc2144c5a4d665a69e5ce4e8712ca98465c",
+    "experiments/080-native-preference-retention/data.py": "f15ff7e81f41b5461004529f1fb0d29fe2ba14b0170047cf147395c14e0f5a64",
+    "experiments/080-native-preference-retention/train.py": "1edde3c6de090b58318390e7fceb94da306e20b3bf34fb4c729193707e806535"
+  },
+  "tokens_unit": "Input tokens total the sequences used at each training occurrence. Supervised positions count both DPO suffixes or sampled KL positions. Recomputed forwards are not counted.",
+  "prior_optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}

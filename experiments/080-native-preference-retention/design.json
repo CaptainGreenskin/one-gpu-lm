@@ -1,0 +1,33 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "replay_protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "experiment": "080-native-preference-retention",
+  "source_commit": "af4e94e10fc386a289c7335d16440e3bb2ad54ed",
+  "source_summary_sha256": "60101186e32a60dfb0a77e4f7d7c1183aa4ff4269ba820389d14cc321e137926",
+  "rules_sha256": "409a447e30aa0cb7f2fceb4c34ed7d573459c7915aff8823902cb1e035808a5e",
+  "intake_sha256": "52d19f0f89af9e020e5e3bfc3f8f62d1f5b2825da2e07d862e3d9759e0cfc2e7",
+  "rights_sha256": "dd35e7c2a5a8ae852b8525df1f5206b3e76b41d2ad16850f35dc65191b44b4a4",
+  "counts": {
+    "program": 57,
+    "correction": 26,
+    "repository": 22
+  },
+  "unique_rows": 105,
+  "notice_archive_sha256": "c5ba88b6635a82d558d5d4a112e14e9021ee5cbc7054bd58a2c3d87bd9d440fc",
+  "reference_kl_cpu_check": {
+    "cpu_math_check": true,
+    "finite_gradient": true,
+    "reference_kl": 0.0,
+    "perturbed_kl": 0.01140836626291275
+  },
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
