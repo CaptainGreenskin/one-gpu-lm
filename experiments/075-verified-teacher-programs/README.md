@@ -11,3 +11,5 @@
 发布结果后，在仓库根目录运行 `python experiments/075-verified-teacher-programs/report.py` 可以核对配对、预算和通过数。
 
 [教师生成实测、耗时与配对曲线](results/2026-12-02-native-teacher/)。
+
+[生成一份正确程序的耗时、板卡功耗与显存](results/2026-12-02-teacher-hardware/)。

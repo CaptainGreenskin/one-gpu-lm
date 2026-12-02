@@ -1,0 +1,58 @@
+{
+  "teacher_result_commit": "8c294375e8a898761db715f305a70a3e573c46fa",
+  "teacher_scores_sha256": "d2476ed2f633401cf2bf0f35bc38e9232bbde482c9e11025c70e3eaca32f8332",
+  "worker_start_utc": "2026-12-02T00:19:00.325918+00:00",
+  "worker_end_utc": "2026-12-02T01:23:09.812218+00:00",
+  "sampling": {
+    "samples": 756,
+    "last_collector_samples": 756,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T00:19:42.063492+00:00",
+    "sampled_until_utc": "2026-12-02T01:23:09.812047+00:00",
+    "sample_span_seconds": 3807.748555,
+    "median_gap_seconds": 5.043482,
+    "max_gap_seconds": 5.050245,
+    "sample_means": {
+      "temperature_c": 53.017195767195766,
+      "power_w": 269.80526455026455,
+      "utilization_percent": 49.120370370370374,
+      "memory_used_mib": 53485.12830687831
+    },
+    "peaks": {
+      "temperature_c": 56.0,
+      "power_w": 347.22,
+      "utilization_percent": 52.0,
+      "memory_used_mib": 53955.0
+    }
+  },
+  "energy": {
+    "gpu_worker_seconds": 3849.4863,
+    "covered_seconds": 3807.7485550000038,
+    "largest_included_gap_seconds": 12.5,
+    "coverage_of_worker_time": 0.9891575805841948,
+    "sampled_gpu_board_kwh": 0.28558765653173346
+  },
+  "modes": {
+    "direct": {
+      "requests": 29,
+      "verified_tasks": 11,
+      "output_tokens": 8184,
+      "generating_seconds": 679.0137915000087,
+      "generation_minutes_per_verified_program": 1.0288087750000132,
+      "output_tokens_per_generation_second": 12.052774336027452
+    },
+    "low": {
+      "requests": 29,
+      "verified_tasks": 13,
+      "output_tokens": 37934,
+      "generating_seconds": 3100.6181809300906,
+      "generation_minutes_per_verified_program": 3.9751515140129365,
+      "output_tokens_per_generation_second": 12.234334505714909
+    }
+  },
+  "unique_verified_tasks": 15,
+  "generation_seconds_across_modes": 3779.6319724300993,
+  "final_test_accesses": 0,
+  "optimizer_updates": 0
+}
