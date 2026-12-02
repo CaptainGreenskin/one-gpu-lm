@@ -1,0 +1,9 @@
+suite,slot,model,output_tokens,cases,passed_cases,case_outcomes
+composed,2,085,512,5,0,runtime_error runtime_error runtime_error runtime_error runtime_error
+composed,2,088,437,5,5,ok ok ok ok ok
+composed,4,085,242,5,1,runtime_error runtime_error runtime_error runtime_error ok
+composed,4,088,255,5,5,ok ok ok ok ok
+fresh,2,085,212,4,4,ok ok ok ok
+fresh,2,088,444,4,2,ok wrong_answer wrong_answer ok
+fresh,4,085,272,5,5,ok ok ok ok ok
+fresh,4,088,281,5,4,ok ok ok ok wrong_answer

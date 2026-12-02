@@ -1,0 +1,248 @@
+{
+  "registration_commit": "f04872407cb2c673de5cea3555c4cdd05bf097e6",
+  "registration_sha256": "4476393fd58f755cf5bdfdb81dbafa682c6651e5384ce3425c46da3a17be33a0",
+  "groups": {
+    "taught": {
+      "tasks": 6,
+      "models": {
+        "065": {
+          "passed": 0,
+          "original_cases_passed": 4,
+          "additional_cases_passed": 8,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "085": {
+          "passed": 0,
+          "original_cases_passed": 4,
+          "additional_cases_passed": 8,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "088": {
+          "passed": 0,
+          "original_cases_passed": 4,
+          "additional_cases_passed": 8,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        }
+      },
+      "paired": {
+        "088_vs_065": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 0,
+          "both_fail": 6
+        },
+        "088_vs_085": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 0,
+          "both_fail": 6
+        }
+      }
+    },
+    "prior_success": {
+      "tasks": 5,
+      "models": {
+        "065": {
+          "passed": 5,
+          "original_cases_passed": 50,
+          "additional_cases_passed": 120,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "085": {
+          "passed": 4,
+          "original_cases_passed": 40,
+          "additional_cases_passed": 103,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "088": {
+          "passed": 5,
+          "original_cases_passed": 50,
+          "additional_cases_passed": 120,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        }
+      },
+      "paired": {
+        "088_vs_065": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 5,
+          "both_fail": 0
+        },
+        "088_vs_085": {
+          "gains": 1,
+          "regressions": 0,
+          "both_pass": 4,
+          "both_fail": 0
+        }
+      }
+    },
+    "remaining_error": {
+      "tasks": 3,
+      "models": {
+        "065": {
+          "passed": 0,
+          "original_cases_passed": 3,
+          "additional_cases_passed": 4,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "085": {
+          "passed": 0,
+          "original_cases_passed": 4,
+          "additional_cases_passed": 5,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "088": {
+          "passed": 0,
+          "original_cases_passed": 4,
+          "additional_cases_passed": 5,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        }
+      },
+      "paired": {
+        "088_vs_065": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 0,
+          "both_fail": 3
+        },
+        "088_vs_085": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 0,
+          "both_fail": 3
+        }
+      }
+    },
+    "all": {
+      "tasks": 14,
+      "models": {
+        "065": {
+          "passed": 5,
+          "original_cases_passed": 57,
+          "additional_cases_passed": 132,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "085": {
+          "passed": 4,
+          "original_cases_passed": 48,
+          "additional_cases_passed": 116,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        },
+        "088": {
+          "passed": 5,
+          "original_cases_passed": 58,
+          "additional_cases_passed": 133,
+          "taught_code_exact": 0,
+          "taught_tokens_exact": 0,
+          "at_output_limit": 0
+        }
+      },
+      "paired": {
+        "088_vs_065": {
+          "gains": 0,
+          "regressions": 0,
+          "both_pass": 5,
+          "both_fail": 9
+        },
+        "088_vs_085": {
+          "gains": 1,
+          "regressions": 0,
+          "both_pass": 4,
+          "both_fail": 9
+        }
+      }
+    }
+  },
+  "new_model_calls": 26,
+  "restored_answers": 16,
+  "total_programs": 42,
+  "new_native_replays": 52,
+  "restored_native_replays": 32,
+  "case_entries_per_model": 476,
+  "original_cases_per_model": 140,
+  "additional_cases_per_model": 336,
+  "new_private_answer_archive_sha256": {
+    "085": "cacdb06196d938486ca4da632e3d76d417827e59e229224f1321fce7549e82d2",
+    "088": "7b53c3ea72be6578846a79a1a5f3c5a3d72de122fefdb374aef524bf72e8cfec"
+  },
+  "hardware": {
+    "085": {
+      "samples": 59,
+      "last_collector_samples": 59,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T15:04:08.714991+00:00",
+      "sampled_until_utc": "2026-12-02T15:09:01.155313+00:00",
+      "sample_span_seconds": 292.440322,
+      "median_gap_seconds": 5.042324000000001,
+      "max_gap_seconds": 5.050425,
+      "sample_means": {
+        "temperature_c": 37.983050847457626,
+        "power_w": 170.57830508474575,
+        "utilization_percent": 30.016949152542374,
+        "memory_used_mib": 51707.5593220339
+      },
+      "peaks": {
+        "temperature_c": 43.0,
+        "power_w": 189.38,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53577.0
+      },
+      "started_utc": "2026-12-02T15:03:26.947392+00:00",
+      "finished_utc": "2026-12-02T15:09:01.897846+00:00",
+      "gpu_worker_seconds": 334.950454
+    },
+    "088": {
+      "samples": 76,
+      "last_collector_samples": 76,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T15:10:06.870100+00:00",
+      "sampled_until_utc": "2026-12-02T15:16:25.014482+00:00",
+      "sample_span_seconds": 378.144382,
+      "median_gap_seconds": 5.042266,
+      "max_gap_seconds": 5.050814,
+      "sample_means": {
+        "temperature_c": 39.69736842105263,
+        "power_w": 173.2253947368421,
+        "utilization_percent": 29.473684210526315,
+        "memory_used_mib": 52123.32894736842
+      },
+      "peaks": {
+        "temperature_c": 43.0,
+        "power_w": 192.79,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53577.0
+      },
+      "started_utc": "2026-12-02T15:09:25.754716+00:00",
+      "finished_utc": "2026-12-02T15:16:26.214862+00:00",
+      "gpu_worker_seconds": 420.460146
+    }
+  },
+  "total_gpu_worker_seconds": 755.4105999999999,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}

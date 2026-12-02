@@ -3,6 +3,7 @@ import csv
 from hashlib import sha256
 import json
 from pathlib import Path
+import runpy
 
 
 ROOT = Path(__file__).resolve().parent
@@ -49,6 +50,21 @@ def validate():
         assert passed == scores["passed"]
         assert scores["function_gate_passed"] == (passed["existing"]["088"] >= 17 and passed["fresh"]["088"] >= 7)
         assert scores["new_native_replays"] == 96 and scores["official_final_accesses"] == 0
+        review = path.parent/"changed-programs.csv"
+        if review.is_file():
+            arms = {(r["suite"],r["slot"],r["model"]):r for r in paired}
+            changed = {(s,i) for s,i,m in arms if m=="088" and arms[s,i,"085"]["passed"] != arms[s,i,m]["passed"]}
+            cases = rows(review)
+            assert {(r["suite"],r["slot"],r["model"]) for r in cases} == {(s,i,m) for s,i in changed for m in ("085","088")}
+            assert len(changed)==4 and len(cases)==8 and sum(int(r["cases"]) for r in cases)*2==76
+            for r in cases:
+                original = arms[r["suite"],r["slot"],r["model"]]
+                reasons = r["case_outcomes"].split()
+                assert len(reasons) == int(original["cases"]) == int(r["cases"])
+                assert reasons.count("ok") == int(original["passed_cases"]) == int(r["passed_cases"])
+                assert r["output_tokens"] == original["output_tokens"]
+    if any(ROOT.glob("results/*/training-programs.csv")):
+        runpy.run_path(str(ROOT/"fit_scores.py"))["validate"]()
 
 
 if __name__ == "__main__":

@@ -13,3 +13,5 @@
 [逐题开发对照和曲线](results/2026-12-02-function-development/)。
 
 [两遍训练的逐题得失与成本对照](results/2026-12-02-function-development/replay-comparison.md)。
+
+[六道已教过的修复题与八道对照训练题的重新作答结果](results/2026-12-02-training-fit/)。
