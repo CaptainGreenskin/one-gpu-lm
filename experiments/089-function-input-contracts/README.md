@@ -15,3 +15,5 @@
 [同一条统一说明在数组输入上的独立对照](results/2026-12-03-list-controls/)。
 
 同一句提示在 15 道数组输入题上使通过数从 14 降到 8。其中 5 份 Python 答案反复猜字段，耗尽 512 个 token，未生成完整程序。 [六道退步的逐题检查](results/2026-12-03-list-controls/loss-mechanisms.md)
+
+[数组退步样本的分词核对与完整反例数](results/2026-12-03-list-controls/retention-labels.md)。

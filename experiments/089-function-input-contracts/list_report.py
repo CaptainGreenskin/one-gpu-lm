@@ -36,6 +36,23 @@ def validate():
         result=json.loads((path.parent/"summary.json").read_bytes())
         assert result["groups"]==summarize(path) and result["new_model_calls"]==30 and result["new_native_replays"]==60
         assert result["optimizer_updates"]==result["official_final_accesses"]==0
+        inventory=path.parent/"retention-labels.csv"
+        if inventory.exists():
+            with path.open(newline="") as stream:
+                scores={(r["slot"],r["arm"]):r for r in csv.DictReader(stream)}
+            with inventory.open(newline="") as stream:
+                labels=list(csv.DictReader(stream))
+            regressions={s for s,a in scores if a=="original" and scores[s,a]["passed"]=="True"
+                         and scores[s,"general"]["passed"]=="False"}
+            assert len(labels)==len(regressions) and {r["slot"] for r in labels}==regressions
+            for r in labels:
+                original,general=(scores[r["slot"],a] for a in ("original","general"))
+                assert r["language"]==original["language"] and 0<int(r["positive_tokens_with_eos"])<=512
+                assert int(r["negative_observed_tokens"])==int(general["output_tokens"])
+                if general["hit_limit"]=="True":
+                    assert r["negative_kind"]=="truncated_prefix" and r["negative_tokens_with_eos"]==""
+                else:
+                    assert r["negative_kind"]=="complete_generation" and 0<int(r["negative_tokens_with_eos"])<=512
 
 
 if __name__=="__main__":
