@@ -2,6 +2,7 @@
 from collections import Counter
 import csv
 import json
+from math import isclose
 from pathlib import Path
 
 
@@ -62,6 +63,33 @@ def validate():
             for model in ('088','091'):
                 assert sum(r['passed_'+model]=='True' for r in cohort)==summary['groups'][group][model]
         assert summary['new_model_calls']==29 and summary['new_native_replays']==58 and summary['official_final_accesses']==0
+    for path in ROOT.glob('results/*/first-token-learning.csv'):
+        training_dir, = [p.parent for p in ROOT.glob('results/*/training-evidence.json')]
+        fit_path, = ROOT.glob('results/*/training-fit.csv')
+        training = {int(r['update']):r for r in rows(training_dir/'records.csv') if r['label_mode']=='edit'}
+        fitted = {r['slot']:r for r in rows(fit_path) if r['group']=='object_repair'}
+        forks = rows(path)
+        assert len(forks)==len(fitted)==7 and {r['slot'] for r in forks}==set(fitted)
+        visits = set()
+        choices = {'shared_prefix_not_reached','teacher_token','original_wrong_token','other_token_at_same_prefix'}
+        for row in forks:
+            assert row['whole_program_passed']==fitted[row['slot']]['passed_091'] and row['greedy_choice'] in choices
+            assert int(row['first_differing_position_zero_based'])>=0
+            for visit in (1,2):
+                update=int(row[f'visit_{visit}_update'])
+                assert update not in visits and int(training[update]['epoch'])==visit
+                assert isclose(float(training[update]['loss']),float(row[f'visit_{visit}_loss']),rel_tol=1e-10)
+                visits.add(update)
+        assert visits==set(training)
+        evidence=read(training_dir/'summary.json')
+        inventory=read(path.parent/'source-inventory.json')
+        assert inventory['archive_sha256']==evidence['archive_sha256']
+        assert inventory['source_count']==sum(inventory['sources_by_license'].values())
+        assert inventory['this_update_occurrences']==design['total_records']
+        assert inventory['inherited_training_occurrences']+design['total_records']==inventory['total_training_occurrences']
+        assert inventory['all_pinned_notices_match'] and inventory['recorded_pattern_scan_clear']
+        assert inventory['additional_scope_or_file_notices']<inventory['notice_files_checked']
+        assert inventory['official_final_accesses']==inventory['modelscope_writes']==0
 
 
 if __name__=='__main__':
