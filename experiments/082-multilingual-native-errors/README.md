@@ -5,3 +5,5 @@
 把全部 17 道题分别交给原来的 065 权重，每题一次贪心生成，最多输出 512 个 token。把每份答卷执行两次，分别统计全通过、稳定失败、执行异常和截断。稳定的错答用于后续逐例复核，题目全部属于训练集。
 
 [准入与长度匹配修复的证据](../079-native-error-collection/results/2026-12-02-training-repair-pilot/) · [采集规则与预算](design.json)
+
+[实际产量、语言分布与曲线](results/2026-12-02-multilingual-errors/)。

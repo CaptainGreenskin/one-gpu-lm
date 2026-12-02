@@ -1,0 +1,77 @@
+{
+  "groups": {
+    "cpp": {
+      "tasks": 9,
+      "outcomes": {
+        "pass": 7,
+        "test_failure": 0,
+        "execution_failure": 2,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 6,
+      "observed_test_failures_with_reference": 0,
+      "at_output_limit": 3
+    },
+    "javascript": {
+      "tasks": 8,
+      "outcomes": {
+        "pass": 5,
+        "test_failure": 0,
+        "execution_failure": 3,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 5,
+      "observed_test_failures_with_reference": 0,
+      "at_output_limit": 2
+    },
+    "all": {
+      "tasks": 17,
+      "outcomes": {
+        "pass": 12,
+        "test_failure": 0,
+        "execution_failure": 5,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 11,
+      "observed_test_failures_with_reference": 0,
+      "at_output_limit": 5
+    }
+  },
+  "new_model_calls": 17,
+  "native_replays": 34,
+  "started_utc": "2026-12-02T07:11:43.033927+00:00",
+  "finished_utc": "2026-12-02T07:27:01.937125+00:00",
+  "hardware": {
+    "samples": 174,
+    "last_collector_samples": 174,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T07:12:26.229339+00:00",
+    "sampled_until_utc": "2026-12-02T07:26:58.509465+00:00",
+    "sample_span_seconds": 872.280126,
+    "median_gap_seconds": 5.04217,
+    "max_gap_seconds": 5.049792,
+    "sample_means": {
+      "temperature_c": 41.52298850574713,
+      "power_w": 181.9359195402299,
+      "utilization_percent": 31.2183908045977,
+      "memory_used_mib": 52959.85632183908
+    },
+    "peaks": {
+      "temperature_c": 46.0,
+      "power_w": 198.27,
+      "utilization_percent": 39.0,
+      "memory_used_mib": 53625.0
+    }
+  },
+  "private_answer_archive_sha256": "f4886a8e1fd7c73bfa9ac07a5a3c4446f6fa9fca1ded67467445df95110a6386",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
