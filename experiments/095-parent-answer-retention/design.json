@@ -1,0 +1,291 @@
+{
+  "experiment": "095-parent-answer-retention",
+  "parent_checkpoint": "091-original-prompt-distillation",
+  "parent_integrity_sha256": "e4b4ce53171a1a602456d3e5c6eabb0c0f52abfab0443f985cca33187539a21e",
+  "parent_protocol_sha256": "a5911bccb82467f663a6ca7783eb918b8c57317b39406ea19196f6758e720514",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "8e79988c8d7c2ba6fe4dbdd4ce585459fd3393a0c7ab1eca4a4e7c5325266877"
+  },
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_training_commit": "9b561ac519116d5e62e2946d8f202f64a9066dc7",
+  "collection_commit": "5a1ac7ea2e7b08940a92370dfab1688c6a5e4344",
+  "source_revision": {
+    "revision": "5a1ac7ea2e7b08940a92370dfab1688c6a5e4344",
+    "parent": "8b0fd04a51e8ba4087f04108f39ac52d81a1cdac",
+    "notices": {
+      "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+    }
+  },
+  "reused_code_sha256": {
+    "experiments/085-verified-edit-supervision/train.py": "e896189ebe8db9ccc8a79319915d7c08f8976f0048a31c8709e8660b09fba354",
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+    "experiments/071-correction-span-supervision/train.py": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba"
+  },
+  "collection_roles": [
+    {
+      "slot": 1,
+      "role": "reserved",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 2,
+      "role": "repair",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 3,
+      "role": "retention",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 4,
+      "role": "repair",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 5,
+      "role": "repair",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 6,
+      "role": "retention",
+      "language": "python",
+      "origin": "new"
+    },
+    {
+      "slot": 7,
+      "role": "repair",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 8,
+      "role": "retention",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 9,
+      "role": "repair",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 10,
+      "role": "repair",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 11,
+      "role": "reserved",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 12,
+      "role": "retention",
+      "language": "javascript",
+      "origin": "new"
+    },
+    {
+      "slot": 13,
+      "role": "repair",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 14,
+      "role": "retention",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 15,
+      "role": "retention",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 16,
+      "role": "repair",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 17,
+      "role": "reserved",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 18,
+      "role": "retention",
+      "language": "cpp",
+      "origin": "new"
+    },
+    {
+      "slot": 19,
+      "role": "repair",
+      "language": "python",
+      "origin": "restored"
+    },
+    {
+      "slot": 20,
+      "role": "repair",
+      "language": "python",
+      "origin": "restored"
+    }
+  ],
+  "training_examples": {
+    "repairs": 10,
+    "retention": 7,
+    "repository_actions": 10
+  },
+  "epochs": 1,
+  "updates": 10,
+  "total_records": 40,
+  "intake_sha256": "dd5ab3f8d3d570e629726bb7ed545a1b78748abaaa6908f979b8e47e6db8f4fb",
+  "review_sha256": "468e233a1e47c12c686fecc78dc4ce0ff32ed6913b394414aee2c531d713ade4",
+  "training_export_sha256": "fe0be09ee1a4fea035be84850320283e4949e8ed9c826d291801d22ac65f0ebe",
+  "training_export_content_sha256": "887f4c91ad2d156f1219a51a2736266db11a16875f991ff31169a18b13abdda4",
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "development": {
+    "condition": "code_only",
+    "controls_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+    "controls_sha256": "5a0631916ec9351f5460c506ad103192794f5ad04378e1a957d8ed1992c409ec",
+    "request_builder_sha256": "d16772a52bfc52a07a37a7fdbd7d593c1f1fcdec9d3d7aa031a2cffde597b3b3",
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "cohorts": {
+      "initial": 6,
+      "composed": 12,
+      "independent": 9,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "comparison": "Use the unchanged base, 091 and 094 physical observations and 48 new one-call outputs.",
+    "repository_gate": "Use the existing matched six-repository development gate only after both function gates pass.",
+    "controls_panel_sha256": "fff4ff01eb8414ac19b49efddecf6bff9ef5dd6f26f695e93b284d34ef0e8967"
+  },
+  "training_side_retest": {
+    "population": 20,
+    "reserved": 3,
+    "parent_reserved_passed": 3,
+    "calls_per_program": 1,
+    "change_release_threshold": false
+  },
+  "selection": "One final checkpoint, sibling of 094, starting from 091. Only the positive target of the ten already-correct retention exposures differs. Keep the complete-and-interval repairs, repository actions and execution order identical.",
+  "optimizer_updates_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "sibling_control": "094-multilingual-repair-sft",
+  "sibling_training_commit": "486141f04d66170eedd39b0baa63fb7d49097301",
+  "sibling_development_commit": "0fc96667d3eaa5bebbb76299a61d1834d97c2a37",
+  "sibling_fit_commit": "76fafa538baba1feb54129675bfb34a4a3cba384",
+  "control_files": {
+    "experiments/094-multilingual-repair-sft/train.py": "5e3de3af7f460469f3c5d130e5d7dc39145112832b089cf3bceb8d801d40750b",
+    "private/094-multilingual-repair-sft/intake.json": "9689f77478edc8dacc070ca96cef39e36dd7a3fee587c089230977bcb9596ce2",
+    "private/094-multilingual-repair-sft/protocol.json": "6ff07013ddc4065a96fd09f0b566db47f5615753761866d26cfcafdc3813dcff"
+  },
+  "retention_intervention": {
+    "unique_parent_answers": 7,
+    "occurrences": 10,
+    "unchanged_observations": 30,
+    "trials": [
+      {
+        "slot": 3,
+        "language": "python",
+        "occurrences": 2,
+        "reference_tokens": 88,
+        "parent_tokens": 131,
+        "native_cases": 24,
+        "parent_answer_sha256": "8f7f4c409a5d1d5c8d71c0b308fcfe9ed52d03c1b6c4842d08897e4019c83c5e",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 6,
+        "language": "python",
+        "occurrences": 2,
+        "reference_tokens": 106,
+        "parent_tokens": 152,
+        "native_cases": 24,
+        "parent_answer_sha256": "fb38f3402ca5598417c35091146ca5b5913aa8920870bae756a3a30780951c52",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 8,
+        "language": "javascript",
+        "occurrences": 2,
+        "reference_tokens": 152,
+        "parent_tokens": 213,
+        "native_cases": 24,
+        "parent_answer_sha256": "0eac92c30fcfeb7a20ba78f927013dea2c0b3e4140e9d4c1ed47f2d3907172be",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 12,
+        "language": "javascript",
+        "occurrences": 1,
+        "reference_tokens": 66,
+        "parent_tokens": 121,
+        "native_cases": 24,
+        "parent_answer_sha256": "23e2550c2cc42eff39c86472c66dc3fd04a43ae6111594e4b6e793de7e1406e4",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 14,
+        "language": "cpp",
+        "occurrences": 1,
+        "reference_tokens": 134,
+        "parent_tokens": 268,
+        "native_cases": 24,
+        "parent_answer_sha256": "c760d5b6ccf35146980b4ced9a1d2fe19c82332d82c36f4433c51d83b71768d6",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 15,
+        "language": "cpp",
+        "occurrences": 1,
+        "reference_tokens": 101,
+        "parent_tokens": 151,
+        "native_cases": 24,
+        "parent_answer_sha256": "32c1f5658158aba007a8e161411b4273067b8ae277cece300748353aeb3e828a",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      },
+      {
+        "slot": 18,
+        "language": "cpp",
+        "occurrences": 1,
+        "reference_tokens": 236,
+        "parent_tokens": 288,
+        "native_cases": 24,
+        "parent_answer_sha256": "d2f6ec0009d2719a93a8388b528066bf89ebceb44dac2f5f96ee07bb9bf9b599",
+        "native_replays_sha256": "9be75c216c6be026e73b0cab76d1347182e866fa4fdfdf455707005e8915c8d2"
+      }
+    ],
+    "novel_task_families": 0,
+    "old_retention_target_tokens": 1229,
+    "new_retention_target_tokens": 1820
+  }
+}

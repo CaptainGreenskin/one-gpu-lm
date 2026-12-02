@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 095 · 用父模型的正确答卷保持旧能力 | [单因素自蒸馏对照与开发验收](../experiments/095-parent-answer-retention/) |
 | 094 · 三种语言的已核验错答微调 | [十步训练、同预算开发和保留题复测](../experiments/094-multilingual-repair-sft/) |
 | 093 · 不同题型的训练错答采集 | [三种语言、十八个新题型和独立保留题](../experiments/093-diverse-function-collection/) |
 | 092 · 同源 LoRA 等权合成 | [单适配器、同预算的开发对照](../experiments/092-sibling-adapter-midpoint/) |
