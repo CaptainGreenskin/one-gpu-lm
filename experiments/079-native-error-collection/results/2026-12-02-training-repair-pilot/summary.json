@@ -1,0 +1,41 @@
+{
+  "manually_edited_observed_errors": 7,
+  "admitted_length_matched_pairs": 5,
+  "all_pairs_language": {
+    "python": 6,
+    "cpp": 1
+  },
+  "admitted_languages": {
+    "python": 5
+  },
+  "admitted_upstream_cases": 37,
+  "admitted_additional_checks": 1751,
+  "native_source_admission": [
+    {
+      "language": "cpp",
+      "proposed": 10,
+      "admitted": 9,
+      "dropped": 1,
+      "native_reference_assertions": 39
+    },
+    {
+      "language": "javascript",
+      "proposed": 8,
+      "admitted": 8,
+      "dropped": 0,
+      "native_reference_assertions": 98
+    }
+  ],
+  "excluded_prior_name_or_source": 1,
+  "native_admission_exclusions": {
+    "token_budget_or_eos": 1
+  },
+  "training_sources": 2,
+  "new_model_calls": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "private_sha256": {
+    "repair_evidence": "18dcbb22dc8415f357a05254209d4cb9dec7d57ac9163cb7b8165529038b00c6",
+    "source_admission": "18f5f1000cb0ea61d991657b44c3a6099ff311db622f0bcb95627128eb8ef727"
+  }
+}

@@ -9,3 +9,5 @@
 [实际采集产量与各语言曲线](results/2026-12-02-training-errors/)。
 
 [26 组真实错答的逐例标签复核](results/2026-12-02-training-label-audit/)。
+
+[长度匹配的小修复与两种语言的新训练模块](results/2026-12-02-training-repair-pilot/)。
