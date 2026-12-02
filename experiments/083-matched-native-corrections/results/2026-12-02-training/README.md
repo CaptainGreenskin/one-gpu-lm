@@ -12,3 +12,5 @@
 ![优化目标和每道训练题的偏好变化](training.png)
 
 [训练与恢复统计](training-summary.json) · [局部修正更新](local-updates.csv) · [上游参考更新](reference-updates.csv)
+
+[两个 LoRA 对 065 的实际参数变化与复算命令](adapter-changes.md)
