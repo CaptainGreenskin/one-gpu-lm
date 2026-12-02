@@ -1,0 +1,33 @@
+{
+  "training_slots": [
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    13,
+    16,
+    19,
+    20
+  ],
+  "source_cases_commit": "abeb4d980c5becd1e3e6e2009fc9419179bc639f",
+  "training_case_bundle_sha256": "d3258a15571069bcc21a97d816180056b39d19bd659c2d72e0b333d6ea2fa33e",
+  "original_inputs": 280,
+  "additional_inputs": 240,
+  "candidate": "094",
+  "collection_handoff_commit": "4f26295baa64ca9bfb7bdb6a117351eff01475d7",
+  "replays_per_program": 2,
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+    "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+    "candidate_inputs.py": "4c8b89d675115a1a002d2256c0476308efc1c4a374e227a56733dfb6af82f902"
+  },
+  "optimizer_updates": 0,
+  "new_model_calls": 0,
+  "final_test_accesses": 0,
+  "changes_release_decision": false,
+  "selection": "Take every one of the ten actual candidate replies to original 091 training failures, regardless of its native score. Run the unchanged program twice on both the original inputs and the 24 independently frozen additional inputs per family. Compare directly with the actual 091 replies and the separately labeled assisted source edits."
+}

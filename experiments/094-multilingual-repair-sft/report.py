@@ -101,6 +101,28 @@ def validate():
         render = runpy.run_path(str(ROOT/'checkpoint_history.py'))['render']
         assert render(ROOT.parents[1]) == p.read_text(encoding='utf-8')
 
+    for p in ROOT.glob('results/*/paired-programs-extra.csv'):
+        rows = records(p)
+        spec = read(ROOT/'new-training-inputs.json')
+        summary = read(p.parent/'summary.json')
+        assert [int(r['slot']) for r in rows] == spec['training_slots']
+        assert sum(int(r['original_cases']) for r in rows) == summary['original_inputs'] == 280
+        assert len(rows) == 10 and all(int(r['additional_cases']) == 24 for r in rows)
+        assert summary['additional_inputs'] == 240 and summary['candidate_scheduled_case_evaluations'] == 1040
+        for arm in ('091','094','assisted'):
+            totals = {'original':0, 'additional':0, 'full':0}
+            for row in rows:
+                whole = True
+                for group in ('original','additional'):
+                    count, size = int(row[arm+'_'+group]), int(row[group+'_cases'])
+                    assert 0 <= count <= size
+                    totals[group] += count
+                    whole = whole and count == size
+                assert (row[arm+'_full'] == 'True') == whole
+                totals['full'] += int(whole)
+            assert totals == summary['outcomes'][arm]
+        assert summary['new_model_calls'] == summary['optimizer_updates'] == summary['official_final_accesses'] == 0
+
 
 if __name__=='__main__':
     validate()
