@@ -45,4 +45,5 @@ jobs:
       - run: python experiments/076-verified-distillation-replay/report.py
       - run: python experiments/077-native-contract-coverage/report.py
       - run: python experiments/078-function-format-transfer/report.py
+      - run: python experiments/078-function-format-transfer/compare_checkpoints.py --check
       - run: python -m unittest tests.test_verified_repair_closure

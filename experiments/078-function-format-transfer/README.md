@@ -8,6 +8,8 @@
 
 在仓库根目录执行 `python3 experiments/078-function-format-transfer/report.py` 可复算已经公开的配对结果。[冻结的指令、预算和门槛](design.json) · [执行与复判代码](study.py)
 
+此前七个训练候选在同样的 36 道函数题上分别通过 17 至 21 道。067 相对 065 多做对 7 道，同时丢掉 7 道，总分同为 21/36。[逐题核对两个固定对照后的七轮比较](previous-checkpoints.md)
+
 [下一次独立仓库验收的来源筛查](independent-source-screen.json)仅核对仓库身份、许可和提交历史。候选来源的顺序已固定，正式终测题仍待准入。
 
 ## 用自己的函数题试两种格式
