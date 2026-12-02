@@ -30,3 +30,5 @@ python3 experiments/078-function-format-transfer/request.py code_only \
   --socket /path/to/backend.sock --journal /path/to/requests \
   --run-id my-function-code-only < question.txt
 ```
+
+[完整 192 个判分、配对变化和实测卡时](results/2026-12-02-format-transfer/)。
