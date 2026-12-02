@@ -1,0 +1,37 @@
+{
+  "parent_protocol_sha256": "eb7c2bbc401ae6f0ceeeb2344c8ea061d619d30b90432e9b132b7530f129dac4",
+  "replay_protocol_sha256": "bf5bdc7039fc5bdea3dd596bea6b3c287f5409be3562fa65fd8c58c62349449b",
+  "parent_integrity_sha256": "9ca98156f86f1ced1e856a29cef4f9848e0cffdb80dff115319931f71c470b7f",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "template_protocol_sha256": "0d1edbcc31ff047a2c0266a66692ff7df015922abf259f91a6ef97307c66c86e",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "experiment": "076-verified-distillation-replay",
+  "preregistration_sha256": "d6ad9c73a3eeca8a12c55ea4ee25ee337430b68c120bb9ec8969ef75a9a827db",
+  "reference_trainer_sha256": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+  "intake_sha256": "8e42d9f45fd554fb416484b9e8d43fccbb9bffbe522881d35f4cc68269c034ac",
+  "rights_identity_sha256": "0b6f28e99cb704344996ed105d711429660d6f2bd58d97be8cd9b522ebddd9ad",
+  "rows": 84,
+  "updates": 21,
+  "repository_actions": 22,
+  "teacher_programs": 15,
+  "retained_programs": 47,
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "new_source_count": 3,
+  "source_notice_paths": 162,
+  "notice_archive_sha256": "c5ba88b6635a82d558d5d4a112e14e9021ee5cbc7054bd58a2c3d87bd9d440fc",
+  "teacher_scores_sha256": "d2476ed2f633401cf2bf0f35bc38e9232bbde482c9e11025c70e3eaca32f8332",
+  "teacher_commit": "8c294375e8a898761db715f305a70a3e573c46fa",
+  "final_test_accesses": 0,
+  "weights_public": false
+}

@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "e77533255e8cf82894d778bfaa5ffaf1a3f9fb350138402d17a30215a125a241",
+  "design_sha256": "f5ed07a325c812b97427d3f552863e95f5084719eb60e3478f274de2a51ef10b",
+  "training_records": 84,
+  "registered_updates": 21,
+  "input_tokens": 102174,
+  "supervised_tokens": 15376,
+  "ids_sha256": "33a5c8d79f9bec9e9d14afc3a6d51fc1c41227655878a894e4485189aedce42c",
+  "labels_sha256": "44267c02a6754516776c7445ec8ce24d474482df56ac2df5b23c1d476ca7a0aa",
+  "teacher_programs": 15,
+  "selected_modes": {
+    "direct": 9,
+    "low": 6
+  },
+  "teacher_scores_path": "experiments/075-verified-teacher-programs/results/2026-12-02-native-teacher/teacher-scores.csv",
+  "teacher_scores_sha256": "d2476ed2f633401cf2bf0f35bc38e9232bbde482c9e11025c70e3eaca32f8332",
+  "repository_actions": 22,
+  "source_sha256": {
+    "experiments/076-verified-distillation-replay/train.py": "c9175794ed8adbdc97f1d15bb0fbbf54c0f319c5661d3d5ca33181b1cd484ebf",
+    "experiments/076-verified-distillation-replay/preregistration.json": "d6ad9c73a3eeca8a12c55ea4ee25ee337430b68c120bb9ec8969ef75a9a827db",
+    "experiments/076-verified-distillation-replay/design.json": "f5ed07a325c812b97427d3f552863e95f5084719eb60e3478f274de2a51ef10b",
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4"
+  },
+  "prior_optimizer_updates": 0,
+  "final_test_accesses": 0,
+  "weights_public": false
+}
