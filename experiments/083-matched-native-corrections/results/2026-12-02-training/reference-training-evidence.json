@@ -1,0 +1,891 @@
+{
+  "protocol_sha256": "2392e6bd03f6ee7c242d98d78b3fbf4dcc05886296345f831f61cb10bd0df3c8",
+  "integrity_sha256": "85c2c784426c77f9a0e7e7893da4f786d6d94984b83aa6cb03c526c4a5c48cb5",
+  "metrics": {
+    "started_epoch": 1796199267.4200747,
+    "finished_epoch": 1796199537.9088955,
+    "training_seconds": 129.54854616196826,
+    "trainable_parameters": 58363904,
+    "input_tokens": 81625,
+    "supervised_tokens": 4332,
+    "optimizer_steps": 4,
+    "action_records_consumed": 87,
+    "peak_allocated_bytes": 61478390272,
+    "peak_reserved_bytes": 63342379008,
+    "telemetry": {
+      "samples": 54,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "saved_reload_greedy_ids_equal": true,
+    "frozen_sample_unchanged": true,
+    "frozen_gradients_absent": true,
+    "all_selected_records_consumed": true,
+    "frozen_files_unchanged": true
+  },
+  "records": [
+    {
+      "record": 1,
+      "update": 1,
+      "record_group_kind": "correction",
+      "tokens": 575,
+      "supervised_tokens": 355,
+      "loss": 0.6931471824645996,
+      "seconds": 2.4661318519501947
+    },
+    {
+      "record": 2,
+      "update": 1,
+      "record_group_kind": "correction",
+      "tokens": 365,
+      "supervised_tokens": 211,
+      "loss": 0.6931471824645996,
+      "seconds": 2.4501769809867255
+    },
+    {
+      "record": 3,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 357,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9284518960048445
+    },
+    {
+      "record": 4,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 260,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9519473880063742
+    },
+    {
+      "record": 5,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 312,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9309727729996666
+    },
+    {
+      "record": 6,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 446,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9481987729668617
+    },
+    {
+      "record": 7,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 567,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9196454120101407
+    },
+    {
+      "record": 8,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 397,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9303963400307111
+    },
+    {
+      "record": 9,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 179,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9145975610008463
+    },
+    {
+      "record": 10,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 79,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 1.131442682002671
+    },
+    {
+      "record": 11,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 110,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9088482040097006
+    },
+    {
+      "record": 12,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 437,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9174141300027259
+    },
+    {
+      "record": 13,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 110,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9169025660376064
+    },
+    {
+      "record": 14,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 166,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9107091790065169
+    },
+    {
+      "record": 15,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 587,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9334282380295917
+    },
+    {
+      "record": 16,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 113,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9286176829482429
+    },
+    {
+      "record": 17,
+      "update": 1,
+      "record_group_kind": "program",
+      "tokens": 247,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 0.9400399239966646
+    },
+    {
+      "record": 18,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 2366,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 2.1480126119568013
+    },
+    {
+      "record": 19,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 2513,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 2.21006271999795
+    },
+    {
+      "record": 20,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 2494,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 2.1709897800465114
+    },
+    {
+      "record": 21,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 3875,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 3.5570481379982084
+    },
+    {
+      "record": 22,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 3939,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 3.6041673949803226
+    },
+    {
+      "record": 23,
+      "update": 1,
+      "record_group_kind": "repository",
+      "tokens": 3292,
+      "supervised_tokens": 16,
+      "loss": 0.0,
+      "seconds": 2.93006882496411
+    },
+    {
+      "record": 24,
+      "update": 2,
+      "record_group_kind": "correction",
+      "tokens": 348,
+      "supervised_tokens": 218,
+      "loss": 0.6739159226417542,
+      "seconds": 2.595792413048912
+    },
+    {
+      "record": 25,
+      "update": 2,
+      "record_group_kind": "correction",
+      "tokens": 685,
+      "supervised_tokens": 505,
+      "loss": 0.6687558889389038,
+      "seconds": 2.3198990329983644
+    },
+    {
+      "record": 26,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 292,
+      "supervised_tokens": 16,
+      "loss": 0.00036795789492316544,
+      "seconds": 0.942213220987469
+    },
+    {
+      "record": 27,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 469,
+      "supervised_tokens": 16,
+      "loss": 0.0004613472265191376,
+      "seconds": 0.9513195790350437
+    },
+    {
+      "record": 28,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 377,
+      "supervised_tokens": 16,
+      "loss": 0.00039415317587554455,
+      "seconds": 0.9383536570239812
+    },
+    {
+      "record": 29,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 276,
+      "supervised_tokens": 16,
+      "loss": 0.0005423948168754578,
+      "seconds": 0.9515969039639458
+    },
+    {
+      "record": 30,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 214,
+      "supervised_tokens": 16,
+      "loss": 0.0007060389034450054,
+      "seconds": 0.9487951020128094
+    },
+    {
+      "record": 31,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 261,
+      "supervised_tokens": 16,
+      "loss": 0.0003151973651256412,
+      "seconds": 1.2263129200437106
+    },
+    {
+      "record": 32,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 273,
+      "supervised_tokens": 16,
+      "loss": 0.0004940958460792899,
+      "seconds": 0.9497893859515898
+    },
+    {
+      "record": 33,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 267,
+      "supervised_tokens": 16,
+      "loss": 0.0007792329415678978,
+      "seconds": 0.9521380139631219
+    },
+    {
+      "record": 34,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 357,
+      "supervised_tokens": 16,
+      "loss": 0.00023343783686868846,
+      "seconds": 0.9570941730053164
+    },
+    {
+      "record": 35,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 424,
+      "supervised_tokens": 16,
+      "loss": 0.0003586243838071823,
+      "seconds": 0.9484376690234058
+    },
+    {
+      "record": 36,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 185,
+      "supervised_tokens": 16,
+      "loss": 7.551477028755471e-05,
+      "seconds": 0.9437949350103736
+    },
+    {
+      "record": 37,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 173,
+      "supervised_tokens": 16,
+      "loss": 0.00019498328038025647,
+      "seconds": 0.9433731340104714
+    },
+    {
+      "record": 38,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 87,
+      "supervised_tokens": 16,
+      "loss": 0.00044373099808581173,
+      "seconds": 1.2038974679890089
+    },
+    {
+      "record": 39,
+      "update": 2,
+      "record_group_kind": "program",
+      "tokens": 359,
+      "supervised_tokens": 16,
+      "loss": 0.0006576872547157109,
+      "seconds": 0.9466397039941512
+    },
+    {
+      "record": 40,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 1911,
+      "supervised_tokens": 16,
+      "loss": 2.4605051294201985e-05,
+      "seconds": 1.6023469940409996
+    },
+    {
+      "record": 41,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 2230,
+      "supervised_tokens": 16,
+      "loss": 0.00012957958097103983,
+      "seconds": 1.921301433001645
+    },
+    {
+      "record": 42,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 1924,
+      "supervised_tokens": 16,
+      "loss": 0.0005007835570722818,
+      "seconds": 1.6614900800050236
+    },
+    {
+      "record": 43,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 2632,
+      "supervised_tokens": 16,
+      "loss": 2.5490335247013718e-05,
+      "seconds": 2.2911873779958114
+    },
+    {
+      "record": 44,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 4396,
+      "supervised_tokens": 16,
+      "loss": 0.00014317694876808673,
+      "seconds": 4.081620391982142
+    },
+    {
+      "record": 45,
+      "update": 2,
+      "record_group_kind": "repository",
+      "tokens": 1672,
+      "supervised_tokens": 16,
+      "loss": 0.0004787090583704412,
+      "seconds": 1.6328640150022693
+    },
+    {
+      "record": 46,
+      "update": 3,
+      "record_group_kind": "correction",
+      "tokens": 454,
+      "supervised_tokens": 296,
+      "loss": 0.6041934490203857,
+      "seconds": 2.294620811007917
+    },
+    {
+      "record": 47,
+      "update": 3,
+      "record_group_kind": "correction",
+      "tokens": 757,
+      "supervised_tokens": 619,
+      "loss": 0.5717654228210449,
+      "seconds": 2.31348519702442
+    },
+    {
+      "record": 48,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 555,
+      "supervised_tokens": 16,
+      "loss": 0.0010294606909155846,
+      "seconds": 0.9329298780066893
+    },
+    {
+      "record": 49,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 374,
+      "supervised_tokens": 16,
+      "loss": 0.001457977807149291,
+      "seconds": 0.9181000920361839
+    },
+    {
+      "record": 50,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 322,
+      "supervised_tokens": 16,
+      "loss": 0.0014063336420804262,
+      "seconds": 0.9274645990226418
+    },
+    {
+      "record": 51,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 572,
+      "supervised_tokens": 16,
+      "loss": 0.0008760945056565106,
+      "seconds": 0.943838234001305
+    },
+    {
+      "record": 52,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 160,
+      "supervised_tokens": 16,
+      "loss": 0.0003834729141090065,
+      "seconds": 1.1956789389951155
+    },
+    {
+      "record": 53,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 455,
+      "supervised_tokens": 16,
+      "loss": 0.0008923774003051221,
+      "seconds": 0.9448576020076871
+    },
+    {
+      "record": 54,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 368,
+      "supervised_tokens": 16,
+      "loss": 0.001587886712513864,
+      "seconds": 0.9439647900289856
+    },
+    {
+      "record": 55,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 95,
+      "supervised_tokens": 16,
+      "loss": 0.0007747827912680805,
+      "seconds": 0.9364365469664335
+    },
+    {
+      "record": 56,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 199,
+      "supervised_tokens": 16,
+      "loss": 0.001507142442278564,
+      "seconds": 0.9505233179661445
+    },
+    {
+      "record": 57,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 407,
+      "supervised_tokens": 16,
+      "loss": 0.0006659230566583574,
+      "seconds": 0.9445418119430542
+    },
+    {
+      "record": 58,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 417,
+      "supervised_tokens": 16,
+      "loss": 0.0019217808730900288,
+      "seconds": 0.9470274359919131
+    },
+    {
+      "record": 59,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 265,
+      "supervised_tokens": 16,
+      "loss": 0.001156659098342061,
+      "seconds": 0.9467308029998094
+    },
+    {
+      "record": 60,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 300,
+      "supervised_tokens": 16,
+      "loss": 0.0006293285405263305,
+      "seconds": 1.1964419709984213
+    },
+    {
+      "record": 61,
+      "update": 3,
+      "record_group_kind": "program",
+      "tokens": 172,
+      "supervised_tokens": 16,
+      "loss": 0.0009588528191670775,
+      "seconds": 0.9404559010290541
+    },
+    {
+      "record": 62,
+      "update": 3,
+      "record_group_kind": "repository",
+      "tokens": 1853,
+      "supervised_tokens": 16,
+      "loss": 8.249598977272399e-06,
+      "seconds": 1.5789111129706725
+    },
+    {
+      "record": 63,
+      "update": 3,
+      "record_group_kind": "repository",
+      "tokens": 2209,
+      "supervised_tokens": 16,
+      "loss": 6.045900590834208e-06,
+      "seconds": 1.9483637100202031
+    },
+    {
+      "record": 64,
+      "update": 3,
+      "record_group_kind": "repository",
+      "tokens": 2471,
+      "supervised_tokens": 16,
+      "loss": 2.799880121528986e-06,
+      "seconds": 2.224542248004582
+    },
+    {
+      "record": 65,
+      "update": 3,
+      "record_group_kind": "repository",
+      "tokens": 2812,
+      "supervised_tokens": 16,
+      "loss": 1.183184281217109e-06,
+      "seconds": 2.448768242029473
+    },
+    {
+      "record": 66,
+      "update": 3,
+      "record_group_kind": "repository",
+      "tokens": 3295,
+      "supervised_tokens": 16,
+      "loss": 3.3544529287610203e-06,
+      "seconds": 3.0083248089649715
+    },
+    {
+      "record": 67,
+      "update": 4,
+      "record_group_kind": "correction",
+      "tokens": 538,
+      "supervised_tokens": 374,
+      "loss": 0.5427903532981873,
+      "seconds": 2.4914903239696287
+    },
+    {
+      "record": 68,
+      "update": 4,
+      "record_group_kind": "correction",
+      "tokens": 648,
+      "supervised_tokens": 490,
+      "loss": 0.5989064574241638,
+      "seconds": 2.353757586039137
+    },
+    {
+      "record": 69,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 231,
+      "supervised_tokens": 16,
+      "loss": 0.004485887475311756,
+      "seconds": 0.9572315289988182
+    },
+    {
+      "record": 70,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 145,
+      "supervised_tokens": 16,
+      "loss": 0.0015286481939256191,
+      "seconds": 0.91533641400747
+    },
+    {
+      "record": 71,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 529,
+      "supervised_tokens": 16,
+      "loss": 0.001115267863497138,
+      "seconds": 0.9258727140258998
+    },
+    {
+      "record": 72,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 300,
+      "supervised_tokens": 16,
+      "loss": 0.0022317953407764435,
+      "seconds": 1.1429684780305251
+    },
+    {
+      "record": 73,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 220,
+      "supervised_tokens": 16,
+      "loss": 0.0010801485041156411,
+      "seconds": 0.9463406199938618
+    },
+    {
+      "record": 74,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 276,
+      "supervised_tokens": 16,
+      "loss": 0.0017931287875398993,
+      "seconds": 0.9293826710199937
+    },
+    {
+      "record": 75,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 152,
+      "supervised_tokens": 16,
+      "loss": 0.0009169443510472775,
+      "seconds": 0.9378309780149721
+    },
+    {
+      "record": 76,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 217,
+      "supervised_tokens": 16,
+      "loss": 0.0004344607295934111,
+      "seconds": 0.9557872409932315
+    },
+    {
+      "record": 77,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 100,
+      "supervised_tokens": 16,
+      "loss": 0.0006760603282600641,
+      "seconds": 0.9532951400033198
+    },
+    {
+      "record": 78,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 148,
+      "supervised_tokens": 16,
+      "loss": 0.0011161167640239,
+      "seconds": 0.949932646995876
+    },
+    {
+      "record": 79,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 288,
+      "supervised_tokens": 16,
+      "loss": 0.002679362427443266,
+      "seconds": 1.1561863199458458
+    },
+    {
+      "record": 80,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 288,
+      "supervised_tokens": 16,
+      "loss": 0.0026889166329056025,
+      "seconds": 0.9540839720284566
+    },
+    {
+      "record": 81,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 436,
+      "supervised_tokens": 16,
+      "loss": 0.002086678519845009,
+      "seconds": 0.958732602011878
+    },
+    {
+      "record": 82,
+      "update": 4,
+      "record_group_kind": "program",
+      "tokens": 139,
+      "supervised_tokens": 16,
+      "loss": 0.0032565000001341105,
+      "seconds": 0.9548103709821589
+    },
+    {
+      "record": 83,
+      "update": 4,
+      "record_group_kind": "repository",
+      "tokens": 2081,
+      "supervised_tokens": 16,
+      "loss": 0.0009644875535741448,
+      "seconds": 1.836355872976128
+    },
+    {
+      "record": 84,
+      "update": 4,
+      "record_group_kind": "repository",
+      "tokens": 2912,
+      "supervised_tokens": 16,
+      "loss": 1.0503840712772217e-05,
+      "seconds": 2.56454988400219
+    },
+    {
+      "record": 85,
+      "update": 4,
+      "record_group_kind": "repository",
+      "tokens": 2884,
+      "supervised_tokens": 16,
+      "loss": 6.705419309582794e-06,
+      "seconds": 2.5607030350365676
+    },
+    {
+      "record": 86,
+      "update": 4,
+      "record_group_kind": "repository",
+      "tokens": 3456,
+      "supervised_tokens": 16,
+      "loss": 0.00010986588313244283,
+      "seconds": 3.1572596569894813
+    },
+    {
+      "record": 87,
+      "update": 4,
+      "record_group_kind": "repository",
+      "tokens": 3527,
+      "supervised_tokens": 16,
+      "loss": 0.0001688585034571588,
+      "seconds": 3.264038569002878
+    }
+  ],
+  "updates": [
+    {
+      "step": 1,
+      "records": 23,
+      "learning_rate": 4e-06,
+      "seconds": 35.9734382579918,
+      "grad_norm": 7.517145156860352,
+      "dpo_loss": 0.6931471824645996,
+      "program_kl": 0.0,
+      "repository_kl": 0.0,
+      "objective": 0.6931471824645996
+    },
+    {
+      "step": 2,
+      "records": 22,
+      "learning_rate": 4e-06,
+      "seconds": 32.004855782026425,
+      "grad_norm": 8.351990699768066,
+      "dpo_loss": 0.671335905790329,
+      "program_kl": 0.00043031404961116744,
+      "repository_kl": 0.00021705742195384423,
+      "objective": 0.6752201346197191
+    },
+    {
+      "step": 3,
+      "records": 21,
+      "learning_rate": 4e-06,
+      "seconds": 29.585916451003868,
+      "grad_norm": 8.043672561645508,
+      "dpo_loss": 0.5879794359207153,
+      "program_kl": 0.001089148092432879,
+      "repository_kl": 4.326603379922744e-06,
+      "objective": 0.5945402840955921
+    },
+    {
+      "step": 4,
+      "records": 21,
+      "learning_rate": 4e-06,
+      "seconds": 31.963080279005226,
+      "grad_norm": 8.44630241394043,
+      "dpo_loss": 0.5708484053611755,
+      "program_kl": 0.0018635654227442241,
+      "repository_kl": 0.0002520842400372203,
+      "objective": 0.5835423033378642
+    }
+  ],
+  "hardware": {
+    "samples": 54,
+    "collector": {
+      "samples": 54,
+      "errors": 0,
+      "thread_stopped": true
+    },
+    "interval_seconds": 5,
+    "first_to_last_seconds": 267.53088998794556,
+    "maximum_gap_seconds": 5.073729991912842,
+    "pipeline_seconds": 270.4888207912445,
+    "first_sample_delay_seconds": 0.052300214767456055,
+    "last_sample_to_finish_seconds": 2.905630588531494,
+    "temperature_c": {
+      "mean": 45.75925925925926,
+      "maximum": 71.0
+    },
+    "power_w": {
+      "mean": 297.5572222222222,
+      "maximum": 552.04
+    },
+    "utilization_percent": {
+      "mean": 47.629629629629626,
+      "maximum": 100.0
+    },
+    "memory_used_mib": {
+      "mean": 47769.2962962963,
+      "maximum": 61129.0
+    },
+    "sampled_gpu_energy_kwh": 0.02242150208483239,
+    "energy_scope": "GPU-only sampled trapezoid estimate, includes loading; not wall electricity"
+  },
+  "weights_public": false,
+  "final_test_opened": false
+}

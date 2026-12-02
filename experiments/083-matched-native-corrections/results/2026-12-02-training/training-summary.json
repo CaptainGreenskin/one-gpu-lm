@@ -1,0 +1,50 @@
+{
+  "arms": {
+    "local": {
+      "optimizer_updates": 4,
+      "input_tokens": 82698,
+      "supervised_tokens": 5405,
+      "optimizer_loop_seconds": 129.20283514395123,
+      "pipeline_seconds": 270.88574504852295,
+      "peak_allocated_gib": 57.25404214859009,
+      "peak_reserved_gib": 59.11328125,
+      "gpu_samples": 54,
+      "collector_errors": 0,
+      "private_archive_sha256": "b7cb525a6353437715ec38e500230b4d6bd1a569a311a157294316d7e91ee213",
+      "updates_improving_training_margin": 7,
+      "adapter_tensors": 992,
+      "adapter_parameters": 58363904,
+      "private_adapter_sha256": "d0d071b202cc8d22a71c74449aa4b029be50a12a28590bd0f4a1fe8db8135fd0",
+      "independent_restore": true,
+      "greedy_reload_matches": true,
+      "source_repositories": 17,
+      "training_integrity_sha256": "dd6fc1163682dd0b0082884777a059c8a97487423d73bdc13d1c61c926ec6bea",
+      "preserved_source_notice_archive_sha256": "c5ba88b6635a82d558d5d4a112e14e9021ee5cbc7054bd58a2c3d87bd9d440fc"
+    },
+    "reference": {
+      "optimizer_updates": 4,
+      "input_tokens": 81625,
+      "supervised_tokens": 4332,
+      "optimizer_loop_seconds": 129.54854616196826,
+      "pipeline_seconds": 270.4888207912445,
+      "peak_allocated_gib": 57.25621271133423,
+      "peak_reserved_gib": 58.9921875,
+      "gpu_samples": 54,
+      "collector_errors": 0,
+      "private_archive_sha256": "07679492d90d254f38909aadaf1212ce14d3dd6e1b610ddaa43011eb14e535e9",
+      "updates_improving_training_margin": 8,
+      "adapter_tensors": 992,
+      "adapter_parameters": 58363904,
+      "private_adapter_sha256": "10122e65b9209bdf6d6b5734d9e0132f1d9137db650e960ee5ba6b2eabb13387",
+      "independent_restore": true,
+      "greedy_reload_matches": true,
+      "source_repositories": 17,
+      "training_integrity_sha256": "85c2c784426c77f9a0e7e7893da4f786d6d94984b83aa6cb03c526c4a5c48cb5",
+      "preserved_source_notice_archive_sha256": "c5ba88b6635a82d558d5d4a112e14e9021ee5cbc7054bd58a2c3d87bd9d440fc"
+    }
+  },
+  "physical_registration": "b4bf959bef4acc42d1caf00a8771b052114cd05a",
+  "primary": "local",
+  "official_final_accesses": 0,
+  "weights_public": false
+}
