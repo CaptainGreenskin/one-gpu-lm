@@ -11,3 +11,13 @@
 [26 组真实错答的逐例标签复核](results/2026-12-02-training-label-audit/)。
 
 [长度匹配的小修复与两种语言的新训练模块](results/2026-12-02-training-repair-pilot/)。
+
+## 用自己的 Python 模块复核错答
+
+准备一个 Python 模块和一份带有 `>>>` 示例的 doctest 文本。Linux 机器上需要 Python 3 和可运行的 `bwrap`。在仓库根目录执行下面的命令，模块会在隔离环境中运行。
+
+```sh
+python3 experiments/079-native-error-collection/inspect_module.py my_module.py examples.txt
+```
+
+返回的 JSON 列出实际执行的示例数，以及每一处失败的调用、期望值和实际值。退出码 0 表示全部通过，1 表示存在差异，2 表示文件或执行环境有问题。可以先看异常类型和消息的差别，再判断这个失败是否适合作为训练样本。
