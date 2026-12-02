@@ -1,0 +1,19 @@
+{
+  "paired_study_commit": "66fd2fd36810341379a86c4791f612c774ba33e0",
+  "study_design_sha256": "66a20aef3dad4ac0255be4c53273dcee3ecf86a4c08a7d12a00c7bfc131abf3a",
+  "population": "All 14 original 088 training programs. Require an untruncated and reproducibly failed original and a distinct untruncated augmented answer passing both original native rounds and all 34 cases.",
+  "selection": "Use at most one positive per original program. Prefer the shared instruction over an explicitly supplied field list. Permit both full-program alternatives in private provenance, and count previously taught exact targets separately.",
+  "scope": "Training-only fixture contracts. Retain the exact source prompt, teacher prompt and which extra information the teacher received. Do not claim that an ambiguous user specification determines a unique input schema.",
+  "separate_list_input_controls": 15,
+  "control_languages": {
+    "python": 9,
+    "javascript": 6
+  },
+  "control_families": 10,
+  "control_cases": 660,
+  "control_roster_sha256": "651073a487ea3aa16e05800792fdc1a460f10225be19531aa1a4c7d47709552f",
+  "list_control_selection": "All eligible Python/JavaScript list-input tasks from 084 with a twice-verified complete 065 answer, outside the 14-task panel and without a matching actual training prefix, normalized user prompt, or target program in 085 or 088. Reserve for a prospective comparison; scores on these tasks are not included here.",
+  "new_model_calls_for_admission": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
