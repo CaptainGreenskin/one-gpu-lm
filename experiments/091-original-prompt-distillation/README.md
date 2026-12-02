@@ -25,3 +25,5 @@
 [训练题面上学习和保持效果](results/2026-12-03-training-fit/)。
 
 [学习情况、保持效果与开发成绩对照](results/2026-12-03-function-development/training-and-development.md)。
+
+[只更正参数读取的独立执行复核](results/2026-12-03-argument-replay/)。

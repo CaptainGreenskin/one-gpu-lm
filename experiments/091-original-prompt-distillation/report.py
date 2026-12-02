@@ -90,6 +90,34 @@ def validate():
         assert inventory['all_pinned_notices_match'] and inventory['recorded_pattern_scan_clear']
         assert inventory['additional_scope_or_file_notices']<inventory['notice_files_checked']
         assert inventory['official_final_accesses']==inventory['modelscope_writes']==0
+    for path in ROOT.glob('results/*/paired-executions.csv'):
+        records=rows(path)
+        summary=read(path.parent/'summary.json')
+        rules=read(ROOT/'argument-replay-design.json')
+        assert len({r['slot'] for r in records})==len(records)==rules['population']
+        assert Counter(r['language'] for r in records)==rules['by_language']
+        assert sum(int(r['cases']) for r in records)==summary['input_cases']==rules['source_case_count']
+        assert summary['native_case_executions']==rules['replays_per_arm']*len(rules['arms'])*summary['input_cases']
+        for row in records:
+            assert row['double_replay_agrees']==row['reference_passed']=='True'
+            for arm in ('original','adapted'):
+                passed=int(row[arm+'_passed_cases'])
+                cases=int(row['cases'])
+                assert 0<=passed<=cases and (row[arm+'_passed']=='True')==(passed==cases)
+            if row['changed']=='False':
+                assert row['original_passed_cases']==row['adapted_passed_cases']
+        for label,taught in [('all',None),('taught','True'),('other','False')]:
+            group=[r for r in records if taught is None or r['taught_in_091']==taught]
+            before=[r['original_passed']=='True' for r in group]
+            after=[r['adapted_passed']=='True' for r in group]
+            assert summary['groups'][label]=={
+                'tasks':len(group),'original':sum(before),'after_interface_edit':sum(after),
+                'gains':sum(b and not a for a,b in zip(before,after)),
+                'regressions':sum(a and not b for a,b in zip(before,after))}
+        assert summary['new_verified_pairs']==sum(r['new_verified_pair']=='True' for r in records)
+        assert summary['source_code_edits']==sum(r['changed']=='True' for r in records)
+        assert 0<=summary['distinct_targets_after_prior_bank_and_development_check']<=summary['new_verified_pairs']-summary['development_overlap_exclusions']
+        assert summary['model_generations']==summary['optimizer_updates']==summary['official_final_accesses']==0
 
 
 if __name__=='__main__':
