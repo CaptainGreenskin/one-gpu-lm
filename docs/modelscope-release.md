@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+**065 已完成独立最终验收。** 它在 24 道新仓库题上比底座多修对 4 道，在 48 道历史仓库题上多修对 8 道。单轮函数回归通过 4/9，发布要求 9/9。077 已核验 69 个训练来源的模型回答。078 对同一底座和 065 使用相同的调用与输出预算，检验固定的源码输出指令。065 须在两组函数开发题分别达到 17/27 和 7/9，才能进入这轮仓库开发对照。[065 最终验收](../experiments/065-observed-function-dpo/results/2026-12-01-final/) · [077 训练来源诊断](../experiments/077-native-contract-coverage/results/2026-12-02-contract-coverage/) · [078 开发对照设计](../experiments/078-function-format-transfer/)
+
 **076 进展。** 076 在原有函数开发题通过 13/27，另留开发题通过 5/9。 [结果与曲线](../experiments/076-verified-distillation-replay/results/2026-12-02-function-development/)
 
 **074 进展。** 074 在原有开发题通过 15/27，另留开发题通过 4/9。 [结果与曲线](../experiments/074-native-feedback-repairs/results/2026-12-02-function-development/)
