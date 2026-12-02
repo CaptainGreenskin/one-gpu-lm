@@ -7,3 +7,5 @@
 底座、065、076 各回答每道题一次，使用相同的提示、贪心解码和 512-token 输出上限。只要一套测试通过，就重新执行两套并报告两次结果是否一致。新用例只用于判分。该批题用于训练语料诊断，沿用三个已知来源家族。
 
 在仓库根目录执行 `python experiments/077-native-contract-coverage/report.py` 可复算已发布的逐题成绩。[固定设计](design.json) · [两套测试的执行代码](contract_study.py) · [运行时复用的单次生成器](../073-native-module-rollouts/generate.py)
+
+[实测通过数、生成耗时与曲线](results/2026-12-02-contract-coverage/)。
