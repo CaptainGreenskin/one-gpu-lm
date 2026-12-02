@@ -9,3 +9,5 @@
 在仓库根目录执行 `python3 experiments/076-verified-distillation-replay/report.py`，可以核对复验计数、教师选择规则和已经公布的结果。
 
 076 使用 15 个教师程序、47 个原有正确程序和 22 个仓库操作，完成 21 次更新。 [测量结果与曲线](results/2026-12-02-training/)
+
+076 在原有函数开发题通过 13/27，另留开发题通过 5/9。 [测量结果与曲线](results/2026-12-02-function-development/)

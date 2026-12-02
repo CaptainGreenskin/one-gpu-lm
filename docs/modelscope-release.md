@@ -1,6 +1,6 @@
 # 27B 编码模型发布目标
 
-**076 进展。** 076 使用 15 个教师程序、47 个原有正确程序和 22 个仓库操作，完成 21 次更新。 [结果与曲线](../experiments/076-verified-distillation-replay/results/2026-12-02-training/)
+**076 进展。** 076 在原有函数开发题通过 13/27，另留开发题通过 5/9。 [结果与曲线](../experiments/076-verified-distillation-replay/results/2026-12-02-function-development/)
 
 **074 进展。** 074 在原有开发题通过 15/27，另留开发题通过 4/9。 [结果与曲线](../experiments/074-native-feedback-repairs/results/2026-12-02-function-development/)
 
