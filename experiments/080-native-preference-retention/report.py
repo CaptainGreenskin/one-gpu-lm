@@ -8,7 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from objective import schedule, token_positions
-from paired import gate, paired
+from paired import gate, language_scores, paired
 
 
 def check_rules():
@@ -54,6 +54,26 @@ def output_checks(rules):
         assert len(records) == summary['training_occurrences'] == registration['training_records']
         assert sum(r['tokens'] for r in records) == registration['input_tokens']
         assert sum(r['supervised_tokens'] for r in records) == registration['supervised_tokens']
+        from pair_profile import summarize
+        with (file.parent/'preference-pairs.csv').open(newline='') as stream:
+            profiles = summarize(list(csv.DictReader(stream)))
+        assert profiles == json.loads((file.parent/'preference-profile.json').read_bytes())
+        assert profiles['all']['pairs'] == registration['counts']['correction']
+        with (file.parent/'post-update.csv').open(newline='') as stream:
+            diagnostics=list(csv.DictReader(stream))
+        assert len(diagnostics)==sum(registration['counts'].values())
+        pairs=[v for v in diagnostics if v['kind']=='correction']
+        assert all(math.isclose(float(v['final_margin'])-float(v['parent_margin']),float(v['margin_change'])) for v in pairs)
+        post=summary['post_update_training_only']
+        from statistics import median
+        assert len(pairs)==post['pairs']==registration['counts']['correction']
+        assert sum(float(v['margin_change'])>0 for v in pairs)==post['preference_margins_increased']
+        assert median(float(v['margin_change']) for v in pairs)==post['median_margin_change']
+        for kind in ('program','repository'):
+            anchors=[v for v in diagnostics if v['kind']==kind]
+            assert len(anchors)==registration['counts'][kind]
+            assert all(0<int(v['positions'])<=rules['recipe']['anchor_positions'] for v in anchors)
+            assert median(float(v['final_forward_kl']) for v in anchors)==post['median_anchor_kl'][kind]
         for i,update in enumerate(updates,1):
             micro = [r for r in records if r['update'] == i]
             assert update['step'] == i and update['records'] == len(micro)
@@ -68,6 +88,9 @@ def output_checks(rules):
         panels = paired(rows)
         actual = json.loads((file.parent/'summary.json').read_bytes())
         assert panels == actual['panels'] and gate(panels,rules['development']['function_gate']) == actual['function_gate_passed']
+        with (file.parent/'language-scores.csv').open(newline='') as stream:
+            lang = list(csv.DictReader(stream))
+        assert lang==[{k:str(v) for k,v in row.items()} for row in language_scores(rows)]
         assert actual['new_model_calls'] == 48 and actual['previous_matched_controls'] == 96
         assert actual['official_final_accesses'] == 0
 

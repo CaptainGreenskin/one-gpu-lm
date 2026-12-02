@@ -1,0 +1,37 @@
+{
+  "unique_inputs": {
+    "program": 57,
+    "correction": 26,
+    "repository": 22
+  },
+  "training_occurrences": 105,
+  "optimizer_steps": 13,
+  "started_epoch": 1796191148.972817,
+  "finished_epoch": 1796191475.6026604,
+  "optimization_seconds": 171.33132369699888,
+  "elapsed_seconds": 326.62984347343445,
+  "peak_allocated_bytes": 61475035648,
+  "peak_reserved_bytes": 63514345472,
+  "telemetry": {
+    "samples": 65,
+    "errors": 0,
+    "thread_stopped": true
+  },
+  "recorded_peak_program_kl": 0.024435122264549136,
+  "recorded_peak_repository_kl": 0.0006728586740791798,
+  "training_protocol_sha256": "6c459b14d1ec8e2a2d18180a560ec18bcea379f534af92adfca5e2932fedf9e4",
+  "training_integrity_sha256": "a94df2e373a4788ac4d96aba3b1ea7f7adcc5aafb0befafab23da5b86003b7fc",
+  "post_update_training_only": {
+    "preference_margins_increased": 26,
+    "pairs": 26,
+    "median_margin_change": 7.501474380493164,
+    "median_anchor_kl": {
+      "program": 0.004431454464793205,
+      "repository": 2.175936424464453e-05
+    }
+  },
+  "independently_restored": true,
+  "development_results_at_training": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}

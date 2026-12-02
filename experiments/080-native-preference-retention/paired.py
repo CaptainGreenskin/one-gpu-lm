@@ -51,3 +51,21 @@ def paired(rows, models=MODELS):
 
 def gate(panels,thresholds):
     return all(panels[s]['models']['080']['passed']>=n for s,n in thresholds.items())
+
+
+def language_scores(rows):
+    """Descriptive breakdown on the same requests; the gate remains defined by cohort."""
+    paired(rows)
+    observations={(r['suite'],int(r['slot']),r['model']):truth(r['passed']) and truth(r['native_replay_agrees']) for r in rows}
+    tags={(r['suite'],int(r['slot'])):r['language'] for r in rows}
+    groups={'all':tuple(SUITES),'existing':('initial','composed','independent'),'fresh':('fresh',),'transfer':('transfer',)}
+    records=[]
+    for cohort,suites in groups.items():
+        for language in sorted(set(tags.values())):
+            keys=[k for k,l in tags.items() if l==language and k[0] in suites]
+            solved={m:{k for k in keys if observations[(*k,m)]} for m in MODELS}
+            records.append({'cohort':cohort,'language':language,'tasks':len(keys),'base_passed':len(solved['base']),
+                            'parent_passed':len(solved['065']),'candidate_passed':len(solved['080']),
+                            'gains_vs_parent':len(solved['080']-solved['065']),'regressions_vs_parent':len(solved['065']-solved['080']),
+                            'gains_vs_base':len(solved['080']-solved['base']),'regressions_vs_base':len(solved['base']-solved['080'])})
+    return records
