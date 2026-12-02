@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 080 · 修正错答时保留已有行为 | [真实偏好对与保留旧行为的对照](../experiments/080-native-preference-retention/) |
 | 079 · 收集 065 的真实模块错误 | [95 道原生训练题的单次生成与双重复判](../experiments/079-native-error-collection/) |
 | 078 · 要求只返回源码能修对更多函数吗？ | [065 和底座的开发对照](../experiments/078-function-format-transfer/) |
 | 077 · 原有测试漏过了哪些实现错误？ | [同一批代码的原生用例与边界测试](../experiments/077-native-contract-coverage/) |

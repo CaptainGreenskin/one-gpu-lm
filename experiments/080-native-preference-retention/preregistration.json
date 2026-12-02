@@ -1,0 +1,59 @@
+{
+  "experiment": "080-native-preference-retention",
+  "source_registration_commit": "471ff1b7d5e616d3999b8d4a1f25369bd0f9bb65",
+  "source_design_sha256": "09e23daa502d0697cedf7d0ffa2c7d2ffa614543c593035448a3a3efe00b3b2c",
+  "parent": "065",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "corrections": "All 079 completions ending at EOS before 512 tokens whose two real executions agree on test_failure. Use the passing source reference and the exact served negative token IDs on the original prompt.",
+  "program_anchors": "All 079 complete, exactly twice passing 065 continuations, preserving their native prefix and generated token IDs. If none, use the 47 independently restored and fully passing 065 programs already registered in 076.",
+  "repository_anchors": "All 22 executed, distinct repository actions from the previously audited 076 intake. Restore the original dialogue format and masked labels from its 062 training episodes.",
+  "empty_corrections": "If there are zero qualifying pairs, publish that measured result and make no optimizer update from these data.",
+  "order": "Sort the IDs in each cohort using SHA-256 with the prefix native-retention-080-v1/. Consume each correction once in batches of two. Distribute anchors round-robin across steps. Cycle a pool only if it has fewer rows than steps.",
+  "objective": "DPO with the starting 065 reference margin plus forward KL to the frozen initial 065 conditional probabilities. Each anchor uses its original teacher-forced prefix. Average KL over positions within an anchor, then average anchors separately within program and repository groups. Each group receives half the KL weight.",
+  "probabilities": "Per sampled causal position, use the initial top 32 next tokens as distinct categories and the entire remaining vocabulary as one category. Compute its log mass by masked logsumexp. Include the first and last predictor positions and use integer-spaced positions between them.",
+  "recipe": {
+    "epochs": 1,
+    "pairs_per_update": 2,
+    "anchor_positions": 16,
+    "top_k": 32,
+    "kl_weight": 12.0,
+    "learning_rate": 4e-06,
+    "beta": 0.1,
+    "max_grad_norm": 1.0,
+    "seed": 101,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0
+  },
+  "development": {
+    "condition": "code_only",
+    "controls_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+    "controls_sha256": "5a0631916ec9351f5460c506ad103192794f5ad04378e1a957d8ed1992c409ec",
+    "request_builder_sha256": "d16772a52bfc52a07a37a7fdbd7d593c1f1fcdec9d3d7aa031a2cffde597b3b3",
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "cohorts": {
+      "initial": 6,
+      "composed": 12,
+      "independent": 9,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "comparison": "Use identical 078 function payloads and native graders for base, 065, and the single final 080 adapter. Report paired gains and losses on each cohort, and the 12 transfer functions separately. No retrial or best checkpoint selection.",
+    "repository_gate": "Use the existing matched six-repository development gate only after both function gates pass."
+  },
+  "official": "Previously scored final cases remain ineligible as a new independent final. A newly admitted final may open only after development passes; retain the established release criteria.",
+  "optimizer_updates_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
