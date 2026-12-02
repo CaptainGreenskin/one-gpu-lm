@@ -9,3 +9,20 @@
 在仓库根目录执行 `python3 experiments/078-function-format-transfer/report.py` 可复算已经公开的配对结果。[冻结的指令、预算和门槛](design.json) · [执行与复判代码](study.py)
 
 [下一次独立仓库验收的来源筛查](independent-source-screen.json)仅核对仓库身份、许可和提交历史。候选来源的顺序已固定，正式终测题仍待准入。
+
+## 用自己的函数题试两种格式
+
+把题面存成 UTF-8 文件，在仓库根目录生成两份请求。脚本保留输入文件的空白和换行，从已登记的设计读取指令与预算。
+
+```bash
+python3 experiments/078-function-format-transfer/request.py original < question.txt > original.json
+python3 experiments/078-function-format-transfer/request.py code_only < question.txt > code-only.json
+```
+
+已经启动本项目本地推理后端时，指定它的 Unix socket、请求日志目录，以及本次调用独有的名字。答案会写到标准输出。对照两种格式时各发送一次，给两次请求各取一个名字。
+
+```bash
+python3 experiments/078-function-format-transfer/request.py code_only \
+  --socket /path/to/backend.sock --journal /path/to/requests \
+  --run-id my-function-code-only < question.txt
+```
