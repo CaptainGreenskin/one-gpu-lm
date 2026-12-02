@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 085 · 共同学会多处修正 | [完整程序与经过执行核验的改动](../experiments/085-verified-edit-supervision/) |
 | 084 · 部署提示下的训练错答 | [实际函数接口与可执行教师示范](../experiments/084-serving-aligned-functions/) |
 | 083 · 两种正确程序的对照 | [同一批错答上的局部修正与上游参考实现](../experiments/083-matched-native-corrections/) |
 | 082 · 多语言训练错答 | [17 个新增原生模块的固定预算采集](../experiments/082-multilingual-native-errors/) |
