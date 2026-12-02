@@ -11,3 +11,5 @@
 [实际训练损失与恢复证据](results/2026-12-02-training/)。
 
 [逐题开发对照和曲线](results/2026-12-02-function-development/)。
+
+[两遍训练的逐题得失与成本对照](results/2026-12-02-function-development/replay-comparison.md)。

@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+088 用 6 份入参修复示范替换 12 次旧程序回放。开发成绩为原有题 18/27、另留题 5/9、迁移题 5/12。本轮止于函数开发验收。 [与 085 的逐题得失](../experiments/088-interface-demonstration-replay/results/2026-12-02-function-development/replay-comparison.md)
+
 087 在 14 道训练题上重放了原有代码。仅修正函数接收入参的方式，通过数从 5/14 增至 11/14，原先通过的 5 道全部保住。6 对经执行验证的修复已进入训练样本库。 [原程序与修复后的逐题实测](../experiments/087-call-contract-repairs/results/2026-12-02-paired-replay/)
 
 086 从 065 重新训练一遍，原有题、另留题和迁移题分别通过 19/27、4/9、7/12。本轮止于函数开发验收。 [0、15、30 步的实际对照](../experiments/086-verified-edit-dose/results/2026-12-02-function-development/dose-response.md)
