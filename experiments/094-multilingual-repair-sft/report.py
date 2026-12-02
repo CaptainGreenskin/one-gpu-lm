@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import runpy
 from collections import Counter
 from pathlib import Path
 
@@ -95,6 +96,10 @@ def validate():
         assert summary['groups']==fit_summary(rows)
         assert summary['groups']['reserved']['parent_full']==3
         assert summary['new_model_calls']==20 and summary['official_final_accesses']==summary['optimizer_updates']==0
+
+    for p in ROOT.glob('results/*/checkpoint-history.md'):
+        render = runpy.run_path(str(ROOT/'checkpoint_history.py'))['render']
+        assert render(ROOT.parents[1]) == p.read_text(encoding='utf-8')
 
 
 if __name__=='__main__':
