@@ -13,3 +13,5 @@
 [两组权重与底座、065 的完整开发对照](results/2026-12-02-function-development/)。
 
 [同一批训练题从头生成后的真实通过数](results/2026-12-02-training-probe/)。
+
+[逐块验证局部修正的必要改动](results/2026-12-02-training-probe/repair-components.md)。

@@ -98,6 +98,24 @@ def validate():
                 assert full==(row['full']=='True')
                 stats['full']+=int(full)
             assert summary['models'][m]==stats
+    for path in ROOT.glob('results/*/repair-components.csv'):
+        from itertools import combinations
+        with path.open(newline='') as stream:
+            rows = list(csv.DictReader(stream))
+        for slot in range(1, 9):
+            observations = [r for r in rows if int(r['slot']) == slot]
+            blocks = int(observations[0]['blocks'])
+            subsets = {subset for n in range(blocks + 1) for subset in combinations(range(1, blocks + 1), n)}
+            measured = {}
+            for r in observations:
+                selected = tuple(int(i) for i in r['included'].split('+') if i)
+                assert int(r['blocks']) == blocks and selected not in measured
+                full = (r['stable'] == 'True' and r['native'] == 'pass' and r['extra_status'] == 'scored'
+                        and int(r['extra_passed']) == int(r['extra_cases']))
+                assert full == (r['full'] == 'True')
+                measured[selected] = full
+            assert measured.keys() == subsets and not measured[()] and measured[tuple(range(1, blocks + 1))]
+        assert {int(r['slot']) for r in rows} == set(range(1, 9))
 
 
 if __name__=='__main__':
