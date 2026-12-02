@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+075 用同一底座解 13 道此前一直修不对的训练题。直接回答得到 0 份合格示范，开启低强度推理得到 4 份。076 用两种模式在全部 29 题中得到的 15 个正确程序继续训练，另加入 47 个 065 做对的程序和 22 个仓库操作。36 道同预算开发题中，076 做对 18 道，底座和 065 各做对 21 道。相对 065，076 新做对 1 道，退步 4 道，止于开发验收。[教师示范与采集成本](experiments/075-verified-teacher-programs/results/2026-12-02-teacher-hardware/) · [076 训练曲线](experiments/076-verified-distillation-replay/results/2026-12-02-training/) · [开发题逐题对照](experiments/076-verified-distillation-replay/results/2026-12-02-function-development/)
+
 072 用 88 个通过上游原生测试的模块和 32 段仓库操作继续训练。原有 27 道函数开发题通过 15 道，另 9 道通过 3 道，低于预定的 17 道和 7 道。与 065 逐题对照，072 新做对 2 道，退步 5 道。[完整对照和曲线](experiments/072-native-api-curriculum/results/2026-12-02-function-development/) · [前 18 题中改变结论的四道题](experiments/072-native-api-curriculum/results/2026-12-02-function-development/changed-answers.md)
 
 069 尝试把看到反例后写对的代码蒸馏到单轮回答中。36 道同预算函数开发题中，底座和 065 各通过 21 道，069 通过 17 道。相对 065，069 新做对 2 道、退步 6 道，本轮止于开发验收。[069 配对结果及曲线](experiments/069-grounded-function-distillation/results/2026-12-01-function-development/)
