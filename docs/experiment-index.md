@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 090 · 底座与 088 共用调用说明 | [完整函数开发集、统一预算和发布门槛](../experiments/090-matched-input-contract-development/) |
 | 089 · 训练题的输入接口是否清楚 | [原题、统一说明和明确字段的配对测量](../experiments/089-function-input-contracts/) |
 | 088 · 固定更新预算引入入参修复示范 | [108 条原样保留，12 次回放换入真实修复](../experiments/088-interface-demonstration-replay/) |
 | 087 · 从错误程序收集入参修复示范 | [对同一份答卷做最小改动并重新执行](../experiments/087-call-contract-repairs/) |

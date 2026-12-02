@@ -1,0 +1,64 @@
+{
+  "cohorts": {
+    "paired": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "088": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "088": "de50edaebe9598d20df039aaa0eaae8d6122e169e3d8d07c9348a05a7d5b0fd2"
+      },
+      "inputs_sha256": "420acaadcdbb688ffeef2a8efc16869c49e107f9e30713a46090a07ff55f61fd",
+      "fixtures_sha256": "c3cc726a0785b2df2113841e2f6d06ee9c8bf15c06217fe23ae5823b009f6afd",
+      "requests": {
+        "base": 34,
+        "088": 34
+      },
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "format_study.py": "a918d9f64df2d18d210571e0f29cf1f951734951d0a2854c8d43363a00a24f83",
+        "contract_wording.py": "340c752852ca9f5f1822828b85fe417737a8622526c9440ad6469a01eb098dc1",
+        "fit_study.py": "a93735d8bdcc4cad6202bd0b7713fe5aab06ce4ff9b2e350cc0c2e7105177325"
+      },
+      "code_only_suffix": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests.",
+      "official_final_accesses": 0
+    }
+  },
+  "model_weights": "Existing restored 088 LoRA and the original unmodified base.",
+  "prior_training_result_commit": "0115f8597625f5e8b5c0ac79104337676b6ea7bb",
+  "control_study_registration": "1c30f0e6533165509e89c44440b3ce9981228c65",
+  "original_base_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+  "original_candidate_commit": "1bf091db41ee835445418c67b3fd9b3764474adc",
+  "restored_cpp_scores_sha256": "413c916a01a016043c37fd265f9b33eebc088fbc799cde037100d74121021b1f",
+  "original_scores_sha256": "a8a08957c3537881fdfddb4cf93750f4d56ba0a28f014793db1e3d5f3a416454",
+  "independent_token_encoding_sha256": "2c333df4f853b17deb25b673034fc091b0689be1f4448010d0fc9f43041dfd9c",
+  "restored_cpp_answers": 28,
+  "new_model_calls": 68,
+  "function_thresholds": {
+    "existing": 17,
+    "fresh": 7
+  },
+  "development_groups": {
+    "existing": 27,
+    "fresh": 9,
+    "transfer": 12
+  },
+  "protocol": "Use the exact general sentence from experiment 089 for all Python and JavaScript single-function tasks. Add zero field names or examples. For C++ use the original source-only vector function prompt and both original native replays. Repository tool calls use the frozen repository policy for both arms.",
+  "budgets": {
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "native_replays_per_answer": 2
+  },
+  "decision": "Report every panel and original-vs-new and base-vs-candidate paired changes. A minimum of 17/27 and 7/9 enables the existing matched 360-rollout repository development comparison. Only passing complete development enables a genuinely new final.",
+  "new_optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
