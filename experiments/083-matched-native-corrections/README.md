@@ -11,3 +11,5 @@
 [两组实际训练成本、偏好曲线与恢复结果](results/2026-12-02-training/)。
 
 [两组权重与底座、065 的完整开发对照](results/2026-12-02-function-development/)。
+
+[同一批训练题从头生成后的真实通过数](results/2026-12-02-training-probe/)。
