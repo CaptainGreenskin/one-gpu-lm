@@ -1,0 +1,91 @@
+{
+  "groups": {
+    "cpp": {
+      "tasks": 9,
+      "outcomes": {
+        "pass": 6,
+        "test_failure": 1,
+        "execution_failure": 2,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 6,
+      "observed_test_failures_with_reference": 1,
+      "at_output_limit": 0
+    },
+    "javascript": {
+      "tasks": 16,
+      "outcomes": {
+        "pass": 15,
+        "test_failure": 1,
+        "execution_failure": 0,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 15,
+      "observed_test_failures_with_reference": 1,
+      "at_output_limit": 0
+    },
+    "python": {
+      "tasks": 70,
+      "outcomes": {
+        "pass": 36,
+        "test_failure": 25,
+        "execution_failure": 9,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 36,
+      "observed_test_failures_with_reference": 24,
+      "at_output_limit": 10
+    },
+    "all": {
+      "tasks": 95,
+      "outcomes": {
+        "pass": 57,
+        "test_failure": 27,
+        "execution_failure": 11,
+        "empty": 0,
+        "coverage_mismatch": 0
+      },
+      "unstable_native_replay": 0,
+      "verified_parent_successes": 57,
+      "observed_test_failures_with_reference": 26,
+      "at_output_limit": 10
+    }
+  },
+  "model_calls": 95,
+  "native_replays_of_generated_programs": 190,
+  "started_utc": "2026-12-02T04:50:06.893264+00:00",
+  "finished_utc": "2026-12-02T05:55:54.557383+00:00",
+  "hardware": {
+    "samples": 775,
+    "last_collector_samples": 775,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T04:50:48.482742+00:00",
+    "sampled_until_utc": "2026-12-02T05:55:51.019587+00:00",
+    "sample_span_seconds": 3902.536845,
+    "median_gap_seconds": 5.042196,
+    "max_gap_seconds": 5.049273,
+    "sample_means": {
+      "temperature_c": 45.66451612903226,
+      "power_w": 188.6706064516129,
+      "utilization_percent": 31.894193548387097,
+      "memory_used_mib": 53458.04129032258
+    },
+    "peaks": {
+      "temperature_c": 47.0,
+      "power_w": 198.46,
+      "utilization_percent": 34.0,
+      "memory_used_mib": 53623.0
+    }
+  },
+  "private_answer_archive_sha256": "3b9c531212e993d8842f1cc254b314438fe21b0d5bb754bb309575bc2df4aaeb",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
