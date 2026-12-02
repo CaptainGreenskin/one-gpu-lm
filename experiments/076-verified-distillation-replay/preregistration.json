@@ -1,0 +1,60 @@
+{
+  "experiment": "076-verified-distillation-replay",
+  "parent": "065",
+  "parent_development_commit": "213dc3c9ddfbedccbac265b7ad16bdff558193ad",
+  "reference_result": "experiments/074-native-feedback-repairs/results/2026-12-02-function-development/summary.json",
+  "teacher_design_commit": "0196ac28a978e4c31441764ed15b676a9109de3a",
+  "teacher_design_sha256": "05b17bf08e37b89020cd9f4bcb5be7269d695262adb98e92538b6159f60cca9a",
+  "teacher_selection": "Use every training task with an admissible 075 final program, at most one per task. When both qualify, hash the original numeric slot and alternate by the low bit of the first digest byte.",
+  "teacher_mode_tie_salt": "one-gpu-lm/076/v1/",
+  "retained_programs": 47,
+  "retained_languages": {
+    "javascript": 18,
+    "python": 22,
+    "cpp": 7
+  },
+  "native_tests_reexecuted": 661,
+  "parent_program_archive_sha256": "819700a49f09b68c19c2d0163f2e6217bdc24e5ac24a922bca633f52eff7da42",
+  "parent_native_worker_sha256": "d3634ee79f2001ed76bcaa09010b36687f84d1a92ccbd1a09ebe5cf212ebc6c4",
+  "parent_training_source_sha256": "e1edde2e911f77f7eb1ed8d863deef3df09d01bd3e95360812b10a57263b75bc",
+  "retention_target": "Use the exact successful 065 token IDs through EOS, masking the original serving prefix. Replay every admitted parent program once.",
+  "repository_replay": "Use unique previously executed 062 training episodes and their exact old labels. Fill four-record updates with at most three function examples, interleaving languages proportionally.",
+  "student_inputs": "Original standalone task only for every function. Teacher reasoning and feedback are excluded from student labels.",
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "epochs": 1,
+  "selection": "One 065-initialized adapter at the end of the registered pass.",
+  "development": {
+    "parent": "065",
+    "base": "frozen same-profile 27B",
+    "development_decoding": "greedy",
+    "per_task_requests_per_model": 1,
+    "max_input_tokens": 8192,
+    "max_new_tokens": 512,
+    "existing_functions": 27,
+    "minimum_existing_passed": 17,
+    "separate_functions": 9,
+    "minimum_separate_passed": 7,
+    "repository_if_both_functions_pass": {
+      "families": 6,
+      "tasks": 60,
+      "repeats": 3,
+      "arms": 2,
+      "minimum_improvement_points": 10,
+      "family_bootstrap_lower_bound_must_be_positive": true,
+      "maximum_family_drop_points": 10
+    },
+    "official_final": "Use a new sealed independent test after both development gates. The 065 official test has already been used.",
+    "source": "Reuse exact witnessed control inputs and budgets; generate the candidate on each function."
+  },
+  "repository_and_official_final": "Keep the existing two development gates, independent unused official final and public release criteria.",
+  "optimizer_updates_at_preregistration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
