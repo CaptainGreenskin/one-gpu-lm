@@ -1,0 +1,54 @@
+{
+  "cohorts": {
+    "paired": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "088": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "088": "de50edaebe9598d20df039aaa0eaae8d6122e169e3d8d07c9348a05a7d5b0fd2"
+      },
+      "requests": {
+        "088": 28
+      },
+      "inputs_sha256": "6553e2157feaa1cf92bcfe54a253457b07085313ec17736c19ea59ee90bd22a5",
+      "fixtures_sha256": "cd563cdf5add1e2d5fbbaac06885c7f82094b41167ac892cf83fcc70ac7e4907",
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "340c752852ca9f5f1822828b85fe417737a8622526c9440ad6469a01eb098dc1"
+      },
+      "official_final_accesses": 0
+    }
+  },
+  "original_answers": 14,
+  "new_model_calls": 28,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "calls_per_prompt": 1,
+  "decode": "greedy",
+  "source_commit": "6919c34c3de89562ced104b3c5d7ce4930ee5e96",
+  "prior_scope": "The 14 previously measured object-input training tasks, seven each in Python and JavaScript. All fourteen original 088 answers are reused.",
+  "strata": {
+    "taught": 6,
+    "prior_success": 5,
+    "remaining_error": 3
+  },
+  "conditions": "Keep original text. Add one shared type-neutral instruction in general. For declared append the sorted top-level field names supplied from training author metadata to the same general instruction. No example values or correct outputs are in either addition.",
+  "primary": "Absolute scores and matched gains/losses on all six previously taught repairs. Report the five originally successful and three remaining training problems separately.",
+  "limits": "Author-supplied schema is additional information. Case-derived schemas are restricted to this training-only diagnosis. No unseen task, non-object input or new weight is assessed.",
+  "order": "Original 087 source slots in order. Alternate which of the two new prompts comes first for successive tasks.",
+  "request_roster_sha256": "6ed6c86cd3d81a3a7cbce276a4621416e0c0675447e46b368e11b2e1a3ea8dbd",
+  "encoding_sha256": "0e21c9fd64909c7f68c68ad97d3af87ddd6f5911bec155ceb2704c7bd00eb273",
+  "native_replays_per_new_answer": 2,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
