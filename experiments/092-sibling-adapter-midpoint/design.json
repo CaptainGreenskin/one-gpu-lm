@@ -1,0 +1,98 @@
+{
+  "experiment": "092-sibling-adapter-midpoint",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parents": [
+    {
+      "experiment": "085-verified-edit-supervision",
+      "training_commit": "5e8ae44a90bf39173cd4f01b174d91f3ce2157fe",
+      "archive_sha256": "5df5c22c3a24ab5137a5f9358d8250a33a5c0720832558660e8570998b0244f6",
+      "adapter_files_sha256": {
+        "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+        "adapter_model.safetensors": "06d9459cd97c9d813faa58a1dc983380fa1cc1fa047e10490d5fd2b041644c96"
+      },
+      "shared_parent": {
+        "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+        "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+      }
+    },
+    {
+      "experiment": "088-interface-demonstration-replay",
+      "training_commit": "e8a29522c437dd0dffb3bf7d987343f1a4b697c4",
+      "archive_sha256": "19cc7e9458a227480715e09e2f27279288e821abdd427125e7f7c291b0efab4a",
+      "adapter_files_sha256": {
+        "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+        "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+      },
+      "shared_parent": {
+        "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+        "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+      }
+    }
+  ],
+  "coefficients": [
+    0.5,
+    0.5
+  ],
+  "rank": 8,
+  "lora_alpha": 16,
+  "method": "Truncated SVD of the equally weighted effective LoRA updates, with an independent Frobenius error measured after reloading the stored F32 factors.",
+  "composition_source_sha256": "5f986715559f52792e73dfdf7e6e0b946b0bd4827c5f598ad0c77c7dfb85ed38",
+  "geometry": {
+    "modules": 496,
+    "rank": 8,
+    "endpoint_gap_over_midpoint_norm": 0.0744886873261385,
+    "optimal_rank_loss_over_midpoint_norm": 6.207586855985988e-05,
+    "stored_f32_error_over_midpoint_norm": 6.207587887741176e-05,
+    "stored_f32_error_over_half_endpoint_gap": 0.0016667196350399094,
+    "per_module_norm_columns": [
+      "discarded_singular_values_l2",
+      "midpoint_frobenius",
+      "endpoint_gap_frobenius",
+      "stored_error_frobenius"
+    ],
+    "per_module_norm_scope": "Unscaled B@A. Common LoRA multiplier cancels in every ratio.",
+    "per_module_sha256": "e4dae10b50c8d8d9206976a63bacdf31cb3c856cbe9b90191063fb1132e33f11"
+  },
+  "rebuilds_with_identical_bytes": 2,
+  "portable_entry_point_rebuilt": true,
+  "adapter_files_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "4dfa80a844db2541bd3a366363a5e0be954b073440545b10cea9ec694433a06c"
+  },
+  "parent_notice_union": 133,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "model_calls_at_registration": 0,
+  "reason_for_selection": {
+    "prior_paired_parent_results": "1bf091db41ee835445418c67b3fd9b3764474adc",
+    "preceding_candidate": "ac822f37c0dc30e168b4f6dea62f19a8070f46f8",
+    "development_use": "Prior development scores motivated the two endpoints. One fixed midpoint; no coefficient sweep or task-specific endpoint choice."
+  },
+  "development": {
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "groups": {
+      "existing": 27,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "matched_controls": [
+      "base",
+      "085",
+      "088"
+    ],
+    "matched_control_rows_sha256": "64abcb03f5edaee3c6b1aec98ed4570ef44c8cf7d54eb43f045c001ff0a87bf1",
+    "input_blob_sha256": "8878cc03428e10d2aaea3a0a586db536a4d32490567f2eacf349ad6d0fba3e64",
+    "fixture_blob_sha256": "4ca6eedcacdf375e12fac6148027056605bfc7ff7517981b4a253fc86096e622",
+    "calls_per_model_per_input": 1,
+    "input_tokens": 8192,
+    "output_tokens": 512,
+    "native_replays_per_answer": 2,
+    "serving": "The same 078 source-only prompts; a single candidate adapter per call."
+  },
+  "promotion": "If both function requirements pass, proceed to repository development with the same base, budgets and previously fixed criteria. A separate new final and full two-parent provenance are required for release."
+}

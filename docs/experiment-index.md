@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 092 · 同源 LoRA 等权合成 | [单适配器、同预算的开发对照](../experiments/092-sibling-adapter-midpoint/) |
 | 091 · 把可执行的示范蒸馏回原题面 | [同一 088 起点、配对开发和训练题复测](../experiments/091-original-prompt-distillation/) |
 | 090 · 底座与 088 共用调用说明 | [完整函数开发集、统一预算和发布门槛](../experiments/090-matched-input-contract-development/) |
 | 089 · 训练题的输入接口是否清楚 | [原题、统一说明和明确字段的配对测量](../experiments/089-function-input-contracts/) |
