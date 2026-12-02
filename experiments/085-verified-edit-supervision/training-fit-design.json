@@ -1,0 +1,45 @@
+{
+  "cohorts": {
+    "local_edits": {
+      "size": 8,
+      "fixtures_sha256": "340830995d584011aa9c1dcf169d8c8cdefe9da7b0a41d17ef3423e167627a50",
+      "inputs_sha256": "818f3cd05f7e4d1262bd9fd020f60480afc91520683b002ac3907c37326b33bf",
+      "workers_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+        "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+        "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+        "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a",
+        "error_study.py": "5f42999f5d5993967825e5855896f8847715056344de7725ea481a3fd8b9d3fc",
+        "source_probe.py": "66094cb6713592dcdc44d78304eedc7792e1b308c4f2cd9b8ff58c19fc2fdc46",
+        "fit_study.py": "9af1473887d0eb94454a8d8efea7ecec3e6780198b1dcc4bdc014badc6e4cef1"
+      }
+    },
+    "serving_errors": {
+      "size": 7,
+      "fixtures_sha256": "3c81db3c697b9dedd64f021470407bcca3636de95f834cc9ad5032cef4debbf9",
+      "inputs_sha256": "801677ea03ded4b219f27d3a52ab2196a43fbc4808d21267afd9d02e68189773",
+      "workers_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "9af1473887d0eb94454a8d8efea7ecec3e6780198b1dcc4bdc014badc6e4cef1"
+      }
+    }
+  },
+  "prior_source_commits": {
+    "083": "ff0e68f6bb0f265cc5e49bb9416b03064f34e9d7",
+    "084": "a7aadcb52a6cf35f79846872184d49aee7f995ce"
+  },
+  "native_and_extra_replays_per_program": 2,
+  "one_call_per_question": true,
+  "greedy": true,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "condition": "After a missed development gate, recover 085 on all 15 familiar correction inputs from scratch. No failed answer, reference or feedback in the generation request. No checkpoint or threshold selection.",
+  "new_probe_calls_at_registration": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}

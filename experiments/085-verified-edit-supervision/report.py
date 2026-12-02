@@ -55,6 +55,17 @@ def validate():
         assert passed==data['passed'] and data['new_model_calls']==48 and data['new_native_replays']==96
         assert data['function_gate_passed']==(passed['existing']['085']>=17 and passed['fresh']['085']>=7)
         assert data['official_final_accesses']==0
+    for result in ROOT.glob('results/*/program-outcomes.csv'):
+        with result.open(newline='') as stream:
+            rows=list(csv.DictReader(stream))
+        measured=read(result.parent/'summary.json')
+        assert len(rows)==measured['new_model_calls']==15 and measured['native_replays']==30
+        for group,size in measured['cohorts'].items():
+            part=[r for r in rows if r['cohort']==group]
+            assert len(part)==size and {int(r['slot']) for r in part}==set(range(1,size+1))
+            assert measured['085_passed'][group]==sum(r['all_checks_passed']==r['replay_agrees']=='True' for r in part)
+            assert measured['065_passed'][group]==0
+        assert measured['official_final_accesses']==measured['optimizer_updates']==0
 
 
 if __name__=='__main__':
