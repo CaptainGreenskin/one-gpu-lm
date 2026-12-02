@@ -1,0 +1,24 @@
+{
+  "training_label_audit": "6a60ecbc7354bc82c0e0fbebb39c595c0c59f2e6",
+  "original_commit": "af4e94e10fc386a289c7335d16440e3bb2ad54ed",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+  },
+  "original_requests": 31,
+  "planned_new_requests": 31,
+  "registered_exception_examples": 40,
+  "calls_per_request": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "decode": "greedy",
+  "intervention": "Quote the entire original exception message as a JSON string, and name its type separately. No other text, native test, execution environment or reference solution changes.",
+  "population": "All 31 originally sampled 079 training programs with exception clauses, chosen following the 079 label audit. Original outcomes were known; new answers are prospective.",
+  "primary": "Paired original/quoted strict full-suite pass, gains, losses and ties. Treat disagreeing native replays as unstable. Also report complete EOS answers, runtime errors and output limits.",
+  "activation": "Use the GPU only after a published 080 function-development gate miss. Give higher priority to the registered repository comparison if 080 passes.",
+  "new_weights": false,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
