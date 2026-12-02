@@ -1,0 +1,184 @@
+{
+  "design_commit": "193ea847330dd917139ebe000068484d72e11a32",
+  "arms": {
+    "local": {
+      "arm": "local",
+      "design_sha256": "b959f324d42f4071cb58a89c3b7547696c10b9295cfbedbe280d77231ec57952",
+      "protocol_sha256": "95954f7f6732f72ed32481804d808c7e29bbaedf907f2353c006cad348ab18bf",
+      "registered_updates": 4,
+      "training_records": 87,
+      "input_tokens": 82698,
+      "supervised_tokens": 5405,
+      "ids_sha256": "ff5a71ea0e99d928f458712280c3b70a8494873dcb394b2d9391612cd091a2ee",
+      "labels_sha256": "ff9ec8b3662eb871680e122b20d6f0df88769bd50b9c13f916332cd12569b6aa",
+      "orders_sha256": "a6d6a034d53895f06d19b5ec4216998bdda078c96d7a5bdba0d567e0a4341191",
+      "paired_negative_sequences_sha256": "68477440b23492b08181309d9a9b39caa458e05a25f163be4bef68d2b3a05a54",
+      "encoded_anchors_sha256": "57f40c95b4df5c644a2436b8432ccb63549ffc5d1c6df70ad225a0f44f687f42",
+      "pair_lengths": [
+        {
+          "slot": 1,
+          "source_study": "079",
+          "source_slot": 10,
+          "language": "python",
+          "input_tokens": 69,
+          "negative_tokens": 439,
+          "positive_tokens": 429
+        },
+        {
+          "slot": 2,
+          "source_study": "079",
+          "source_slot": 26,
+          "language": "python",
+          "input_tokens": 65,
+          "negative_tokens": 153,
+          "positive_tokens": 155
+        },
+        {
+          "slot": 3,
+          "source_study": "079",
+          "source_slot": 35,
+          "language": "python",
+          "input_tokens": 90,
+          "negative_tokens": 357,
+          "positive_tokens": 374
+        },
+        {
+          "slot": 4,
+          "source_study": "079",
+          "source_slot": 59,
+          "language": "python",
+          "input_tokens": 110,
+          "negative_tokens": 264,
+          "positive_tokens": 271
+        },
+        {
+          "slot": 5,
+          "source_study": "079",
+          "source_slot": 63,
+          "language": "python",
+          "input_tokens": 79,
+          "negative_tokens": 243,
+          "positive_tokens": 248
+        },
+        {
+          "slot": 6,
+          "source_study": "079",
+          "source_slot": 68,
+          "language": "cpp",
+          "input_tokens": 77,
+          "negative_tokens": 105,
+          "positive_tokens": 115
+        },
+        {
+          "slot": 7,
+          "source_study": "079",
+          "source_slot": 83,
+          "language": "cpp",
+          "input_tokens": 82,
+          "negative_tokens": 259,
+          "positive_tokens": 263
+        },
+        {
+          "slot": 8,
+          "source_study": "082",
+          "source_slot": 2,
+          "language": "javascript",
+          "input_tokens": 79,
+          "negative_tokens": 233,
+          "positive_tokens": 233
+        }
+      ]
+    },
+    "reference": {
+      "arm": "reference",
+      "design_sha256": "b959f324d42f4071cb58a89c3b7547696c10b9295cfbedbe280d77231ec57952",
+      "protocol_sha256": "2392e6bd03f6ee7c242d98d78b3fbf4dcc05886296345f831f61cb10bd0df3c8",
+      "registered_updates": 4,
+      "training_records": 87,
+      "input_tokens": 81625,
+      "supervised_tokens": 4332,
+      "ids_sha256": "e6f561ab275231bcdb12e9db57453debb5c3e34fc38b74bbac006a126e4d7632",
+      "labels_sha256": "82ddb92d2a53cdca560e2498adb89e1650ed2b02fb7271f9c7512251586e728d",
+      "orders_sha256": "a6d6a034d53895f06d19b5ec4216998bdda078c96d7a5bdba0d567e0a4341191",
+      "paired_negative_sequences_sha256": "68477440b23492b08181309d9a9b39caa458e05a25f163be4bef68d2b3a05a54",
+      "encoded_anchors_sha256": "57f40c95b4df5c644a2436b8432ccb63549ffc5d1c6df70ad225a0f44f687f42",
+      "pair_lengths": [
+        {
+          "slot": 1,
+          "source_study": "079",
+          "source_slot": 10,
+          "language": "python",
+          "input_tokens": 69,
+          "negative_tokens": 439,
+          "positive_tokens": 180
+        },
+        {
+          "slot": 2,
+          "source_study": "079",
+          "source_slot": 26,
+          "language": "python",
+          "input_tokens": 65,
+          "negative_tokens": 153,
+          "positive_tokens": 65
+        },
+        {
+          "slot": 3,
+          "source_study": "079",
+          "source_slot": 35,
+          "language": "python",
+          "input_tokens": 90,
+          "negative_tokens": 357,
+          "positive_tokens": 148
+        },
+        {
+          "slot": 4,
+          "source_study": "079",
+          "source_slot": 59,
+          "language": "python",
+          "input_tokens": 110,
+          "negative_tokens": 264,
+          "positive_tokens": 91
+        },
+        {
+          "slot": 5,
+          "source_study": "079",
+          "source_slot": 63,
+          "language": "python",
+          "input_tokens": 79,
+          "negative_tokens": 243,
+          "positive_tokens": 53
+        },
+        {
+          "slot": 6,
+          "source_study": "079",
+          "source_slot": 68,
+          "language": "cpp",
+          "input_tokens": 77,
+          "negative_tokens": 105,
+          "positive_tokens": 106
+        },
+        {
+          "slot": 7,
+          "source_study": "079",
+          "source_slot": 83,
+          "language": "cpp",
+          "input_tokens": 82,
+          "negative_tokens": 259,
+          "positive_tokens": 115
+        },
+        {
+          "slot": 8,
+          "source_study": "082",
+          "source_slot": 2,
+          "language": "javascript",
+          "input_tokens": 79,
+          "negative_tokens": 233,
+          "positive_tokens": 257
+        }
+      ]
+    }
+  },
+  "optimizer_updates_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
