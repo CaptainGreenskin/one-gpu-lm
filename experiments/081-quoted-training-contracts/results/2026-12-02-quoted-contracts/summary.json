@@ -1,0 +1,55 @@
+{
+  "paired": {
+    "paired_tasks": 31,
+    "original_passes": 13,
+    "quoted_passes": 16,
+    "gains": 3,
+    "losses": 0,
+    "both_pass": 13,
+    "both_fail": 15
+  },
+  "original_outcomes": {
+    "pass": 13,
+    "test_failure": 13,
+    "execution_failure": 5
+  },
+  "quoted_outcomes": {
+    "pass": 16,
+    "execution_failure": 3,
+    "test_failure": 12
+  },
+  "original_limits": 6,
+  "quoted_limits": 3,
+  "original_ended_in_budget": 25,
+  "quoted_ended_in_budget": 28,
+  "new_model_calls": 31,
+  "native_replays_of_new_answers": 62,
+  "hardware": {
+    "samples": 188,
+    "last_collector_samples": 188,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T06:54:17.436781+00:00",
+    "sampled_until_utc": "2026-12-02T07:10:00.256224+00:00",
+    "sample_span_seconds": 942.819443,
+    "median_gap_seconds": 5.042134,
+    "max_gap_seconds": 5.048984,
+    "sample_means": {
+      "temperature_c": 41.287234042553195,
+      "power_w": 179.03409574468085,
+      "utilization_percent": 29.97872340425532,
+      "memory_used_mib": 53011.34574468085
+    },
+    "peaks": {
+      "temperature_c": 44.0,
+      "power_w": 201.68,
+      "utilization_percent": 36.0,
+      "memory_used_mib": 53625.0
+    }
+  },
+  "started_utc": "2026-12-02T06:53:35.261399+00:00",
+  "finished_utc": "2026-12-02T07:10:02.119343+00:00",
+  "answer_archive_sha256": "2f5049d31391b59ef4daa2c980848233bda475b362539adf2d60bda9ad86da70",
+  "official_final_accesses": 0,
+  "optimizer_updates": 0
+}
