@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+086 从 065 重新训练一遍，原有题、另留题和迁移题分别通过 19/27、4/9、7/12。本轮止于函数开发验收。 [0、15、30 步的实际对照](experiments/086-verified-edit-dose/results/2026-12-02-function-development/dose-response.md)
+
 085 使用经过执行验证的完整程序和改动位置进行监督。另留开发题通过 7/9，其中 2 道此前五套权重都失败。原有题通过 16/27，迁移题通过 5/12。085 未达到函数开发门槛，本轮止于开发阶段。 [六套权重的同预算成绩](experiments/085-verified-edit-supervision/results/2026-12-02-function-development/checkpoint-history.md) · [真实训练成本](experiments/085-verified-edit-supervision/results/2026-12-02-training/) · [部署格式的训练错答](experiments/084-serving-aligned-functions/results/2026-12-02-serving-collection/)
 
 083 在同一批错答上分别训练了两组 27B LoRA。局部修正组在原有、另留和迁移题上分别通过 18/27、5/9、7/12。48 道题中，仅局部修正组通过 0 道，仅上游参考组通过 0 道。局部修正组未通过函数开发门槛，本轮在开发阶段收尾。 [两种示范的逐题对照](experiments/083-matched-native-corrections/results/2026-12-02-function-development/target-comparison.md) · [开发对照与曲线](experiments/083-matched-native-corrections/results/2026-12-02-function-development/) · [训练与恢复](experiments/083-matched-native-corrections/results/2026-12-02-training/) · [8 道训练错题再生成](experiments/083-matched-native-corrections/results/2026-12-02-training-probe/)
