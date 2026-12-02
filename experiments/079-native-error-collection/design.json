@@ -1,0 +1,46 @@
+{
+  "fixtures_sha256": "ca0c79e565384a621d7ce414ab872786d2ef5516a9818bf11aee6241c02b4cd6",
+  "inputs_sha256": "bf6697a65877be3fd5e4b8c56358a7c9bba2d93d0b4af7c3644fcce2f8db692d",
+  "training_reserve_sha256": "d526211e84bc6a4c4df2e36a8d34271bb880e1914b6e98907776beaccf97b0ed",
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a",
+    "error_study.py": "5f42999f5d5993967825e5855896f8847715056344de7725ea481a3fd8b9d3fc"
+  },
+  "languages": {
+    "python": 70,
+    "cpp": 9,
+    "javascript": 16
+  },
+  "verified_native_cases": 771,
+  "requests": {
+    "065": 95
+  },
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb"
+  },
+  "previous_function_result_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+  "credits_per_task": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "model_calls_at_registration": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "reference_control_replay_sha256": "ec08377e8ecee7551986d5ea7f2233e70509187babc4db0885c266f2cfff717b",
+  "correction_rule": "Keep a real, identical native test failure on two executions and a full source reference, when the served program ended at EOS before the output limit. Keep compiler, runner, coverage and truncation outcomes separate.",
+  "retention_rule": "Keep real parent successes when the entire native suite passes twice and generation ended at EOS before the output limit.",
+  "scope": "Training-only modules from three existing MIT upstream families. This collection makes no parameter updates and cannot authorize public weights."
+}
