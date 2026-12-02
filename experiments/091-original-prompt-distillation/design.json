@@ -1,0 +1,86 @@
+{
+  "experiment": "091-original-prompt-distillation",
+  "parent_checkpoint": "088-interface-demonstration-replay",
+  "parent_integrity_sha256": "7bfd2ac3aed37581ebe59a1aa3ae6aa2ebec0e37eda40c6e87c8437f61fe4f86",
+  "parent_protocol_sha256": "a41bf70522bcb793444509156dc9d25c143ff0e5ebcc930a1b15c74badce708d",
+  "parent_adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+  },
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "parent_training_commit": "e8a29522c437dd0dffb3bf7d987343f1a4b697c4",
+  "previous_development_commit": "70aa5f1541a0005964fc4664221cf1bff9d13b6d",
+  "source_revisions": [
+    {
+      "revision": "0115f8597625f5e8b5c0ac79104337676b6ea7bb",
+      "parent": "1c30f0e6533165509e89c44440b3ce9981228c65",
+      "notices": {
+        "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+      }
+    },
+    {
+      "revision": "5510274f669dcd6a07bcbb724228b83faa001e4d",
+      "parent": "b5bab669430ff88c09ccfc86713d11d388548166",
+      "notices": {
+        "LICENSE": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0"
+      }
+    }
+  ],
+  "reused_code_sha256": {
+    "experiments/085-verified-edit-supervision/train.py": "e896189ebe8db9ccc8a79319915d7c08f8976f0048a31c8709e8660b09fba354",
+    "experiments/066-multilingual-function-practice/train.py": "1ba07c57e427c21397606f683e297a4fead7c9db42d93a4c6815fe04aa2ba1c4",
+    "experiments/071-correction-span-supervision/train.py": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba"
+  },
+  "training_examples": {
+    "object_repairs": 7,
+    "array_retention": 6,
+    "repository_actions": 14
+  },
+  "epochs": 2,
+  "updates": 14,
+  "total_records": 56,
+  "intake_sha256": "93f6b42a7528f07d695d527ef22303f39ab1e2919aa57b2ee973a5f02e882629",
+  "review_sha256": "11fee874fcd77e6689c45abbf94b59eff9358c1b8f8a2a3a4b71c1ccaf76770a",
+  "recipe": {
+    "seed": 101,
+    "records_per_update": 4,
+    "learning_rate": 5e-06,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.0,
+    "maximum_pipeline_seconds": 3600
+  },
+  "development": {
+    "condition": "code_only",
+    "controls_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+    "controls_sha256": "5a0631916ec9351f5460c506ad103192794f5ad04378e1a957d8ed1992c409ec",
+    "request_builder_sha256": "d16772a52bfc52a07a37a7fdbd7d593c1f1fcdec9d3d7aa031a2cffde597b3b3",
+    "calls_per_function": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "function_gate": {
+      "existing": 17,
+      "fresh": 7
+    },
+    "cohorts": {
+      "initial": 6,
+      "composed": 12,
+      "independent": 9,
+      "fresh": 9,
+      "transfer": 12
+    },
+    "comparison": "The base, 065 and 088 controls are the 144 observed source-only answers on the identical 48 requests.",
+    "repository_gate": "Use the existing matched six-repository development gate only after both function gates pass.",
+    "controls_panel_sha256": "d93d4cf85324dc2be58f7284e2594438b71c615dd52bbf3fb0b40bbaac0e2a6b"
+  },
+  "fit_groups": {
+    "object_repair": 7,
+    "array_retention": 6,
+    "other_object": 7,
+    "other_array": 9
+  },
+  "outcome": "Evaluate the single final optimizer state. Use all 48 development prompts and report the disjoint-in-this-update training-side controls separately.",
+  "official_final_accesses": 0,
+  "optimizer_updates_at_registration": 0,
+  "weights_public": false
+}

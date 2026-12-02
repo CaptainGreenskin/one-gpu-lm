@@ -1,0 +1,69 @@
+"""Recompute the fixed training counts and whole-program development and retention outcomes."""
+from collections import Counter
+import csv
+import json
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent
+MODELS = ('base','065','088','091')
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def rows(path):
+    with path.open(newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def validate():
+    design = read(ROOT/'design.json')
+    assert design['parent_checkpoint']=='088-interface-demonstration-replay'
+    assert design['updates']==14 and design['total_records']==56 and design['epochs']==2
+    assert design['training_examples']=={'object_repairs':7,'array_retention':6,'repository_actions':14}
+    assert design['development']['function_gate']=={'existing':17,'fresh':7}
+    assert design['fit_groups']=={'object_repair':7,'array_retention':6,'other_object':7,'other_array':9}
+    registration = ROOT/'training-registration.json'
+    if registration.is_file():
+        reg=read(registration)
+        assert reg['registered_updates']==14 and reg['training_records']==56 and reg['tokens_by_label_mode']['edit']==14
+        assert reg['optimizer_updates_at_registration']==reg['official_final_accesses']==0
+    for p in ROOT.glob('results/*/training-evidence.json'):
+        ev=read(p)
+        samples=rows(p.parent/'records.csv')
+        assert len(samples)==56 and len(ev['updates'])==14
+        assert [r['label_mode'] for r in samples]==['whole','edit','retain','action']*14
+        assert all(int(r['supervised_tokens'])==1 for r in samples if r['label_mode']=='edit')
+        assert ev['metrics']['saved_reload_greedy_ids_equal'] and read(p.parent/'summary.json')['independent_restore']
+    for p in ROOT.glob('results/*/paired-scores.csv'):
+        scores=rows(p)
+        pairs={(r['suite'],r['slot'],r['model']):r for r in scores}
+        cases={(s,i) for s,i,m in pairs}
+        assert len(cases)==48 and len(pairs)==len(scores)==192 and set(pairs)=={(s,i,m) for s,i in cases for m in MODELS}
+        summary=read(p.parent/'summary.json')
+        for group,n in (('existing',27),('fresh',9),('transfer',12)):
+            cohort=[(s,i) for s,i in cases if (s if s in ('fresh','transfer') else 'existing')==group]
+            assert len(cohort)==n
+            for model in MODELS:
+                passed=sum(pairs[s,i,model]['passed']==pairs[s,i,model]['native_replay_agrees']=='True' for s,i in cohort)
+                assert passed==summary['passed'][group][model]
+        totals=summary['passed']
+        assert summary['function_gate_passed']==(totals['existing']['091']>=17 and totals['fresh']['091']>=7)
+        assert summary['new_model_calls']==48 and summary['restored_control_answers']==144 and summary['official_final_accesses']==0
+    for p in ROOT.glob('results/*/training-fit.csv'):
+        records=rows(p)
+        assert len(records)==len({r['slot'] for r in records})==29
+        assert Counter(r['group'] for r in records)==design['fit_groups']
+        summary=read(p.parent/'summary.json')
+        for group in design['fit_groups']:
+            cohort=[r for r in records if r['group']==group]
+            for model in ('088','091'):
+                assert sum(r['passed_'+model]=='True' for r in cohort)==summary['groups'][group][model]
+        assert summary['new_model_calls']==29 and summary['new_native_replays']==58 and summary['official_final_accesses']==0
+
+
+if __name__=='__main__':
+    validate()
+    print('Verified original-prompt training and available paired results.')
