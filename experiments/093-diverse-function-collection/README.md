@@ -9,3 +9,5 @@
 [固定设计](design.json) · [参考程序准入](admission.py) · [同预算生成与评分](collection.py) · [公开结果复算](report.py)
 
 [20 份实际答卷、采集曲线及分组结果](results/2026-12-03-multilingual-collection/)
+
+[原答卷局部修复、240 个额外输入与监督区间](results/2026-12-03-localized-edits/)
