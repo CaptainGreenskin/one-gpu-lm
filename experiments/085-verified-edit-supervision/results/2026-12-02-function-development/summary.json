@@ -1,0 +1,106 @@
+{
+  "passed": {
+    "existing": {
+      "base": 16,
+      "065": 17,
+      "083": 18,
+      "085": 16
+    },
+    "fresh": {
+      "base": 6,
+      "065": 5,
+      "083": 5,
+      "085": 7
+    },
+    "transfer": {
+      "base": 7,
+      "065": 8,
+      "083": 7,
+      "085": 5
+    }
+  },
+  "candidate_vs": {
+    "existing": {
+      "base": {
+        "gains": 3,
+        "regressions": 3
+      },
+      "065": {
+        "gains": 2,
+        "regressions": 3
+      },
+      "083": {
+        "gains": 2,
+        "regressions": 4
+      }
+    },
+    "fresh": {
+      "base": {
+        "gains": 2,
+        "regressions": 1
+      },
+      "065": {
+        "gains": 3,
+        "regressions": 1
+      },
+      "083": {
+        "gains": 3,
+        "regressions": 1
+      }
+    },
+    "transfer": {
+      "base": {
+        "gains": 1,
+        "regressions": 3
+      },
+      "065": {
+        "gains": 0,
+        "regressions": 3
+      },
+      "083": {
+        "gains": 0,
+        "regressions": 2
+      }
+    }
+  },
+  "function_gate_passed": false,
+  "calls_per_function": 1,
+  "new_model_calls": 48,
+  "new_native_replays": 96,
+  "restored_control_answers": 144,
+  "case_passes": {
+    "base": 192,
+    "065": 184,
+    "083": 190,
+    "085": 181
+  },
+  "cases_per_arm": 260,
+  "started_utc": "2026-12-02T12:06:51.450366+00:00",
+  "finished_utc": "2026-12-02T12:34:39.487256+00:00",
+  "hardware": {
+    "samples": 323,
+    "last_collector_samples": 323,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T12:07:32.858601+00:00",
+    "sampled_until_utc": "2026-12-02T12:34:36.443045+00:00",
+    "sample_span_seconds": 1623.584444,
+    "median_gap_seconds": 5.042127,
+    "max_gap_seconds": 5.048138,
+    "sample_means": {
+      "temperature_c": 42.808049535603715,
+      "power_w": 185.47068111455107,
+      "utilization_percent": 31.597523219814242,
+      "memory_used_mib": 53252.978328173376
+    },
+    "peaks": {
+      "temperature_c": 47.0,
+      "power_w": 198.49,
+      "utilization_percent": 38.0,
+      "memory_used_mib": 53597.0
+    }
+  },
+  "private_answer_archive_sha256": "63d5ef663bd880f85528f5c964428496d4684f4e09a0732a05b7b1d98eca0127",
+  "official_final_accesses": 0,
+  "weights_public": false
+}
