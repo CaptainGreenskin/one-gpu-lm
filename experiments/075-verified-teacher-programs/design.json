@@ -1,0 +1,65 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "teacher_checkpoint": "unmodified base in both arms",
+  "teacher_profile": "experiments/030-teacher-reasoning/teacher-profile.json",
+  "teacher_profile_sha256": "00d32baf52e56a39bb011074797ad78b87dec52fdc5863a3aa7fcb59366fa0bf",
+  "teacher_modes": [
+    "direct",
+    "low"
+  ],
+  "prior_074_development": {
+    "commit": "213dc3c9ddfbedccbac265b7ad16bdff558193ad",
+    "file": "experiments/074-native-feedback-repairs/results/2026-12-02-function-development/summary.json",
+    "sha256": "df0e7d4adc4c7a0f29ae5f321cd0440c970bfbc06df5ec6c919c8379ede58049",
+    "function_gate_passed": false
+  },
+  "paired_training_tasks": 29,
+  "cohorts": {
+    "new_sources": 16,
+    "unrepaired": 13
+  },
+  "physical_requests": 58,
+  "maximum_teacher_tokens": 2048,
+  "maximum_input_tokens": 8192,
+  "maximum_student_tokens": 512,
+  "ordering": "Hash the cohort and training identity, alternate which mode goes first across paired tasks.",
+  "requests_sha256": "f53fa89a52d1de37f01d501b0b9ca499df09f1b5e350e2c3de9329c25590f6fc",
+  "new_native_fixture_sha256": "9d9581e018f294d8b927d43176872d998f862521feaca930f91f9db161924f24",
+  "native_source_and_wrong_controls_verified": 29,
+  "paired_method": "Same model, original messages and greedy decoding in both arms.",
+  "label_rule": "Extract only the final code following a valid teacher boundary. Require native pass twice, finished generation, true EOS and a student target of at most 512 tokens.",
+  "sources": {
+    "python": {
+      "repository": "TheAlgorithms/Python",
+      "revision": "30507bbe41397065728167fb09aa820f9fce8dc7",
+      "license": "MIT",
+      "license_file": "LICENSE.md",
+      "license_sha256": "4395a1dc4bda1d6054c45b4d1230c709c7398e6d66f1d0aff4b22d95973bea56"
+    },
+    "javascript": {
+      "repository": "trekhleb/javascript-algorithms",
+      "revision": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "fa87ec64a7ecbf02d8c195e8fef346c09d234857abdf5b084955a1fb7f8c15ad"
+    },
+    "cpp": {
+      "repository": "TheAlgorithms/C-Plus-Plus",
+      "revision": "3700c8209162cc4f6ff1bf47c5601e63675f5448",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_sha256": "700fdf6bae91b1bade76cd3f7e6f628588d891baa16559fdc9cc636aaa2f315d"
+    }
+  },
+  "published_worker_sha256": {
+    "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "report.py": "2944b2a7478c02514995d05eb2c37ae9bfc2db4bfa60b6d4abbebc764c36b5ad"
+  },
+  "optimizer_updates": 0,
+  "model_generations_at_registration": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
