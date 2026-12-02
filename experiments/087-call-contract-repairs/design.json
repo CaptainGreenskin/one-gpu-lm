@@ -1,0 +1,40 @@
+{
+  "source_commit": "a7aadcb52a6cf35f79846872184d49aee7f995ce",
+  "source_checkpoint": "065",
+  "source_training_inventory": 57,
+  "population": 14,
+  "split": "train",
+  "by_language": {
+    "python": 7,
+    "javascript": 7
+  },
+  "selection": "Enroll every Python or JavaScript training problem with a common set of top-level object keys named in its original prompt. Include previously passing answers.",
+  "selection_timing": "Prior 084 training outcomes were visible when choosing the question and subset. No new adapter outcomes were observed before these rules were fixed.",
+  "algorithm": "Inspect only the original program and declared keys. Bind matching named parameters, matching tuple unpacking, or a single field. Preserve all other source. See interface.py.",
+  "arms": [
+    "original",
+    "adapted",
+    "project_reference"
+  ],
+  "replays_per_arm": 2,
+  "enrolled_source_cases": 140,
+  "additional_training_cases": 336,
+  "primary": "Whole-task gains and regressions after running each arm twice on both case sets; reference passes and original replay matches 084.",
+  "training_pair": "A changed program must convert an originally failing program into a whole-task pass on both replays. Require no truncation or infrastructure errors and a round-tripped, EOS-terminated target of at most 512 tokens.",
+  "scope_limit": "This measures known training-program repairs. No new model response, generalization, validation score or deployment change is inferred.",
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "inputs_sha256": "e1dd776f4764bd65ccf2dfb51a05e9eaf2ae7216fb3ae7863c971188a352008e",
+  "fixtures_sha256": "d82abdd7a7cc5bf6ac49a57b6caba0e169d056af42c37cc7baa32b8c8c3a9c46",
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+    "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+    "interface.py": "241bb9bc2352edff1521001e3527dc9f8825613a21e73bf65ab077218b66136a",
+    "call_contract_replay.py": "2c551bf6f346f7671d7ea4f615a81c950ca24bf6d9fae5098fe82996fb87cece"
+  },
+  "original_answer_archive_sha256": "08231ac0f2fce30972ec4c9b2b683c818a2a5700fb8d7a992e363fa530ac3dad"
+}
