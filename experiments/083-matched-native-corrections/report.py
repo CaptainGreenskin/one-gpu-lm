@@ -73,6 +73,31 @@ def validate():
         assert outcome['panels']==p and outcome['passes_function_thresholds']==g and outcome['primary_gate_passed']==g['083']
         assert outcome['new_model_calls']==96 and outcome['native_replays_of_new_answers']==192
         assert outcome['restored_base_and_parent_controls']==96 and outcome['official_final_accesses']==0
+        assert outcome['individual_cases_passed']=={m:sum(int(r['passed_cases']) for r in rows if r['model']==m) for m in MODELS}
+    probe=ROOT/'training-probe-design.json'
+    if probe.exists():
+        s=read(probe)
+        assert s['physical_control_passes']=={'parent':0,'local':8,'reference':8} and s['expected_source_problems']==8
+        assert s['native_cases']==60 and s['additional_cases']==2391 and s['split']=='training'
+        assert s['new_training_probe_calls_at_registration']==s['optimizer_updates']==s['official_final_accesses']==0
+    for path in ROOT.glob('results/*/free-generation.csv'):
+        with path.open(newline='') as f:
+            rows=list(csv.DictReader(f))
+        summary=read(path.parent/'summary.json')
+        assert len(rows)==24 and summary['new_model_calls']==16 and summary['existing_parent_answers']==8
+        assert summary['optimizer_updates']==summary['official_final_accesses']==0
+        for m in ('065','083','083ref'):
+            selected=[r for r in rows if r['model']==m]
+            assert {int(r['slot']) for r in selected}==set(range(1,9)) and len(selected)==8
+            stats={'tasks':8,'native_pass':sum(r['native']=='pass' for r in selected),
+                   'at_limit':sum(r['hit_limit']=='True' for r in selected),
+                   'disagreements':sum(r['replay_agrees']=='False' for r in selected),'full':0}
+            for row in selected:
+                full=(row['native']=='pass' and row['replay_agrees']=='True' and row['aux_status']=='scored'
+                      and int(row['aux_passed'])==int(row['aux_cases']))
+                assert full==(row['full']=='True')
+                stats['full']+=int(full)
+            assert summary['models'][m]==stats
 
 
 if __name__=='__main__':
