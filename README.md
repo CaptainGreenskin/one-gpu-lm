@@ -10,7 +10,9 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
-077 检查了训练示范的判分质量。在 23 道题上新增 81 个边界用例后，原套件漏过的 8 份预设错误实现全部被检出。把同样的用例用于三个模型生成的 69 份答案，每份答案的通过或失败结论都与原套件一致。078 在相同的 512-token 上限下，检验要求只返回完整源码能否提高函数题通过率。[077 配对结果和曲线](experiments/077-native-contract-coverage/results/2026-12-02-contract-coverage/) · [078 对照与自己的函数题运行入口](experiments/078-function-format-transfer/)
+078 用相同的调用和输出预算测量“只返回完整源码”的效果。065 在原有 27 道函数开发题上从 16 道提高到 17 道，在另留的 9 道上维持 5 道，低于 7 道的门槛。额外 12 道新题从 7 道提高到 8 道。底座在同一组新题上从 5 道提高到 7 道。单卡完成 120 次新生成，用时 72 分 24 秒。[配对成绩、曲线与卡时](experiments/078-function-format-transfer/results/2026-12-02-format-transfer/) · [七个候选的新增通过和退步](experiments/078-function-format-transfer/previous-checkpoints.md) · [自己的函数题运行入口](experiments/078-function-format-transfer/#用自己的函数题试两种格式)
+
+077 检查了训练示范的判分质量。在 23 道题上新增 81 个边界用例后，原套件漏过的 8 份预设错误实现全部被检出。把同样的用例用于三个模型生成的 69 份答案，每份答案的通过或失败结论都与原套件一致。[077 配对结果和曲线](experiments/077-native-contract-coverage/results/2026-12-02-contract-coverage/)
 
 075 用同一底座解 13 道此前一直修不对的训练题。直接回答得到 0 份合格示范，开启低强度推理得到 4 份。076 用两种模式在全部 29 题中得到的 15 个正确程序继续训练，另加入 47 个 065 做对的程序和 22 个仓库操作。36 道同预算开发题中，076 做对 18 道，底座和 065 各做对 21 道。相对 065，076 新做对 1 道，退步 4 道，止于开发验收。[教师示范与采集成本](experiments/075-verified-teacher-programs/results/2026-12-02-teacher-hardware/) · [076 训练曲线](experiments/076-verified-distillation-replay/results/2026-12-02-training/) · [开发题逐题对照](experiments/076-verified-distillation-replay/results/2026-12-02-function-development/)
 
