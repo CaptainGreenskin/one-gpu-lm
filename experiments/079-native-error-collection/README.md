@@ -7,3 +7,5 @@
 在仓库根目录执行 `python3 experiments/079-native-error-collection/report.py` 可以复核统计。[冻结的规则与预算](design.json) · [生成及原生复判代码](study.py)
 
 [实际采集产量与各语言曲线](results/2026-12-02-training-errors/)。
+
+[26 组真实错答的逐例标签复核](results/2026-12-02-training-label-audit/)。

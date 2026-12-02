@@ -1,0 +1,70 @@
+{
+  "observations": {
+    "pairs": 26,
+    "languages": {
+      "python": 24,
+      "cpp": 1,
+      "javascript": 1
+    },
+    "python_cases": 201,
+    "python_strict_failed_cases": 75,
+    "python_strict_failure_kinds": {
+      "exception_terminal_period_only": 14,
+      "different_output": 47,
+      "other_exception_message": 1,
+      "unexpected_exception": 10,
+      "equal_number_different_display": 1,
+      "different_exception_type": 2
+    },
+    "review_by_case": {
+      "exception_terminal_period_only": 14,
+      "strict_failure_without_equivalence_evidence": 51,
+      "candidate_matches_standard_binomial": 1,
+      "different_valid_optimal_subsequences": 1,
+      "equal_numeric_values_different_display": 4,
+      "different_valid_optimal_subsets": 4,
+      "candidate_matches_rounded_exact_integer": 1,
+      "fixture_import_resolves_failure": 1
+    },
+    "pairs_with_all_discrepancies_flagged": [
+      4,
+      17,
+      23,
+      31,
+      89,
+      90
+    ],
+    "pairs_with_some_discrepancies_flagged": [
+      19,
+      22,
+      56,
+      70,
+      86
+    ],
+    "js_assertions_checked": 17,
+    "js_literal_mismatches": 1,
+    "js_mismatches_where_candidate_matches_exact_rounding": 1,
+    "fixture_namespace_counts": {
+      "candidate": [
+        1,
+        0
+      ],
+      "source": [
+        0,
+        0
+      ]
+    }
+  },
+  "quoted_exception_prompt_proposals": 31,
+  "quoted_exception_examples": 40,
+  "original_commit": "af4e94e10fc386a289c7335d16440e3bb2ad54ed",
+  "scope": "Post-hoc review of training labels. The strict training verdicts and all development and official scoring rules retain their original definitions.",
+  "private_evidence_sha256": {
+    "strict_cases": "e9a74a4a5dbf8f034effd445535bf04aa9df52f2e1062d9e485d1f95bdac9517",
+    "fixture_namespace": "322009918e8e646e5e40e198241c76425e70af8d6a07dac25dd025767bad19c3",
+    "proposed_prompts": "b68f18022023350e12a76b2bf88c9eb24383e884c7373ab89030f8f52811e8c1"
+  },
+  "official_final_accesses": 0,
+  "new_model_calls": 0,
+  "optimizer_updates": 0
+}

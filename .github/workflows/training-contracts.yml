@@ -47,5 +47,6 @@ jobs:
       - run: python experiments/078-function-format-transfer/report.py
       - run: python experiments/078-function-format-transfer/compare_checkpoints.py --check
       - run: python experiments/079-native-error-collection/report.py
+      - run: python experiments/079-native-error-collection/case_review.py
       - run: python experiments/080-native-preference-retention/report.py
       - run: python -m unittest tests.test_verified_repair_closure
