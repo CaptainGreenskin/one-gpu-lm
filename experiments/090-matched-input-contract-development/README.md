@@ -11,3 +11,5 @@
 ## 重建同一份生成请求
 
 将单函数题面以 UTF-8 文本写到标准输入。例如在仓库根目录运行 `python experiments/090-matched-input-contract-development/request.py --language python < task.txt`。脚本输出项目推理服务的 JSON 请求。原始文本中的空格和换行会进入分词。同一脚本已核对全部 48 道开发题的请求，运行它无需模型权重。 [请求构造器](request.py) · [精确提示、解码预算和适配器摘要](inference-recipe.json)
+
+[48 道完整配对开发题、曲线与资源实测](results/2026-12-03-function-development/)。

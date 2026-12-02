@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+090 的同协议对照中，088 在原有、另留和迁移开发题上分别通过 17/27、5/9、6/12。本轮结束于函数开发门槛。 [两份权重的完整开发对照](experiments/090-matched-input-contract-development/results/2026-12-03-function-development/)
+
 089 在同一份 088 权重上核对了调用方输入说明的影响。六道已教过的修复题，原题面通过 0/6，统一单参数说明通过 5/6，进一步写明字段通过 6/6。 [配对结果与原始开销](experiments/089-function-input-contracts/results/2026-12-02-input-contracts/)
 
 同一句提示在 15 道数组输入题上使通过数从 14 降到 8。其中 5 份 Python 答案反复猜字段，耗尽 512 个 token，未生成完整程序。 [六道退步的逐题检查](experiments/089-function-input-contracts/results/2026-12-03-list-controls/loss-mechanisms.md)

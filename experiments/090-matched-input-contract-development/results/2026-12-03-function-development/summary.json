@@ -1,0 +1,123 @@
+{
+  "passed": {
+    "existing": {
+      "base": 13,
+      "088": 17
+    },
+    "fresh": {
+      "base": 6,
+      "088": 5
+    },
+    "transfer": {
+      "base": 7,
+      "088": 6
+    }
+  },
+  "original_protocol_passed": {
+    "existing": {
+      "base": 16,
+      "088": 18
+    },
+    "fresh": {
+      "base": 6,
+      "088": 5
+    },
+    "transfer": {
+      "base": 7,
+      "088": 5
+    }
+  },
+  "candidate_vs_same_prompt_base": {
+    "existing": {
+      "gains": 6,
+      "regressions": 2
+    },
+    "fresh": {
+      "gains": 1,
+      "regressions": 2
+    },
+    "transfer": {
+      "gains": 0,
+      "regressions": 1
+    }
+  },
+  "per_model_prompt_changes": {
+    "existing": {
+      "base": {
+        "gains": 1,
+        "regressions": 4
+      },
+      "088": {
+        "gains": 1,
+        "regressions": 2
+      }
+    },
+    "fresh": {
+      "base": {
+        "gains": 0,
+        "regressions": 0
+      },
+      "088": {
+        "gains": 0,
+        "regressions": 0
+      }
+    },
+    "transfer": {
+      "base": {
+        "gains": 1,
+        "regressions": 1
+      },
+      "088": {
+        "gains": 2,
+        "regressions": 1
+      }
+    }
+  },
+  "function_gate_passed": false,
+  "new_model_calls": 68,
+  "restored_cpp_answers": 28,
+  "new_native_replays": 136,
+  "restored_cpp_native_replays": 56,
+  "official_final_accesses": 0,
+  "new_optimizer_updates": 0,
+  "weights_public": false,
+  "disagreeing_native_replays": 0,
+  "cohort_sizes": {
+    "existing": 27,
+    "fresh": 9,
+    "transfer": 12
+  },
+  "physical_input_languages": {
+    "python": 17,
+    "javascript": 17
+  },
+  "original_scores_sha256": "a8a08957c3537881fdfddb4cf93750f4d56ba0a28f014793db1e3d5f3a416454",
+  "registration_commit": "872d7ed0a9daf335ed84472a3749430873ae0b54",
+  "started_utc": "2026-12-02T16:14:14.209427+00:00",
+  "finished_utc": "2026-12-02T16:57:38.668917+00:00",
+  "gpu_worker_seconds": 2604.45949,
+  "hardware": {
+    "samples": 509,
+    "last_collector_samples": 509,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T16:14:55.291800+00:00",
+    "sampled_until_utc": "2026-12-02T16:57:36.980051+00:00",
+    "sample_span_seconds": 2561.688251,
+    "median_gap_seconds": 5.0428365,
+    "max_gap_seconds": 5.049899,
+    "sample_means": {
+      "temperature_c": 47.09037328094303,
+      "power_w": 220.80043222003928,
+      "utilization_percent": 39.05893909626719,
+      "memory_used_mib": 53109.512770137524
+    },
+    "peaks": {
+      "temperature_c": 54.0,
+      "power_w": 277.35,
+      "utilization_percent": 52.0,
+      "memory_used_mib": 53635.0
+    }
+  },
+  "archive_sha256": "3f140474fd79340d68e6f7314477f6347ae9f05ce2b770365bb58036545d1406"
+}
