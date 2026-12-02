@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 093 · 不同题型的训练错答采集 | [三种语言、十八个新题型和独立保留题](../experiments/093-diverse-function-collection/) |
 | 092 · 同源 LoRA 等权合成 | [单适配器、同预算的开发对照](../experiments/092-sibling-adapter-midpoint/) |
 | 091 · 把可执行的示范蒸馏回原题面 | [同一 088 起点、配对开发和训练题复测](../experiments/091-original-prompt-distillation/) |
 | 090 · 底座与 088 共用调用说明 | [完整函数开发集、统一预算和发布门槛](../experiments/090-matched-input-contract-development/) |

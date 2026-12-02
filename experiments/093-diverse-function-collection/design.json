@@ -1,0 +1,223 @@
+{
+  "purpose": "training_collection",
+  "student": "091",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "adapter_files_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "8e79988c8d7c2ba6fe4dbdd4ce585459fd3393a0c7ab1eca4a4e7c5325266877"
+  },
+  "coverage_commit": "02983738fe559b673adeb1a547be4f43a26c5d23",
+  "preceding_development_commit": "2a228eee5690da21dcb93ee9f7a1a8c11fc18c8c",
+  "cohort": [
+    {
+      "slot": 1,
+      "language": "python",
+      "origin": "new",
+      "use": "probe_only",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 2,
+      "language": "python",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 3,
+      "language": "python",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 4,
+      "language": "python",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 5,
+      "language": "python",
+      "origin": "new",
+      "use": "training",
+      "shape": "array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 6,
+      "language": "python",
+      "origin": "new",
+      "use": "training",
+      "shape": "array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 7,
+      "language": "javascript",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 8,
+      "language": "javascript",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 9,
+      "language": "javascript",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 10,
+      "language": "javascript",
+      "origin": "new",
+      "use": "training",
+      "shape": "object",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 11,
+      "language": "javascript",
+      "origin": "new",
+      "use": "probe_only",
+      "shape": "array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 12,
+      "language": "javascript",
+      "origin": "new",
+      "use": "training",
+      "shape": "array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 13,
+      "language": "cpp",
+      "origin": "new",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 14,
+      "language": "cpp",
+      "origin": "new",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 15,
+      "language": "cpp",
+      "origin": "new",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 16,
+      "language": "cpp",
+      "origin": "new",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 17,
+      "language": "cpp",
+      "origin": "new",
+      "use": "probe_only",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 18,
+      "language": "cpp",
+      "origin": "new",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 12,
+      "additional_cases": 12
+    },
+    {
+      "slot": 19,
+      "language": "python",
+      "origin": "restored",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 20,
+      "additional_cases": 24
+    },
+    {
+      "slot": 20,
+      "language": "python",
+      "origin": "restored",
+      "use": "training",
+      "shape": "integer_array",
+      "legacy_cases": 20,
+      "additional_cases": 24
+    }
+  ],
+  "fixtures_sha256": "5465875314105ff12ebddf304ffabb1205e58c9faa98208b4dfff11b7cf9e476",
+  "requests_sha256": "e5898078cfb98e97b309546153774d277b3f27b1e47cc36551dfa73ff9382580",
+  "authored_source_sha256": "56f9229c49a1076947a0240f5cf4750f0a9482f87cf814bbf9add553b0f4c590",
+  "source_snapshot_sha256": "6d7c54ab2a0af83a82dc9d44bb5cdce111cde28877bb46d64a84aa985f4dde8c",
+  "project_license_sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+  "staged_historical_errors_sha256": "9a28382a4ab54c68bb04e59348ac2e46a0a2f770910c621e93ca5ab944c8b9b2",
+  "source_and_rights": "Eighteen new project-authored task families plus two prior project-authored training tasks. The project MIT license applies. No external task text or teacher API.",
+  "probe_draw": "Lowest SHA-256(093-family-probe/v1/ + family name) in each of three languages.",
+  "case_design": "Each new family has two disjoint, independently seeded groups of twelve distinct inputs. Four per group distinguish a predetermined semantic mutation. All references and mutants must run twice on native Linux, before student collection.",
+  "calls_per_program": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "sampling": "frozen greedy 091 production path",
+  "selection": "For the 17 eligible questions a naturally completed reproducible behavioral miss supplies a verified reference target; a full pass supplies a reference-verified retention task. Codes with ambiguous runner failures or an exhausted output budget are excluded. All three probe families are excluded from training.",
+  "training_decision": "Start a mixed repair candidate when at least four newly authored eligible families in at least two languages produce a repair. Two historical cases are counted separately.",
+  "minimum_fresh_repair_families": 4,
+  "minimum_fresh_repair_languages": 2,
+  "worker_files_sha256": {
+    "experiments/073-native-module-rollouts/generate.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "experiments/073-native-module-rollouts/protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "experiments/084-serving-aligned-functions/report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+    "experiments/084-serving-aligned-functions/study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+    "experiments/093-diverse-function-collection/admission.py": "5546cafbe26c6e9078b267a1303e611565fe3de330ff47380a6f1fb649665d0c",
+    "experiments/093-diverse-function-collection/collection.py": "f1aa0c7e2779735bdeceb84de57b4ae72a9a8c8a3880b6bee5eb0d6085d78516"
+  },
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "model_generations_at_registration": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
