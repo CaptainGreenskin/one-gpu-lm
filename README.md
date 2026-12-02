@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+087 在 14 道训练题上重放了原有代码。仅修正函数接收入参的方式，通过数从 5/14 增至 11/14，原先通过的 5 道全部保住。6 对经执行验证的修复已进入训练样本库。 [原程序与修复后的逐题实测](experiments/087-call-contract-repairs/results/2026-12-02-paired-replay/)
+
 086 从 065 重新训练一遍，原有题、另留题和迁移题分别通过 19/27、4/9、7/12。本轮止于函数开发验收。 [0、15、30 步的实际对照](experiments/086-verified-edit-dose/results/2026-12-02-function-development/dose-response.md)
 
 085 使用经过执行验证的完整程序和改动位置进行监督。另留开发题通过 7/9，其中 2 道此前五套权重都失败。原有题通过 16/27，迁移题通过 5/12。085 未达到函数开发门槛，本轮止于开发阶段。 [六套权重的同预算成绩](experiments/085-verified-edit-supervision/results/2026-12-02-function-development/checkpoint-history.md) · [真实训练成本](experiments/085-verified-edit-supervision/results/2026-12-02-training/) · [部署格式的训练错答](experiments/084-serving-aligned-functions/results/2026-12-02-serving-collection/)
