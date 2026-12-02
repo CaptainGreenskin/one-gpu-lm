@@ -1,0 +1,317 @@
+{
+  "format_registration_commit": "c785fa2c0f91d9f5cc83e069391b42c5b68ad4c5",
+  "code_sha256": "062875e6634ae05ed32ab6be93920d1b9f0b738f077919e2cddefeff217cf3f4",
+  "scope": "All twelve new development prompts; no task or answer was added, removed or regraded.",
+  "method": "Case-fold, split into Unicode words at punctuation and underscores, form sets of contiguous five-word spans. For each new task report the maximum Jaccard and the maximum fraction of its own spans contained in one earlier prompt. Repeat after removing only the common language signature and output instruction.",
+  "interpretation": "Measures text reuse in available project inputs. It does not establish semantic independence or describe base-model pretraining data.",
+  "measurements": {
+    "training": {
+      "new_prompts": 12,
+      "earlier_distinct_prompts": 433,
+      "normalized_exact_matches": 0,
+      "whole_prompt": [
+        {
+          "slot": 1,
+          "distinct_five_word_spans": 80,
+          "max_jaccard": 0.016949,
+          "max_fraction_of_new_spans": 0.025
+        },
+        {
+          "slot": 2,
+          "distinct_five_word_spans": 58,
+          "max_jaccard": 0.020833,
+          "max_fraction_of_new_spans": 0.034483
+        },
+        {
+          "slot": 3,
+          "distinct_five_word_spans": 56,
+          "max_jaccard": 0.021277,
+          "max_fraction_of_new_spans": 0.035714
+        },
+        {
+          "slot": 4,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.019608,
+          "max_fraction_of_new_spans": 0.03125
+        },
+        {
+          "slot": 5,
+          "distinct_five_word_spans": 77,
+          "max_jaccard": 0.013333,
+          "max_fraction_of_new_spans": 0.025974
+        },
+        {
+          "slot": 6,
+          "distinct_five_word_spans": 59,
+          "max_jaccard": 0.015152,
+          "max_fraction_of_new_spans": 0.033898
+        },
+        {
+          "slot": 7,
+          "distinct_five_word_spans": 74,
+          "max_jaccard": 0.013605,
+          "max_fraction_of_new_spans": 0.027027
+        },
+        {
+          "slot": 8,
+          "distinct_five_word_spans": 70,
+          "max_jaccard": 0.013986,
+          "max_fraction_of_new_spans": 0.028571
+        },
+        {
+          "slot": 9,
+          "distinct_five_word_spans": 60,
+          "max_jaccard": 0.073684,
+          "max_fraction_of_new_spans": 0.116667
+        },
+        {
+          "slot": 10,
+          "distinct_five_word_spans": 60,
+          "max_jaccard": 0.073684,
+          "max_fraction_of_new_spans": 0.116667
+        },
+        {
+          "slot": 11,
+          "distinct_five_word_spans": 84,
+          "max_jaccard": 0.058824,
+          "max_fraction_of_new_spans": 0.083333
+        },
+        {
+          "slot": 12,
+          "distinct_five_word_spans": 54,
+          "max_jaccard": 0.078652,
+          "max_fraction_of_new_spans": 0.12963
+        }
+      ],
+      "without_fixed_header": [
+        {
+          "slot": 1,
+          "distinct_five_word_spans": 67,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 2,
+          "distinct_five_word_spans": 45,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 3,
+          "distinct_five_word_spans": 43,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 4,
+          "distinct_five_word_spans": 51,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 5,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.00813,
+          "max_fraction_of_new_spans": 0.015625
+        },
+        {
+          "slot": 6,
+          "distinct_five_word_spans": 46,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 7,
+          "distinct_five_word_spans": 61,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 8,
+          "distinct_five_word_spans": 57,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 9,
+          "distinct_five_word_spans": 40,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 10,
+          "distinct_five_word_spans": 40,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 11,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 12,
+          "distinct_five_word_spans": 34,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        }
+      ]
+    },
+    "development": {
+      "new_prompts": 12,
+      "earlier_distinct_prompts": 66,
+      "normalized_exact_matches": 0,
+      "whole_prompt": [
+        {
+          "slot": 1,
+          "distinct_five_word_spans": 80,
+          "max_jaccard": 0.081818,
+          "max_fraction_of_new_spans": 0.1125
+        },
+        {
+          "slot": 2,
+          "distinct_five_word_spans": 58,
+          "max_jaccard": 0.102273,
+          "max_fraction_of_new_spans": 0.155172
+        },
+        {
+          "slot": 3,
+          "distinct_five_word_spans": 56,
+          "max_jaccard": 0.104651,
+          "max_fraction_of_new_spans": 0.160714
+        },
+        {
+          "slot": 4,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.095745,
+          "max_fraction_of_new_spans": 0.140625
+        },
+        {
+          "slot": 5,
+          "distinct_five_word_spans": 77,
+          "max_jaccard": 0.09434,
+          "max_fraction_of_new_spans": 0.12987
+        },
+        {
+          "slot": 6,
+          "distinct_five_word_spans": 59,
+          "max_jaccard": 0.101124,
+          "max_fraction_of_new_spans": 0.152542
+        },
+        {
+          "slot": 7,
+          "distinct_five_word_spans": 74,
+          "max_jaccard": 0.086538,
+          "max_fraction_of_new_spans": 0.121622
+        },
+        {
+          "slot": 8,
+          "distinct_five_word_spans": 70,
+          "max_jaccard": 0.09,
+          "max_fraction_of_new_spans": 0.128571
+        },
+        {
+          "slot": 9,
+          "distinct_five_word_spans": 60,
+          "max_jaccard": 0.193182,
+          "max_fraction_of_new_spans": 0.3
+        },
+        {
+          "slot": 10,
+          "distinct_five_word_spans": 60,
+          "max_jaccard": 0.179775,
+          "max_fraction_of_new_spans": 0.266667
+        },
+        {
+          "slot": 11,
+          "distinct_five_word_spans": 84,
+          "max_jaccard": 0.141593,
+          "max_fraction_of_new_spans": 0.190476
+        },
+        {
+          "slot": 12,
+          "distinct_five_word_spans": 54,
+          "max_jaccard": 0.202381,
+          "max_fraction_of_new_spans": 0.314815
+        }
+      ],
+      "without_fixed_header": [
+        {
+          "slot": 1,
+          "distinct_five_word_spans": 67,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 2,
+          "distinct_five_word_spans": 45,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 3,
+          "distinct_five_word_spans": 43,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 4,
+          "distinct_five_word_spans": 51,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 5,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.011236,
+          "max_fraction_of_new_spans": 0.015625
+        },
+        {
+          "slot": 6,
+          "distinct_five_word_spans": 46,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 7,
+          "distinct_five_word_spans": 61,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 8,
+          "distinct_five_word_spans": 57,
+          "max_jaccard": 0.008621,
+          "max_fraction_of_new_spans": 0.017544
+        },
+        {
+          "slot": 9,
+          "distinct_five_word_spans": 40,
+          "max_jaccard": 0.015152,
+          "max_fraction_of_new_spans": 0.025
+        },
+        {
+          "slot": 10,
+          "distinct_five_word_spans": 40,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 11,
+          "distinct_five_word_spans": 64,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        },
+        {
+          "slot": 12,
+          "distinct_five_word_spans": 34,
+          "max_jaccard": 0.0,
+          "max_fraction_of_new_spans": 0.0
+        }
+      ]
+    }
+  },
+  "new_model_calls": 0,
+  "official_final_accesses": 0
+}
