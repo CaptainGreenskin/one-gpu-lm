@@ -101,6 +101,34 @@ def validate():
         assert measured['eligible_programs'] == sum(r['role'] in ('repair', 'retention') for r in rows)
         with (path.parent / 'telemetry.csv').open(newline='') as stream:
             assert len(list(csv.DictReader(stream))) == measured['hardware']['samples']
+    extra = ROOT / 'localized-replay-design.json'
+    if extra.exists():
+        rules = read(extra)
+        assert rules['original_cases'] == 280 and rules['additional_disjoint_cases'] == 240
+        assert len(set(rules['training_slots'])) == len(rules['training_slots']) == 10
+        assert rules['replays_per_arm'] == 2 and rules['arms'] == ['original','edited','project_reference']
+        assert rules['model_calls'] == rules['optimizer_updates'] == rules['official_final_accesses'] == 0
+        assert hashlib.sha256((ROOT / 'localized_replay.py').read_bytes()).hexdigest() == rules['worker_sha256']['localized.py']
+    for path in ROOT.glob('results/*/localized-scores.csv'):
+        rules = read(extra)
+        with path.open(newline='') as stream:
+            rows = list(csv.DictReader(stream))
+        summary = read(path.parent / 'summary.json')
+        assert [int(r['slot']) for r in rows] == rules['training_slots']
+        assert sum(int(r['original_cases']) for r in rows) == 280 and all(int(r['new_cases'])==24 for r in rows)
+        for r in rows:
+            total = int(r['original_cases'])+int(r['new_cases'])
+            assert int(r['reference_passed'])==total and int(r['original_original_passed'])<int(r['original_cases'])
+            for arm in ('reference','edited'):
+                nums = [int(r[arm+'_'+k]) for k in ('edit_and_anchor_tokens','interval_tokens','answer_tokens')]
+                assert 0 < nums[0] <= nums[1] <= nums[2]
+            assert flag(r['verified'])==(flag(r['edited_stable']) and int(r['edited_original_passed'])==int(r['original_cases'])
+                                          and int(r['edited_new_passed'])==int(r['new_cases']) and int(r['edited_answer_tokens'])<=512)
+        assert summary['verified_edits']==sum(flag(r['verified']) for r in rows)
+        assert summary['reference_interval_tokens']==sum(int(r['reference_interval_tokens']) for r in rows)
+        assert summary['edited_interval_tokens']==sum(int(r['edited_interval_tokens']) for r in rows)
+        assert summary['edited_hunk_and_anchor_tokens']==sum(int(r['edited_edit_and_anchor_tokens']) for r in rows)
+        assert summary['model_generations']==summary['optimizer_updates']==summary['official_final_accesses']==0
 
 
 if __name__ == '__main__':

@@ -1,0 +1,45 @@
+{
+  "fixtures_sha256": "d3258a15571069bcc21a97d816180056b39d19bd659c2d72e0b333d6ea2fa33e",
+  "inputs_sha256": "61c384f6b6522c473e2b55407cd212c2d6bafc260b2bf036b47a217fd8a15ca8",
+  "parent_commit": "5a1ac7ea2e7b08940a92370dfab1688c6a5e4344",
+  "generator_sha256": "2ef021a4ece0a870365b2874b9f106e2ec17059599776f39cbd6b8b516c17e82",
+  "oracle_source_sha256": "56f9229c49a1076947a0240f5cf4750f0a9482f87cf814bbf9add553b0f4c590",
+  "actual_answer_archive_sha256": "e5dfcf2051c7d88973d78bd9c11f3074801eb49694134650efda785a98f4b34e",
+  "training_slots": [
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    13,
+    16,
+    19,
+    20
+  ],
+  "original_cases": 280,
+  "additional_disjoint_cases": 240,
+  "arms": [
+    "original",
+    "edited",
+    "project_reference"
+  ],
+  "replays_per_arm": 2,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "existing_interval_worker_sha256": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba",
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+    "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+    "localized.py": "e645830a7420fbbb079d0e8f00375846f74e6ffe72666ae89e3bd141bcc2f888",
+    "interval_071.py": "0f68a5817194189e2297c56041bcc88286f0bf2ee0f620e89a7039e78687eeba"
+  },
+  "intended_use": "Retrospective training-data diagnosis of the ten original 091 failures. Edits were authored after reading the problem and the failed program. Both edits and new cases are frozen before measuring them. This does not represent autonomous repair.",
+  "extra_cases": "For each training family try one contract boundary, followed by an independently seeded generator. Keep the first 24 distinct inputs outside all original cases; do not condition on the answer.",
+  "admission": "Keep only naturally budgeted edited targets with identical repeated executions and whole passes on both groups. Account for every proposed edit.",
+  "mask": "Compare the 094 continuous interval with the actual nearby token edit hunks including the first retained token following each change."
+}
