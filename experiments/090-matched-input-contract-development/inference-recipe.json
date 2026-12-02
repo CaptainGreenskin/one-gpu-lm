@@ -1,0 +1,34 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "candidate": "088",
+  "experiment": "090",
+  "adapter_sha256": {
+    "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+    "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+  },
+  "serving_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "decoder": "greedy",
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "append_in_order": {
+    "python": [
+      "complete_source",
+      "one_argument"
+    ],
+    "javascript": [
+      "complete_source",
+      "one_argument"
+    ],
+    "cpp": [
+      "complete_source"
+    ]
+  },
+  "suffixes": {
+    "complete_source": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests.",
+    "one_argument": "\n\nThe caller passes exactly one JSON value to solve. If that value is an object, read its named fields from it. If it is an array or scalar, use the value directly."
+  },
+  "applies_to": "Single-function requests of the stated language. Repository-agent tasks follow their existing tool protocol.",
+  "registration_commit": "872d7ed0a9daf335ed84472a3749430873ae0b54",
+  "prepared_development_requests_verified": 48
+}

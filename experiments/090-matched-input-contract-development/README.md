@@ -7,3 +7,7 @@
 两项函数门槛分别为原有 27 道至少通过 17 道、另留 9 道至少通过 7 道。12 道迁移题单独报告。达到两项门槛才进入六个仓库的同预算开发对照。新独立最终测试的授权仍取决于完整开发验收。模型参数沿用已经训练、备份和恢复的 088。
 
 [冻结的协议和权重摘要](design.json) · [部署端共用的提示实现](../089-function-input-contracts/study.py) · [原生评分代码](study.py)
+
+## 重建同一份生成请求
+
+将单函数题面以 UTF-8 文本写到标准输入。例如在仓库根目录运行 `python experiments/090-matched-input-contract-development/request.py --language python < task.txt`。脚本输出项目推理服务的 JSON 请求。原始文本中的空格和换行会进入分词。同一脚本已核对全部 48 道开发题的请求，运行它无需模型权重。 [请求构造器](request.py) · [精确提示、解码预算和适配器摘要](inference-recipe.json)
