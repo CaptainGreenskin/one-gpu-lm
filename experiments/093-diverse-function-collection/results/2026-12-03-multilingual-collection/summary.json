@@ -1,0 +1,61 @@
+{
+  "distribution": {
+    "roles": {
+      "reserved": 3,
+      "repair": 10,
+      "retention": 7
+    },
+    "outcomes": {
+      "complete": 10,
+      "verified_miss": 10
+    },
+    "fresh_eligible_repair_families": 8,
+    "fresh_repair_languages": [
+      "cpp",
+      "javascript",
+      "python"
+    ],
+    "enough_for_mixed_training": true,
+    "fully_passing_calls": 10
+  },
+  "physical_model_calls": 20,
+  "double_replayed_programs": 20,
+  "reference_and_mutation_case_executions": 2080,
+  "enrolled_input_cases": 520,
+  "eligible_programs": 17,
+  "held_out_families": 3,
+  "probe_examples_in_export": 0,
+  "started_utc": "2026-12-02T19:58:42.256498+00:00",
+  "finished_utc": "2026-12-02T20:09:41.429881+00:00",
+  "gpu_window_seconds": 659.173383,
+  "hardware": {
+    "samples": 123,
+    "last_collector_samples": 123,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T19:59:25.149996+00:00",
+    "sampled_until_utc": "2026-12-02T20:09:40.249640+00:00",
+    "sample_span_seconds": 615.099644,
+    "median_gap_seconds": 5.042125499999999,
+    "max_gap_seconds": 5.049329,
+    "sample_means": {
+      "temperature_c": 38.80487804878049,
+      "power_w": 179.03219512195122,
+      "utilization_percent": 30.764227642276424,
+      "memory_used_mib": 52697.13821138212
+    },
+    "peaks": {
+      "temperature_c": 44.0,
+      "power_w": 191.79,
+      "utilization_percent": 34.0,
+      "memory_used_mib": 53601.0
+    }
+  },
+  "private_archive_sha256": "e5dfcf2051c7d88973d78bd9c11f3074801eb49694134650efda785a98f4b34e",
+  "private_admission_sha256": "05c0a101df8abe12acbf0f2064cfc68b35b614a1b35d66d2b53bb1405112f442",
+  "private_training_export_sha256": "fe0be09ee1a4fea035be84850320283e4949e8ed9c826d291801d22ac65f0ebe",
+  "project_license_sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
