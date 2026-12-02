@@ -10,6 +10,8 @@
 
 最近进入独立最终验收的是 065。24 道新仓库题中，底座通过 2 道，065 通过 6 道。48 道历史仓库题中分别通过 11 道和 19 道，两组仓库题均为零退步。单轮函数题两者都只通过 4/9，发布要求 9/9。[065 最终验收与逐次提交曲线](experiments/065-observed-function-dpo/results/2026-12-01-final/)
 
+080 从 065 继续训练，比较了相同输入下底座、065 和 080 的 48 份配对结果。080 在原有函数题通过 17/27，另留开发题通过 5/9，迁移题通过 7/12。080 止于函数开发验收，新一轮独立最终测试仍封存。 26 组训练错答经逐例复核，有 6 组的所有失败都涉及等价答案、输出表示、题面标点或测试环境。 [逐题成绩与曲线](experiments/080-native-preference-retention/results/2026-12-02-function-development/) · [训练与恢复](experiments/080-native-preference-retention/results/2026-12-02-training/) · [训练错答复核](experiments/079-native-error-collection/results/2026-12-02-training-label-audit/)
+
 078 用相同的调用和输出预算测量“只返回完整源码”的效果。065 在原有 27 道函数开发题上从 16 道提高到 17 道，在另留的 9 道上维持 5 道，低于 7 道的门槛。额外 12 道新题从 7 道提高到 8 道。底座在同一组新题上从 5 道提高到 7 道。单卡完成 120 次新生成，用时 72 分 24 秒。[配对成绩、曲线与卡时](experiments/078-function-format-transfer/results/2026-12-02-format-transfer/) · [七个候选的新增通过和退步](experiments/078-function-format-transfer/previous-checkpoints.md) · [自己的函数题运行入口](experiments/078-function-format-transfer/#用自己的函数题试两种格式)
 
 077 检查了训练示范的判分质量。在 23 道题上新增 81 个边界用例后，原套件漏过的 8 份预设错误实现全部被检出。把同样的用例用于三个模型生成的 69 份答案，每份答案的通过或失败结论都与原套件一致。[077 配对结果和曲线](experiments/077-native-contract-coverage/results/2026-12-02-contract-coverage/)
