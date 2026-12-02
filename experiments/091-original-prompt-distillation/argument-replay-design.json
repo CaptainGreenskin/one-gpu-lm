@@ -1,0 +1,36 @@
+{
+  "inputs_sha256": "6450b3a7dd4a8c6ec00132f96285c990b7661f983c8977d6322f63ca79d4a0e0",
+  "fixtures_sha256": "fad960325cc10ae5f9a3fc1cca206779a9afd01fe5cf705c7a93c4ece07f286b",
+  "source_student": "091",
+  "source_answer_commit": "65bc27697bc2e8bfc869c602ee9cba194b97c806",
+  "source_answer_archive_sha256": "d92dedfac8d61b6002bc463966365091198a770915d0f2f488ae279774044c3f",
+  "original_rule_commit": "2aae3935c7ae50737fbeea121bf411165180eefd",
+  "original_rule": "experiments/087-call-contract-repairs/interface.py",
+  "population": 14,
+  "source_case_count": 476,
+  "by_language": {
+    "python": 7,
+    "javascript": 7
+  },
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+    "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+    "interface.py": "241bb9bc2352edff1521001e3527dc9f8825613a21e73bf65ab077218b66136a",
+    "call_contract_replay.py": "2c551bf6f346f7671d7ea4f615a81c950ca24bf6d9fae5098fe82996fb87cece"
+  },
+  "arms": [
+    "original",
+    "adapted",
+    "project_reference"
+  ],
+  "replays_per_arm": 2,
+  "split": "training",
+  "scope": "Apply the previously fixed 087 source transform to every original object-input training fixture from the 091 run. The task keys are checked using training fixtures. This diagnostic does not change the serving protocol or release gate.",
+  "use_for_future_training": "Retain changed, uncapped responses that go from failing to passing both native replays, with exact tokens. Report normalized target duplicates and development overlap separately.",
+  "optimizer_updates": 0,
+  "model_generations": 0,
+  "official_final_accesses": 0,
+  "weights_public": false
+}
