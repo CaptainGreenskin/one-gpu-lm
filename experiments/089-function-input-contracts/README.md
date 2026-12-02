@@ -11,3 +11,5 @@
 [三组实测结果、逐题变化和硬件开销](results/2026-12-02-input-contracts/)。
 
 [自蒸馏程序的逐字解码与训练长度核验](results/2026-12-02-input-contracts/distillation-labels.md)。
+
+[同一条统一说明在数组输入上的独立对照](results/2026-12-03-list-controls/)。

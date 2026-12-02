@@ -1,0 +1,61 @@
+{
+  "groups": {
+    "python": {
+      "tasks": 9,
+      "original": 8,
+      "general": 3,
+      "gains": 0,
+      "regressions": 5
+    },
+    "javascript": {
+      "tasks": 6,
+      "original": 6,
+      "general": 5,
+      "gains": 0,
+      "regressions": 1
+    },
+    "all": {
+      "tasks": 15,
+      "original": 14,
+      "general": 8,
+      "gains": 0,
+      "regressions": 6
+    }
+  },
+  "new_model_calls": 30,
+  "new_native_replays": 60,
+  "case_entries_per_arm": 660,
+  "original_successful_control_checkpoint": "065",
+  "registration_commit": "1c30f0e6533165509e89c44440b3ce9981228c65",
+  "primary_result_commit": "0115f8597625f5e8b5c0ac79104337676b6ea7bb",
+  "trigger_general_taught_solved": 5,
+  "started_utc": "2026-12-02T15:44:17.386008+00:00",
+  "finished_utc": "2026-12-02T16:00:24.089775+00:00",
+  "gpu_worker_seconds": 966.703767,
+  "hardware": {
+    "samples": 184,
+    "last_collector_samples": 184,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T15:44:58.405670+00:00",
+    "sampled_until_utc": "2026-12-02T16:00:21.104727+00:00",
+    "sample_span_seconds": 922.699057,
+    "median_gap_seconds": 5.042183,
+    "max_gap_seconds": 5.049527,
+    "sample_means": {
+      "temperature_c": 42.98913043478261,
+      "power_w": 185.8492391304348,
+      "utilization_percent": 31.91304347826087,
+      "memory_used_mib": 53006.52717391304
+    },
+    "peaks": {
+      "temperature_c": 46.0,
+      "power_w": 202.25,
+      "utilization_percent": 34.0,
+      "memory_used_mib": 53613.0
+    }
+  },
+  "archive_sha256": "302da4381c2e5cf169a86479a753f0a3f5505b9aa29a7b9bac804041493a2bad",
+  "optimizer_updates": 0,
+  "official_final_accesses": 0
+}
