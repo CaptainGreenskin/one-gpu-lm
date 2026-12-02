@@ -1,0 +1,76 @@
+{
+  "tasks": 23,
+  "groups": {
+    "implementation": 18,
+    "repair": 5
+  },
+  "languages": {
+    "javascript": 6,
+    "cpp": 7,
+    "python": 10
+  },
+  "original_cases": 172,
+  "extended_cases": 253,
+  "inputs_sha256": "74394d6e86c80a198cb2db6869931db4cdf3422a15f65cc598f9e24e09e32ff3",
+  "fixtures_sha256": "6cb4d0a6d179173795cbaf4786777958f0143a5aec7b4482a502b341c0d0be2a",
+  "existing_implementation_fixes": 3,
+  "requested_behavior_extensions": 2,
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "requests": {
+    "base": 23,
+    "065": 23,
+    "076": 23
+  },
+  "calls_per_model_and_task": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    },
+    "076": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "f334377b8ad4e1da3ef4193cb1c948671760abfb10a4f64d28827bb4367306a0"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb",
+    "076": "a610c66e492db8403e0eeb0dbfd26bc446561b983aa1f946e508ce36bff4880f"
+  },
+  "public_sources_sha256": {
+    "experiments/073-native-module-rollouts/generate.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "experiments/073-native-module-rollouts/protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "experiments/075-verified-teacher-programs/grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "experiments/075-verified-teacher-programs/multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "experiments/075-verified-teacher-programs/multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "experiments/077-native-contract-coverage/contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a"
+  },
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a"
+  },
+  "preceding_076_development": {
+    "result": "experiments/076-verified-distillation-replay/results/2026-12-02-function-development/summary.json",
+    "sha256": "d8859f32265b2064b944211a022ad3ff03d05e0a2a37d2fd2117fca28b8e2595",
+    "commit": "1c012f43f915e32dee2b9dbd3b799b23ae087a94",
+    "function_gate_passed": false
+  },
+  "positive_and_negative_control_records": 23,
+  "wrong_controls_missed_by_original": {
+    "repair": 5,
+    "implementation": 3
+  },
+  "enrollment": "New training-only files and reviewed contracts on the same three pinned MIT repositories used for 075. No official or independent-family generalization claim.",
+  "scoring": "Score each single completion on the original and augmented suites. Replay both suites if either passes; report disagreements and output limits.",
+  "model_calls_at_registration": 0,
+  "optimizer_updates": 0,
+  "new_official_final_accesses": 0,
+  "weights_public": false
+}

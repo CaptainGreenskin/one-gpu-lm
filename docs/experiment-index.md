@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 077 · 原有测试漏过了哪些实现错误？ | [同一批代码的原生用例与边界测试](../experiments/077-native-contract-coverage/) |
 | 076 · 蒸馏新解法时保留旧能力 | [同一 27B 模型的训练与开发对照](../experiments/076-verified-distillation-replay/) |
 | 075 · 本地教师能提供多少经过测试的示范？ | [等预算推理模式与跨仓库训练数据](../experiments/075-verified-teacher-programs/) |
 | 074 · 看到真实报错后能多修对几题？ | [同题两种提示、偏好样本与开发门槛](../experiments/074-native-feedback-repairs/) |
