@@ -1,0 +1,36 @@
+{
+  "cohorts": {
+    "fit": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "inputs_sha256": "e5898078cfb98e97b309546153774d277b3f27b1e47cc36551dfa73ff9382580",
+      "fixtures_sha256": "dc81f7bbe62db2cbdff0f225b66e62f1d5b85f68c71d1aaf202da71a96b207a8",
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "f1aa0c7e2779735bdeceb84de57b4ae72a9a8c8a3880b6bee5eb0d6085d78516"
+      },
+      "collection_model": "095",
+      "population": 20,
+      "requests": {
+        "095": 20
+      },
+      "official_final_accesses": 0,
+      "adapter_files_sha256": {
+        "095": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "dd2edb9f605d72db4cef3cad1b773e3bdfe372851210d6f6fd696c7ac78029fc"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "095": "ade3728bd2b686e07224b2eee1008b937a26437fbea62f34a506ab43dc726de1"
+      }
+    }
+  },
+  "sibling_fit_commit": "76fafa538baba1feb54129675bfb34a4a3cba384",
+  "trained_candidate_commit": "364d28d981e7f72ef3410ef3234d39b6cd892b16",
+  "rules_sha256": "36a936992a27937db114457113964388fdee1060d395b8df04677fc6a902dda9"
+}
