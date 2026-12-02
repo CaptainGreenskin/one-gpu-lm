@@ -1,0 +1,65 @@
+{
+  "groups": {
+    "object_repair": {
+      "tasks": 7,
+      "088": 0,
+      "091": 1,
+      "gains": 1,
+      "regressions": 0
+    },
+    "array_retention": {
+      "tasks": 6,
+      "088": 6,
+      "091": 6,
+      "gains": 0,
+      "regressions": 0
+    },
+    "other_object": {
+      "tasks": 7,
+      "088": 5,
+      "091": 5,
+      "gains": 0,
+      "regressions": 0
+    },
+    "other_array": {
+      "tasks": 9,
+      "088": 8,
+      "091": 8,
+      "gains": 0,
+      "regressions": 0
+    }
+  },
+  "new_model_calls": 29,
+  "new_native_replays": 58,
+  "restored_088_answers": 29,
+  "archive_sha256": "d92dedfac8d61b6002bc463966365091198a770915d0f2f488ae279774044c3f",
+  "hardware": {
+    "samples": 135,
+    "last_collector_samples": 135,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T18:06:54.939956+00:00",
+    "sampled_until_utc": "2026-12-02T18:18:10.654750+00:00",
+    "sample_span_seconds": 675.714794,
+    "median_gap_seconds": 5.043127500000001,
+    "max_gap_seconds": 5.049535,
+    "sample_means": {
+      "temperature_c": 41.237037037037034,
+      "power_w": 180.7757037037037,
+      "utilization_percent": 30.94074074074074,
+      "memory_used_mib": 52759.985185185185
+    },
+    "peaks": {
+      "temperature_c": 45.0,
+      "power_w": 194.26,
+      "utilization_percent": 34.0,
+      "memory_used_mib": 53577.0
+    }
+  },
+  "gpu_worker_seconds": 721.191586,
+  "started_utc": "2026-12-02T18:06:11.391009+00:00",
+  "finished_utc": "2026-12-02T18:18:12.582595+00:00",
+  "official_final_accesses": 0,
+  "new_optimizer_updates": 0,
+  "weights_public": false
+}
