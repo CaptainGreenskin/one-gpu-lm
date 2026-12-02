@@ -7,3 +7,5 @@
 ![按语言的采集结果](yield.png)
 
 [匿名逐题记录](samples.csv) · [统计与硬件](summary.json) · [遥测采样](telemetry.csv)
+
+[四个训练模块的独立整数用例](integer-cases.md)

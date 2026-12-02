@@ -1,0 +1,50 @@
+{
+  "modules": 4,
+  "distinct_module_inputs": 4412,
+  "case_bank_sha256": "a6fdb6e7efc595fc6f39956d0975c5dab061fd3946792dcbe41852755367e064",
+  "private_execution_sha256": "6f249a8f493d59923229f210978ed2ecd23f86977d781dedd39fff3c6624eea9",
+  "cases_by_slot": {
+    "2": 12,
+    "6": 490,
+    "11": 3321,
+    "15": 589
+  },
+  "arms": {
+    "reference": {
+      "whole_modules": 4,
+      "scored_modules": 4,
+      "passed_cases": 4412
+    },
+    "single_mutation": {
+      "whole_modules": 0,
+      "scored_modules": 4,
+      "passed_cases": 905
+    },
+    "065": {
+      "whole_modules": 2,
+      "scored_modules": 2,
+      "passed_cases": 3811
+    }
+  },
+  "split": "training",
+  "optimizer_updates": 0,
+  "new_model_calls": 0,
+  "official_final_accesses": 0,
+  "original_labels_changed": false,
+  "reviewed_runtime_correction": {
+    "origin": "Assistant-authored single declaration edit to the actual training rollout",
+    "slot": 2,
+    "original_classification": "jest_unexecuted_assertions",
+    "negative_tokens": 233,
+    "positive_tokens": 233,
+    "changed_token_positions": 1,
+    "corrected_upstream_assertions": 8,
+    "independent_board_sizes": 13,
+    "original_correct": 1,
+    "corrected_correct": 13,
+    "deterministic_executions_per_suite": 2,
+    "private_evidence_sha256": "94bddf5a4a413de81c21c3013d3561d6257cb22874a810b30afc360d8f18bd4d",
+    "optimizer_updates": 0,
+    "official_final_accesses": 0
+  }
+}
