@@ -16,3 +16,5 @@ PYTHONPATH=. python experiments/092-sibling-adapter-midpoint/compose.py \
 [固定协议与参数标识](design.json) · [合成与误差核对](compose.py) · [开发评测](development.py) · [复算结果](report.py)
 
 [逐题开发对照和曲线](results/2026-12-03-function-development/)。
+
+[两份原权重的得失在合成后保住了几道](results/2026-12-03-function-development/parent-agreement.md)。

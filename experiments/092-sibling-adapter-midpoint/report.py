@@ -15,6 +15,20 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def parent_groups(records):
+    scores = {(row['suite'], row['slot'], row['model']): row['passed'] == 'True' for row in records}
+    output = []
+    for group in SIZES:
+        tasks = {(s, i) for s, i, _ in scores if (s if s in ('fresh', 'transfer') else 'existing') == group}
+        groups = [(False, False, 'neither'), (True, False, '085_only'),
+                  (False, True, '088_only'), (True, True, 'both')]
+        for left, right, label in groups:
+            matching = [(s, i) for s, i in tasks if scores[s, i, '085'] == left and scores[s, i, '088'] == right]
+            output.append({'group': group, 'parents_passing': label, 'tasks': len(matching),
+                           'midpoint_passed': sum(scores[s, i, '092'] for s, i in matching)})
+    return output
+
+
 def validate():
     design = read(ROOT/'design.json')
     assert design['coefficients'] == [0.5, 0.5] and design['rank'] == 8
@@ -64,6 +78,16 @@ def validate():
         assert summary['function_gate_passed'] == (passes['existing']['092']>=17 and passes['fresh']['092']>=7)
         assert summary['new_model_calls']==48 and summary['new_native_replays']==96 and summary['restored_control_answers']==144
         assert summary['official_final_accesses']==0 and not summary['weights_public']
+        agreement = path.parent/'parent-agreement.csv'
+        if agreement.is_file():
+            with agreement.open(newline='') as stream:
+                actual = list(csv.DictReader(stream))
+            calculated = parent_groups(records)
+            assert actual == [{k: str(v) for k, v in r.items()} for r in calculated]
+            for group, size in SIZES.items():
+                cohort = [r for r in calculated if r['group'] == group]
+                assert sum(r['tasks'] for r in cohort) == size
+                assert sum(r['midpoint_passed'] for r in cohort) == passes[group]['092']
 
 
 if __name__=='__main__':

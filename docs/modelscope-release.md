@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+092 在 CPU 上等权合成 085 与 088，原有、另留和迁移开发题分别通过 18/27、6/9、6/12。合成候选未达到预先登记的函数开发门槛（原有至少 17 道、另留至少 7 道）。 [逐题配对与两份原权重的得失](../experiments/092-sibling-adapter-midpoint/results/2026-12-03-function-development/parent-agreement.md)
+
 091 从 088 续训 14 步。7 道已教的对象题从 0 道变为 1 道，6 道数组保持题通过 6 道。在原有、另留和迁移开发题上分别通过 19/27、5/9、7/12。 [训练与开发的逐组得失](../experiments/091-original-prompt-distillation/results/2026-12-03-function-development/training-and-development.md)
 
 090 的同协议对照中，088 在原有、另留和迁移开发题上分别通过 17/27、5/9、6/12。本轮结束于函数开发门槛。 [两份权重的完整开发对照](../experiments/090-matched-input-contract-development/results/2026-12-03-function-development/)
