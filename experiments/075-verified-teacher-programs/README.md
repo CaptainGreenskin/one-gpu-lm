@@ -9,3 +9,5 @@
 [冻结的比较设计](design.json) · [相同权重的两种生成模式](../030-teacher-reasoning/teacher-profile.json) · [复算脚本](report.py)
 
 发布结果后，在仓库根目录运行 `python experiments/075-verified-teacher-programs/report.py` 可以核对配对、预算和通过数。
+
+[教师生成实测、耗时与配对曲线](results/2026-12-02-native-teacher/)。

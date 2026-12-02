@@ -1,0 +1,65 @@
+{
+  "cohorts": {
+    "unrepaired": {
+      "tasks": 13,
+      "modes": {
+        "direct": {
+          "native_passes": 0,
+          "admissible_labels": 0,
+          "output_tokens": 3615,
+          "thought_tokens": 0,
+          "generation_seconds": 298.95470866793767,
+          "length_limit_hits": 0,
+          "invalid_action_boundaries": 0
+        },
+        "low": {
+          "native_passes": 4,
+          "admissible_labels": 4,
+          "output_tokens": 17242,
+          "thought_tokens": 14416,
+          "generation_seconds": 1410.1103401870932,
+          "length_limit_hits": 4,
+          "invalid_action_boundaries": 3
+        }
+      },
+      "both": 0,
+      "low_only": 4,
+      "direct_only": 0,
+      "neither": 9
+    },
+    "new_sources": {
+      "tasks": 16,
+      "modes": {
+        "direct": {
+          "native_passes": 13,
+          "admissible_labels": 11,
+          "output_tokens": 4569,
+          "thought_tokens": 0,
+          "generation_seconds": 380.059082832071,
+          "length_limit_hits": 0,
+          "invalid_action_boundaries": 0
+        },
+        "low": {
+          "native_passes": 13,
+          "admissible_labels": 9,
+          "output_tokens": 20692,
+          "thought_tokens": 16275,
+          "generation_seconds": 1690.5078407429974,
+          "length_limit_hits": 6,
+          "invalid_action_boundaries": 2
+        }
+      },
+      "both": 9,
+      "low_only": 0,
+      "direct_only": 2,
+      "neither": 5
+    }
+  },
+  "physical_requests": 58,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "started_utc": "2026-12-02T00:19:00.325918+00:00",
+  "finished_utc": "2026-12-02T01:23:09.812218+00:00",
+  "label_archive_sha256": "57b65da7bf98c55eeac722d73838296f2734fd09d7b1a90877e51f9f5a10920e"
+}
