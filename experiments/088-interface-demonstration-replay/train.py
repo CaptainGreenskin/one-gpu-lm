@@ -56,7 +56,7 @@ def compare_records(root, worker, engine, design):
     if changed != design["changed_replay_positions"]:
         raise ValueError("A planned replacement was skipped or an extra record changed")
     return {"changed_replay_positions": changed, "identical_original_records": len(control)-len(changed),
-            "inputs_sha256": identity_digest([r["ids"] for r in tested]),
+            "ids_sha256": identity_digest([r["ids"] for r in tested]),
             "labels_sha256": identity_digest([r["labels"] for r in tested])}
 
 
@@ -67,6 +67,8 @@ def freeze(root, worker, design):
     worker.PROTOCOL = JOB / "two-pass-protocol.json"
     worker.SCOPE = JOB / "two-pass-source-scope.json"
     initial = worker.freeze(engine, root, design)
+    if any(initial[k] != comparison[k] for k in ("ids_sha256", "labels_sha256")):
+        raise ValueError("The optimizer must receive the compared token stream")
     scoped = engine.read(root / worker.SCOPE)
     note = design["source_087_revision"]
     project = "CaptainGreenskin/one-gpu-lm"
@@ -84,8 +86,6 @@ def freeze(root, worker, design):
     protocol["frozen_files"].update({str(p): sha256(root / p) for p in extra})
     final = JOB / "protocol.json"
     engine.preserve(root / final, protocol)
-    if any(initial[k] != comparison[k] for k in ("inputs_sha256", "labels_sha256")):
-        raise ValueError("The optimizer must receive the compared token stream")
     return {**initial, **comparison, "protocol_sha256": sha256(root / final)}
 
 
