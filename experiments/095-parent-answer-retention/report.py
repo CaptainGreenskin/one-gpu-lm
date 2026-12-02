@@ -65,6 +65,17 @@ def validate():
             assert summary['candidate_vs'][name]=={a:{'gains':len(correct['095']-correct[a]),'regressions':len(correct[a]-correct['095'])} for a in ARMS[:-1]}
         assert summary['function_gate_passed']==all(summary['passed'][g]['095']>=n for g,n in design['development']['function_gate'].items())
         assert summary['new_model_calls']==48 and summary['new_native_replays']==96 and summary['official_final_accesses']==0
+    for p in ROOT.glob('results/*/paired-retention.csv'):
+        programs=rows(p)
+        assert [(int(r['slot']),r['role']) for r in programs]==[(r['slot'],r['role']) for r in design['collection_roles']]
+        summary=read(p.parent/'summary.json')
+        for role in ('repair','retention','reserved'):
+            cohort=[r for r in programs if r['role']==role]
+            for name in ('091','094','095'):
+                for r in cohort:
+                    assert (r[name+'_passed']=='True')==(int(r[name+'_passing_cases'])==int(r['cases']))
+                assert sum(r[name+'_passed']=='True' for r in cohort)==summary['passed'][role][name]
+        assert summary['new_model_calls']==20 and summary['new_native_replays']==40 and summary['official_final_accesses']==0
 
 
 if __name__=='__main__':
