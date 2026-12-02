@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 078 · 要求只返回源码能修对更多函数吗？ | [065 和底座的开发对照](../experiments/078-function-format-transfer/) |
 | 077 · 原有测试漏过了哪些实现错误？ | [同一批代码的原生用例与边界测试](../experiments/077-native-contract-coverage/) |
 | 076 · 蒸馏新解法时保留旧能力 | [同一 27B 模型的训练与开发对照](../experiments/076-verified-distillation-replay/) |
 | 075 · 本地教师能提供多少经过测试的示范？ | [等预算推理模式与跨仓库训练数据](../experiments/075-verified-teacher-programs/) |

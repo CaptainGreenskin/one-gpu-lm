@@ -1,0 +1,84 @@
+{
+  "fixtures_sha256": "4ca6eedcacdf375e12fac6148027056605bfc7ff7517981b4a253fc86096e622",
+  "inputs_sha256": "8878cc03428e10d2aaea3a0a586db536a4d32490567f2eacf349ad6d0fba3e64",
+  "conditions": {
+    "original": "",
+    "code_only": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests."
+  },
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb"
+  },
+  "requests": {
+    "base": 60,
+    "065": 60
+  },
+  "suite_sizes": {
+    "initial": 6,
+    "composed": 12,
+    "independent": 9,
+    "fresh": 9,
+    "transfer": 12
+  },
+  "source_format_file": "experiments/061-function-response-format/design.json",
+  "history_commit": "1c012f43f915e32dee2b9dbd3b799b23ae087a94",
+  "history_csv": "experiments/076-verified-distillation-replay/results/2026-12-02-function-development/development.csv",
+  "history_csv_sha256": "bc01144a05df73413f6dbd9bba75648308dfda94949b8b20c6300a2ae86cd5ca",
+  "historical_original_requests": 72,
+  "independent_native_replays_before_registration": 72,
+  "new_transfer": {
+    "fixture_source_sha256": "c30132126ccf8179c0a5aa7cc1ee16b28ae68407024834fefa5bb91d371eb13f",
+    "fixture_sha256": "318c46574c9ff21e992eb35658a29fbfc98a90f2cba2f58c0d444cbb4069c2cf",
+    "admission_sha256": "9aef41c08e0e1bd0c46638b5a2814f0e83c506cfc8f972633e53f18d07ec40aa",
+    "tasks": 12,
+    "cases": 82,
+    "negative_controls_rejected": 12,
+    "known_training_prompt_texts_checked": 433,
+    "prior_development_prompt_texts_checked": 66,
+    "normalized_prompt_matches": 0,
+    "collection": "New project-authored development prompts and native pass/fail controls.",
+    "training_allowed": false,
+    "model_generations": 0,
+    "official_final_accesses": 0
+  },
+  "historical_replay_sha256": "0f325dae6b94148d90d129b863309e559c572c46a3a6d947eca9a4a6dc4c063c",
+  "public_sources_sha256": {
+    "experiments/073-native-module-rollouts/generate.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "experiments/073-native-module-rollouts/protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "experiments/078-function-format-transfer/study.py": "a918d9f64df2d18d210571e0f29cf1f951734951d0a2854c8d43363a00a24f83",
+    "experiments/061-function-response-format/design.json": "8ce6ccc4cf55288affe82e0027e102088126d125766f3b3f7e1c025a153b4614",
+    "experiments/076-verified-distillation-replay/results/2026-12-02-function-development/development.csv": "bc01144a05df73413f6dbd9bba75648308dfda94949b8b20c6300a2ae86cd5ca",
+    "experiments/078-function-format-transfer/report.py": "57733922eca1b441a58d0a501d2a821010e0efb3834438426fe5f77efdb8fdef"
+  },
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "format_study.py": "a918d9f64df2d18d210571e0f29cf1f951734951d0a2854c8d43363a00a24f83"
+  },
+  "calls_per_task_and_condition": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "decode": "greedy",
+  "function_gate": {
+    "existing": 17,
+    "fresh": 7
+  },
+  "official_final_accesses": 0,
+  "optimizer_updates": 0,
+  "model_generations_at_registration": 0,
+  "weights_public": false,
+  "new_requests": "Both models receive the identical fixed suffix on 48 functions. Both also receive the original prompt on the 12 new transfer tasks.",
+  "matched_originals": "Re-executed 72 archived control programs under their original prompts. No replacement or additional samples.",
+  "scoring": "Every new actual completion is executed twice. A solved task requires identical native verdicts and all cases passing. Report every disagreement.",
+  "transfer_role": "Report all twelve new development specifications separately. They do not replace either registered function gate.",
+  "next_stage": "Only a 065 source-only condition meeting both existing function gates enters matched six-repository development with the established tool protocol. Only a passing development pipeline may open a new independent final.",
+  "cpu_gpu_boundary": "Only the questions are sent to the model. Native examples, reference answers and graders remain private."
+}
