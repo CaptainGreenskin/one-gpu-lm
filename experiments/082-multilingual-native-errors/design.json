@@ -1,0 +1,47 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb"
+  },
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "credits_per_task": 1,
+  "correction_rule": "Keep a real, identical native test failure on two executions and a full source reference, when the served program ended at EOS before the output limit. Keep compiler, runner, coverage and truncation outcomes separate.",
+  "retention_rule": "Keep real parent successes when the entire native suite passes twice and generation ended at EOS before the output limit.",
+  "inputs_sha256": "d8df2c660bf00a81de86f5c1a10c5ab626e7fcb92aae20196d6d8c7770b6c57e",
+  "fixtures_sha256": "29346723680f2865fd34549423374316580347e467204da1bf13bdc078f2b7c3",
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a",
+    "error_study.py": "d17071265c5d3d30c98affa98a2d2048c282125cc3d9bb18327bc2ebdf46da44",
+    "error_study_079.py": "5f42999f5d5993967825e5855896f8847715056344de7725ea481a3fd8b9d3fc"
+  },
+  "native_intake_sha256": "18f5f1000cb0ea61d991657b44c3a6099ff311db622f0bcb95627128eb8ef727",
+  "requests": {
+    "065": 17
+  },
+  "verified_native_cases": 137,
+  "languages": {
+    "javascript": 8,
+    "cpp": 9
+  },
+  "collection": "All 17 CPU-admitted additional training-only modules from two previously reviewed MIT source trees. One greedy call per task, classify each strict outcome using two genuine executions. Review candidate preference pairs before any training.",
+  "source_commit": "bd627e77c80afd5b9cb865057169bdb32fecb6c2",
+  "native_control_sha256": "00d14e2ecc4922b7b9ea3f58541dcc38349405b2b6bd3d68d27a7ceedcf95ef8",
+  "new_model_calls_at_registration": 0,
+  "official_final_accesses": 0,
+  "optimizer_updates": 0,
+  "weights_public": false
+}
