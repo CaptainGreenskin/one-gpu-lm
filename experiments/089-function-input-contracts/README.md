@@ -9,3 +9,5 @@
 [固定措辞与执行入口](study.py) · [冻结的输入和预算](design.json) · [公开配对成绩复算](report.py)
 
 [三组实测结果、逐题变化和硬件开销](results/2026-12-02-input-contracts/)。
+
+[自蒸馏程序的逐字解码与训练长度核验](results/2026-12-02-input-contracts/distillation-labels.md)。
