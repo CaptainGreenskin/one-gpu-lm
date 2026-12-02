@@ -1,0 +1,40 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "adapter_files_sha256": {
+    "065": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb"
+  },
+  "credits_per_task": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "inputs_sha256": "09aea5d252080990b121c6a96b37260dc6947b31adbb98342386cdc79f6fa554",
+  "fixtures_sha256": "b08b1ceb911170519c983bfb5b583f3ea6557b10f80a44902207090d1e7f8502",
+  "requests": {
+    "065": 31
+  },
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "grade_multisource_teacher.py": "0a19d2e19dac320a6ef07d82fe0e5fdc4c0fcdc91aea8c993720f75e27a06fb9",
+    "multisource_teacher_collection.py": "92ac9f6f333c212586088fe99e00461519a182fe0e9b242b09110fc5a2a6d875",
+    "multisource_native_worker.py": "1f46828eaf834ee8b7c22539eb45522782b5e286bfc58b4f551d709cea6dfd90",
+    "contract_study.py": "c38071b6b3b69cda50120eae6e6c237cda4ebe149128feaf8b9dafae2ee2592a",
+    "error_study.py": "d7d71706e4ae519b2a2cc76ac0bc048d5d02b7f162fd9462ffcc588568eebec5",
+    "error_study_079.py": "5f42999f5d5993967825e5855896f8847715056344de7725ea481a3fd8b9d3fc"
+  },
+  "encoding_sha256": "4ef5e0caa9d16129dc35c173e0c8c07a806c440ff92e8e4f3660c6b622163570",
+  "native_cases": 261,
+  "rule_commit": "8f83eaec3b2df77f4007e8a0c4231128ddf99e87",
+  "source_native_controls_sha256": "ec08377e8ecee7551986d5ea7f2233e70509187babc4db0885c266f2cfff717b",
+  "prior_answer_commit": "af4e94e10fc386a289c7335d16440e3bb2ad54ed",
+  "official_final_accesses": 0,
+  "optimizer_updates": 0,
+  "new_model_calls_at_registration": 0
+}
