@@ -13,3 +13,5 @@
 ![按任务类型统计通过数](coverage.png)
 
 [匿名逐题记录](paired-scores.csv) · [分组、复跑与生成耗时](summary.json) · [单卡采样](telemetry.csv)
+
+[单个新增用例对真实误答的复判](case-replay/)。
