@@ -18,3 +18,5 @@ python experiments/080-native-preference-retention/report.py
 单卡训练先保存 065 在每条保留轨迹最多 16 个预测位置上的概率，再更新同一份 LoRA。每个位置单独记录概率最高的 32 个 token，其余 token 的概率合并为一项。因此，图里的 KL 能反映前 32 项及剩余总概率的变化。剩余 token 之间重新分配概率的情况需要额外测量。两组保留轨迹分别计算平均值，使仓库操作和正确程序对损失的权重相同。
 
 [080 训练曲线与独立恢复记录](results/2026-12-02-training/)。
+
+[080 与底座、065 的函数开发对照](results/2026-12-02-function-development/)。
