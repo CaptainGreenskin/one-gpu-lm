@@ -3,6 +3,7 @@ from collections import Counter
 import csv
 import json
 from pathlib import Path
+import runpy
 
 
 ROOT = Path(__file__).resolve().parent
@@ -47,11 +48,28 @@ def validate():
     assert design["original_answers"]==14 and design["new_model_calls"]==28
     assert design["cohorts"]["paired"]["requests"]=={"088":28}
     assert design["optimizer_updates"]==design["official_final_accesses"]==0
+    if (ROOT/"list-input-design.json").is_file():
+        runpy.run_path(str(ROOT/"list_report.py"))["validate"]()
     for table in ROOT.glob("results/*/programs.csv"):
         result=json.loads((table.parent/"summary.json").read_bytes())
         assert summarize(table)==result["groups"] and result["new_native_replays"]==56
         assert result["new_model_calls"]==28 and result["restored_answers"]==14
         assert result["official_final_accesses"]==result["optimizer_updates"]==0
+        with table.open(newline="") as stream:
+            trials={(r["slot"],r["arm"]):r for r in csv.DictReader(stream)}
+        counts=Counter()
+        for slot,arm in trials:
+            base=trials[slot,arm]
+            if arm!="original" or base["passed"]=="True" or base["hit_limit"]=="True":
+                continue
+            for extra in ("general","declared"):
+                r=trials[slot,extra]
+                if r["passed"]=="True" and r["hit_limit"]=="False":
+                    counts[extra]+=1
+                    break
+        examples=result["verified_training_examples"]
+        assert counts==examples["by_teacher_condition"] and sum(counts.values())==examples["training_pairs"]
+        assert examples["optimizer_updates"]==examples["official_final_accesses"]==0
 
 
 if __name__=="__main__":

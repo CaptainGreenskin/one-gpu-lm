@@ -1,0 +1,220 @@
+{
+  "groups": {
+    "taught": {
+      "tasks": 6,
+      "arms": {
+        "original": {
+          "passed": 0,
+          "case_passes": 12
+        },
+        "general": {
+          "passed": 5,
+          "case_passes": 179
+        },
+        "declared": {
+          "passed": 6,
+          "case_passes": 204
+        }
+      },
+      "paired": {
+        "general_vs_original": {
+          "gains": 5,
+          "regressions": 0
+        },
+        "declared_vs_original": {
+          "gains": 6,
+          "regressions": 0
+        },
+        "declared_vs_general": {
+          "gains": 1,
+          "regressions": 0
+        }
+      }
+    },
+    "prior_success": {
+      "tasks": 5,
+      "arms": {
+        "original": {
+          "passed": 5,
+          "case_passes": 170
+        },
+        "general": {
+          "passed": 5,
+          "case_passes": 170
+        },
+        "declared": {
+          "passed": 4,
+          "case_passes": 143
+        }
+      },
+      "paired": {
+        "general_vs_original": {
+          "gains": 0,
+          "regressions": 0
+        },
+        "declared_vs_original": {
+          "gains": 0,
+          "regressions": 1
+        },
+        "declared_vs_general": {
+          "gains": 0,
+          "regressions": 1
+        }
+      }
+    },
+    "remaining_error": {
+      "tasks": 3,
+      "arms": {
+        "original": {
+          "passed": 0,
+          "case_passes": 9
+        },
+        "general": {
+          "passed": 0,
+          "case_passes": 56
+        },
+        "declared": {
+          "passed": 1,
+          "case_passes": 81
+        }
+      },
+      "paired": {
+        "general_vs_original": {
+          "gains": 0,
+          "regressions": 0
+        },
+        "declared_vs_original": {
+          "gains": 1,
+          "regressions": 0
+        },
+        "declared_vs_general": {
+          "gains": 1,
+          "regressions": 0
+        }
+      }
+    },
+    "all": {
+      "tasks": 14,
+      "arms": {
+        "original": {
+          "passed": 5,
+          "case_passes": 191
+        },
+        "general": {
+          "passed": 10,
+          "case_passes": 405
+        },
+        "declared": {
+          "passed": 11,
+          "case_passes": 428
+        }
+      },
+      "paired": {
+        "general_vs_original": {
+          "gains": 5,
+          "regressions": 0
+        },
+        "declared_vs_original": {
+          "gains": 7,
+          "regressions": 1
+        },
+        "declared_vs_general": {
+          "gains": 2,
+          "regressions": 1
+        }
+      }
+    }
+  },
+  "new_model_calls": 28,
+  "restored_answers": 14,
+  "new_native_replays": 56,
+  "restored_native_replays": 28,
+  "case_entries_per_arm": 476,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "registration_commit": "66fd2fd36810341379a86c4791f612c774ba33e0",
+  "original_commit": "6919c34c3de89562ced104b3c5d7ce4930ee5e96",
+  "started_utc": "2026-12-02T15:29:14.348099+00:00",
+  "finished_utc": "2026-12-02T15:42:30.242181+00:00",
+  "gpu_worker_seconds": 795.894082,
+  "hardware": {
+    "samples": 150,
+    "last_collector_samples": 150,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-02T15:29:55.622917+00:00",
+    "sampled_until_utc": "2026-12-02T15:42:26.894499+00:00",
+    "sample_span_seconds": 751.271582,
+    "median_gap_seconds": 5.0422,
+    "max_gap_seconds": 5.048405,
+    "sample_means": {
+      "temperature_c": 41.56666666666667,
+      "power_w": 184.3212,
+      "utilization_percent": 31.866666666666667,
+      "memory_used_mib": 52872.12666666666
+    },
+    "peaks": {
+      "temperature_c": 47.0,
+      "power_w": 201.62,
+      "utilization_percent": 38.0,
+      "memory_used_mib": 53609.0
+    }
+  },
+  "generation_tokens_by_arm": {
+    "original": {
+      "input_tokens": 1392,
+      "output_tokens": 2263
+    },
+    "general": {
+      "input_tokens": 1924,
+      "output_tokens": 2505
+    },
+    "declared": {
+      "input_tokens": 2201,
+      "output_tokens": 2426
+    }
+  },
+  "private_answer_archive_sha256": "bad4fdda81b69e8ad715f0a5b9e7230d36a9a910240a68fa6b16be025d0433cd",
+  "verified_training_examples": {
+    "training_pairs": 7,
+    "native_case_entries_per_pair": 34,
+    "by_teacher_condition": {
+      "general": 5,
+      "declared": 2
+    },
+    "by_language": {
+      "python": 5,
+      "javascript": 2
+    },
+    "by_group": {
+      "taught": 6,
+      "remaining_error": 1
+    },
+    "families": 7,
+    "matching_087_target_for_same_task": 0,
+    "private_pair_sha256": "c3ecf52efbf1660226c8f984dc2c1005af261f3613c82454d559986f5f337bac",
+    "provenance": {
+      "fixture_source": "CaptainGreenskin/one-gpu-lm",
+      "fixture_measurement_commit": "a7aadcb52a6cf35f79846872184d49aee7f995ce",
+      "project_license_sha256": "cc7446856b8c1acccb8c2ea53af0cc508135f91614c27eb03e881ed92641bdc0",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "teacher_adapter": {
+        "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+        "adapter_model.safetensors": "56f2fd076e6d4dcb137334aea9cb3bb2a95b0986255a2459ef99d372048d40b1"
+      },
+      "source_and_teacher_training_only": true
+    },
+    "separate_list_controls": 15,
+    "list_control_languages": {
+      "python": 9,
+      "javascript": 6
+    },
+    "list_control_case_entries": 660,
+    "new_model_calls_for_admission": 0,
+    "optimizer_updates": 0,
+    "official_final_accesses": 0,
+    "rules_commit": "6112dc4e6c397c17939a083663cd3d3b6f4124b4"
+  }
+}
