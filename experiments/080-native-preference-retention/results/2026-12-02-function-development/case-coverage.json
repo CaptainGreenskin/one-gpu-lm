@@ -1,0 +1,110 @@
+{
+  "all": {
+    "tasks": 48,
+    "cases": 260,
+    "passed_cases": {
+      "base": 192,
+      "065": 184,
+      "080": 191
+    },
+    "changed_task_counts": [
+      {
+        "suite": "composed",
+        "slot": 12,
+        "language": "cpp",
+        "parent": 2,
+        "candidate": 1,
+        "cases": 5
+      },
+      {
+        "suite": "fresh",
+        "slot": 1,
+        "language": "python",
+        "parent": 0,
+        "candidate": 3,
+        "cases": 5
+      },
+      {
+        "suite": "transfer",
+        "slot": 5,
+        "language": "javascript",
+        "parent": 7,
+        "candidate": 6,
+        "cases": 7
+      },
+      {
+        "suite": "transfer",
+        "slot": 11,
+        "language": "cpp",
+        "parent": 0,
+        "candidate": 6,
+        "cases": 8
+      }
+    ]
+  },
+  "existing": {
+    "tasks": 27,
+    "cases": 133,
+    "passed_cases": {
+      "base": 88,
+      "065": 94,
+      "080": 93
+    },
+    "changed_task_counts": [
+      {
+        "suite": "composed",
+        "slot": 12,
+        "language": "cpp",
+        "parent": 2,
+        "candidate": 1,
+        "cases": 5
+      }
+    ]
+  },
+  "fresh": {
+    "tasks": 9,
+    "cases": 45,
+    "passed_cases": {
+      "base": 35,
+      "065": 32,
+      "080": 35
+    },
+    "changed_task_counts": [
+      {
+        "suite": "fresh",
+        "slot": 1,
+        "language": "python",
+        "parent": 0,
+        "candidate": 3,
+        "cases": 5
+      }
+    ]
+  },
+  "transfer": {
+    "tasks": 12,
+    "cases": 82,
+    "passed_cases": {
+      "base": 69,
+      "065": 58,
+      "080": 63
+    },
+    "changed_task_counts": [
+      {
+        "suite": "transfer",
+        "slot": 5,
+        "language": "javascript",
+        "parent": 7,
+        "candidate": 6,
+        "cases": 7
+      },
+      {
+        "suite": "transfer",
+        "slot": 11,
+        "language": "cpp",
+        "parent": 0,
+        "candidate": 6,
+        "cases": 8
+      }
+    ]
+  }
+}

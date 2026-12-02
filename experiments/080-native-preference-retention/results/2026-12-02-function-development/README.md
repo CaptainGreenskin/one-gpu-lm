@@ -23,3 +23,5 @@
 ![函数通过数与相对 065 的配对变化](development.png)
 
 [匿名逐题结果](paired-scores.csv) · [按语言和题组的配对变化](language-scores.csv) · [配对统计和硬件记录](summary.json) · [训练与开发文本对照](training-development-overlap.json) · [遥测采样](telemetry.csv)
+
+按单个测试用例复算，48 题共有 260 个用例。底座通过 192 个，065 通过 184 个，080 通过 191 个。与 065 相比，有 2 道题多通过了用例、2 道题少通过了用例。每道题的用例数不同，发布门槛按整题全通过计算。[按组汇总与四道变化明细](case-coverage.json)

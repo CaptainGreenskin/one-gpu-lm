@@ -93,6 +93,10 @@ def output_checks(rules):
         assert lang==[{k:str(v) for k,v in row.items()} for row in language_scores(rows)]
         assert actual['new_model_calls'] == 48 and actual['previous_matched_controls'] == 96
         assert actual['official_final_accesses'] == 0
+        coverage_file = file.parent/'case-coverage.json'
+        if coverage_file.is_file():
+            from case_coverage import coverage
+            assert coverage(rows) == json.loads(coverage_file.read_text())
 
 
 if __name__ == "__main__":
