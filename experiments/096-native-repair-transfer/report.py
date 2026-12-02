@@ -2,7 +2,9 @@
 import csv
 from hashlib import sha256
 import json
+import math
 from pathlib import Path
+import re
 import runpy
 
 
@@ -12,6 +14,24 @@ RULES=runpy.run_path(str(ROOT/'protocol.py'))
 
 def read(path):
     return json.loads(path.read_bytes())
+
+
+def csv_rows(path):
+    with path.open(newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def verify_curve(path, retry):
+    cumulative = {'eligible_modules': 0, 'review': 0, 'feedback': 0}
+    expected = [cumulative.copy()]
+    for module in sorted({r['module'] for r in retry}):
+        cumulative['eligible_modules'] += 1
+        for row in retry:
+            if row['module'] == module:
+                cumulative[row['arm']] += int(RULES['passed'](row))
+        expected.append(cumulative.copy())
+    actual = [{k: int(v) for k, v in r.items()} for r in csv_rows(path)]
+    assert actual == expected, 'The curve must reproduce each pair in the declared module order'
 
 
 def validate():
@@ -39,30 +59,57 @@ def validate():
                 assert rec['extra_count']==6
     for folder in (ROOT/'results').glob('*/outcomes.csv'):
         summary=read(folder.parent/'summary.json')
-        with folder.open(newline='') as fh:
-            rows=list(csv.DictReader(fh))
+        rows=csv_rows(folder)
         for r in rows:
             for key in ('ended','replay_agrees','reserved','hit_limit'):
                 assert r[key] in ('True','False')
                 r[key]=r[key]=='True'
             for key in ('slot','input_tokens','output_tokens'):
                 r[key]=int(r[key])
-            assert 0<r['input_tokens']<=8192 and 0<=r['output_tokens']<=512 and len(r['response_sha256'])==64
+            assert 0<r['input_tokens']<=8192 and 0<=r['output_tokens']<=512
+            assert all(re.fullmatch('[0-9a-f]{64}',r[k]) for k in ('response_sha256','code_sha256','input_tokens_sha256','payload_sha256'))
+            assert math.isfinite(float(r['generation_seconds'])) and float(r['generation_seconds'])>=0
+            assert not (r['ended'] and r['hit_limit'])
+            assert bool(r['diagnostic_kind'])==bool(r['diagnostic_sha256'])
+            if r['diagnostic_kind']:
+                assert r['arm']=='baseline' and re.fullmatch('[0-9a-f]{64}',r['diagnostic_sha256'])
         direct=[r for r in rows if r['arm']=='baseline']
         retry=[r for r in rows if r['arm']!='baseline']
-        assert [r['module'] for r in direct]==read(first)['cohorts']['baseline']['modules']
+        initial=read(first)['cohorts']['baseline']
+        assert [r['module'] for r in direct]==initial['modules']
+        controls=[{k: '' if v is None else str(v) for k,v in r.items()} for r in initial['source_controls']]
+        assert csv_rows(folder.parent/'source-controls.csv')==controls
+        enrolled={r['module']:r for r in initial['source_controls'] if r['accepted']}
+        assert all(r['reserved']==enrolled[r['module']]['reserved'] and r['language']==enrolled[r['module']]['language'] for r in rows)
+        assert [r['slot'] for r in direct]==list(range(1,len(direct)+1))
+        assert [r['slot'] for r in retry]==list(range(1,len(retry)+1))
         assert summary['counts']==RULES['tally'](direct,retry)
         assert summary['actual_model_calls']==len(rows) and summary['dual_suite_replays']==2*len(rows)
+        assert summary['individual_suite_executions']==4*len(rows)
+        assert summary['verified_retention_modules']==sum(not r['reserved'] and RULES['passed'](r) for r in direct)
+        assert summary['verified_repair_modules']==summary['counts']['unique_verified_repairs']
         assert summary['official_final_accesses']==summary['optimizer_updates']==0 and not summary['weights_public']
         handoff=ROOT/'paired-handoff.json'
+        spec=read(handoff)['cohorts']['paired']
+        assert spec['model']==rules['model'] and spec['requests']=={rules['model']:len(retry)}
+        assert spec['baseline_answers_sha256']==summary['private_answer_archives_sha256']['baseline']
+        assert [(r['module'],r['arm']) for r in retry]==[(r['module'],r['arm']) for r in spec['assignments']]
         if retry:
-            spec=read(handoff)['cohorts']['paired']
-            assert spec['requests']=={rules['model']:len(retry)}
-            assert [(r['module'],r['arm']) for r in retry]==[(r['module'],r['arm']) for r in spec['assignments']]
+            originals={r['module']:r for r in direct}
+            for row,assignment in zip(retry,spec['assignments'],strict=True):
+                original=originals[row['module']]
+                assert RULES['eligible'](original) and not row['reserved']
+                assert assignment['original_response_sha256']==original['response_sha256']
+                assert assignment['original_code_sha256']==original['code_sha256']
+                expected_diagnostic=original['diagnostic_sha256'] if row['arm']=='feedback' else None
+                assert assignment['diagnostic_sha256']==expected_diagnostic
+                if RULES['passed'](row):
+                    assert row['code_sha256']!=original['code_sha256']
             for i in range(0,len(retry),2):
                 a,b=retry[i:i+2]
                 arms=['feedback','review'] if RULES['feedback_first'](a['module']) else ['review','feedback']
                 assert a['module']==b['module'] and [a['arm'],b['arm']]==arms
+        verify_curve(folder.parent/'paired-curve.csv',retry)
         assert all(len(v)==64 for v in summary['private_answer_archives_sha256'].values())
 
 

@@ -1,0 +1,98 @@
+{
+  "counts": {
+    "baseline": 21,
+    "fully_passed_first_try": 13,
+    "first_try_upstream_passed": 14,
+    "reserved": 2,
+    "reserved_passed": 1,
+    "eligible_actual_errors": 5,
+    "new_repair_calls": 10,
+    "review_passed": 0,
+    "feedback_passed": 1,
+    "both_passed": 0,
+    "feedback_only": 1,
+    "review_only": 0,
+    "neither": 4,
+    "unique_verified_repairs": 1,
+    "eligible_by_language": {
+      "python": 4,
+      "cpp": 1
+    }
+  },
+  "actual_model_calls": 31,
+  "dual_suite_replays": 62,
+  "individual_suite_executions": 124,
+  "hardware": {
+    "baseline": {
+      "samples": 99,
+      "last_collector_samples": 99,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T23:25:07.287248+00:00",
+      "sampled_until_utc": "2026-12-02T23:33:21.440630+00:00",
+      "sample_span_seconds": 494.153382,
+      "median_gap_seconds": 5.0425835,
+      "max_gap_seconds": 5.045732,
+      "sample_means": {
+        "temperature_c": 37.27272727272727,
+        "power_w": 178.32151515151514,
+        "utilization_percent": 31.505050505050505,
+        "memory_used_mib": 52499.37373737374
+      },
+      "peaks": {
+        "temperature_c": 42.0,
+        "power_w": 190.5,
+        "utilization_percent": 34.0,
+        "memory_used_mib": 53625.0
+      }
+    },
+    "paired": {
+      "samples": 70,
+      "last_collector_samples": 70,
+      "last_collector_errors": 0,
+      "nominal_interval_seconds": 5,
+      "sampled_from_utc": "2026-12-02T23:35:54.892622+00:00",
+      "sampled_until_utc": "2026-12-02T23:41:42.827639+00:00",
+      "sample_span_seconds": 347.935017,
+      "median_gap_seconds": 5.042484,
+      "max_gap_seconds": 5.06319,
+      "sample_means": {
+        "temperature_c": 37.5,
+        "power_w": 174.59642857142856,
+        "utilization_percent": 30.142857142857142,
+        "memory_used_mib": 52210.5
+      },
+      "peaks": {
+        "temperature_c": 46.0,
+        "power_w": 214.18,
+        "utilization_percent": 51.0,
+        "memory_used_mib": 53819.0
+      }
+    }
+  },
+  "gpu_time": {
+    "baseline": {
+      "started_utc": "2026-12-02T23:24:25.405451+00:00",
+      "finished_utc": "2026-12-02T23:33:26.072952+00:00"
+    },
+    "paired": {
+      "started_utc": "2026-12-02T23:35:11.679361+00:00",
+      "finished_utc": "2026-12-02T23:41:47.120128+00:00"
+    }
+  },
+  "private_answer_archives_sha256": {
+    "baseline": "5dfbc8516e1db1b42760df07452202e809cbe1c99d542cbdbeb227f2cea50d78",
+    "paired": "1f70db0df310cfb32f2765f2f328af1a58df41793bde21e48d56b2d3663c8bb1"
+  },
+  "training_export_sha256": "24dd27a0c8c14f03eabe293a009570e4c265378d1e7b3d0ad50786195ae1d954",
+  "unpaired_first_try_failure_reasons": {
+    "only_supplementary_failed": 1,
+    "no_repeatable_diagnostic": 1,
+    "reserved": 1
+  },
+  "verified_retention_modules": 12,
+  "verified_repair_modules": 1,
+  "official_final_accesses": 0,
+  "optimizer_updates": 0,
+  "weights_public": false
+}
