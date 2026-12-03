@@ -20,3 +20,5 @@
 横轴为来源内的题号。灰色点线表示经执行验证的参考答案长度，黑色叉号标记用例未全部通过的答卷。八题只覆盖两个库的 Python 接口组合。
 
 [匿名逐题行为和预算](paired.csv) · [判分器的正确、逻辑错误和语法错误对照](grader-controls.csv) · [配对结果与运行成本](summary.json) · [GPU 采样](telemetry.csv)
+
+[三份实际错答的局部修正与新增输入验证](edited-witnesses.md)

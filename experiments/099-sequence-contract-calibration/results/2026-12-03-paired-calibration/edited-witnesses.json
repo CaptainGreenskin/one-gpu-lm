@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "slot": 2,
+      "source": "pipe",
+      "target_tokens": 187,
+      "within_budget": true,
+      "changed_program": true,
+      "observed_original_correct": 39,
+      "observed_new_correct": 23,
+      "observed_code_sha256": "c69b23babcb52fca46263bfaec6f9b185fd9998d4e56167e3a5e366ae18bcbb5",
+      "patch_original_correct": 48,
+      "patch_new_correct": 32,
+      "patch_code_sha256": "8d8075a2017c5c7ef8ebefec410bc8efcb0e163e94792aeafae1de49309849e2",
+      "verified_compact_repair": true
+    },
+    {
+      "slot": 7,
+      "source": "sorted",
+      "target_tokens": 419,
+      "within_budget": true,
+      "changed_program": true,
+      "observed_original_correct": 29,
+      "observed_new_correct": 19,
+      "observed_code_sha256": "a6564c07e4672ec8dfed9bb7b0018f198fb6ce43e03f027cb9d8a035ac7b350b",
+      "patch_original_correct": 48,
+      "patch_new_correct": 32,
+      "patch_code_sha256": "540facc4d3a78aab5e4f543f6627f0cae1c82b645b9aa1990107dd9c52077603",
+      "verified_compact_repair": true
+    },
+    {
+      "slot": 8,
+      "source": "sorted",
+      "target_tokens": 453,
+      "within_budget": true,
+      "changed_program": true,
+      "observed_original_correct": 15,
+      "observed_new_correct": 12,
+      "observed_code_sha256": "d69b1c112bb2487f813c00d72fd7f51953b143baa1e568bf483bfb95994bbe69",
+      "patch_original_correct": 48,
+      "patch_new_correct": 32,
+      "patch_code_sha256": "a09bc8a54be4be2bc23055147ed2213ac9b9268099f16d9f541a71c1b1a269b4",
+      "verified_compact_repair": true
+    }
+  ],
+  "verified_compact_repairs": 3,
+  "observed_failures": 3,
+  "original_cases_per_program": 48,
+  "new_seed_cases_per_program": 32,
+  "native_program_executions": 18,
+  "optimizer_updates": 0,
+  "new_model_generations": 0,
+  "official_final_accesses": 0,
+  "frozen_edits_sha256": "f9e296a086ecdb53eb8c66bb4fdd38ceec6e2209c0411479444bf069cfb03f0e",
+  "observed_output_archive_sha256": "e7498c33443fa0447be4643de423af993b78e26752676d33e1d13bd6b3a27787",
+  "private_edit_bundle_sha256": "e578172d4d514b4991bd10ef4f8a8919f7539d28fb9794e1bb062c9cf04cd837",
+  "scope": "Editor-provided corrections to three observed training-source failures. Original inputs inspected; extra traces frozen with the edits before execution. Same case generator and upstream specification."
+}
