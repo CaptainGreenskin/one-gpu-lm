@@ -1,0 +1,55 @@
+{
+  "experiment": "099-sequence-contract-calibration",
+  "cohorts": {
+    "sequence": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "comparison_protocol_sha256": {
+        "098": "f127b9e1a6f8021f563d0acdb34928c67b71d1cd0a3d39772ca869a227b40291"
+      },
+      "adapter_files_sha256": {
+        "098": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "78faed26a75eceae6f278a326ada8a9ecc481777a49a6953a1d8f74169acf901"
+        }
+      },
+      "requests": {
+        "base": 8,
+        "098": 8
+      },
+      "inputs_sha256": "6f77212ed1097b46a1816eedcf38c0f80acf795f3941da9826542113db061158",
+      "fixtures_sha256": "8f5fad5a674d88f03aab66fac4f8570d645ab6408ebc52e219cfbdada1ab575a",
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "fit_study.py": "cde4233632dcc7cc8573550590db5424ee1fba61e15a7ab5fd309c10a26f5aef"
+      },
+      "official_final_accesses": 0
+    }
+  },
+  "worker_paths": {
+    "recorded_073.py": "experiments/073-native-module-rollouts/generate.py",
+    "protocol.py": "experiments/073-native-module-rollouts/protocol.py",
+    "fit_study.py": "experiments/099-sequence-contract-calibration/study.py"
+  },
+  "candidate_handoff_commit": "af9e65d8dc40f0fce17ae5f03f96608878d90ad6",
+  "cpu_receipt_sha256": "9e7d52a38af3b88e96994ffbc688d48a0ff2e0ca3def3e4d937238421ce1a3fa",
+  "baseline_coverage_receipt_sha256": "f7c57c4b8e156280fb1297528443c9daa248b5021f071098b5a58960fe245062",
+  "calls_per_arm_per_prompt": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "decode": "greedy",
+  "order": "Base then 098, same eight original questions and prefix token IDs in source-enrollment order.",
+  "prerequisite": "Reserve GPU priority for 098 release evaluation and original-source recovery. Run this separate calibration after a missed 098 development gate and completed source recovery.",
+  "primary": "Count actual hit_generation_limit flags, with and without all 48 checks passing, per arm. Mark a capped task from the backend flag, independently of native success or syntax.",
+  "secondary": "Paired full program successes and failures on 32 discovery plus 16 separate-seed traces. Each program runs twice in a fresh offline sandbox, full success requires agreement and all cases. Publish all eight slots including syntax/runtime failures.",
+  "followup": "Only a real failing response that reached the limit can seed later truncation-specific training, after separate registration and provenance review. If neither arm reaches it on a failing task, report that coverage gap.",
+  "native_executions_per_answer": 2,
+  "model_generations_at_registration": 0,
+  "optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "scope": "Training-source calibration, eight composed Python APIs from two pinned library families. No repository, multilingual or release success is estimated here.",
+  "release_gate": false,
+  "weights_public": false
+}

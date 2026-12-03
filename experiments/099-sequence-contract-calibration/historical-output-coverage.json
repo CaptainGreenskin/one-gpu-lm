@@ -1,0 +1,84 @@
+{
+  "arms": [
+    {
+      "cohort": "native",
+      "model": "091",
+      "calls": 19,
+      "capped": 0,
+      "max_output_tokens": 413,
+      "p90_nearest_rank": 233
+    },
+    {
+      "cohort": "project",
+      "model": "091",
+      "calls": 17,
+      "capped": 0,
+      "max_output_tokens": 355,
+      "p90_nearest_rank": 288
+    },
+    {
+      "cohort": "project",
+      "model": "094",
+      "calls": 17,
+      "capped": 0,
+      "max_output_tokens": 339,
+      "p90_nearest_rank": 292
+    },
+    {
+      "cohort": "project",
+      "model": "095",
+      "calls": 17,
+      "capped": 0,
+      "max_output_tokens": 332,
+      "p90_nearest_rank": 295
+    },
+    {
+      "cohort": "project",
+      "model": "097",
+      "calls": 17,
+      "capped": 0,
+      "max_output_tokens": 358,
+      "p90_nearest_rank": 341
+    }
+  ],
+  "eligible_generated_responses": 87,
+  "distinct_original_prompts": 36,
+  "capped_responses": 0,
+  "training_only": true,
+  "new_model_calls": 0,
+  "new_optimizer_updates": 0,
+  "new_final_accesses": 0,
+  "source_archive_receipts": [
+    {
+      "model": "091",
+      "cohort": "project",
+      "publication": "5a1ac7ea2e7b08940a92370dfab1688c6a5e4344",
+      "archive_sha256": "e5dfcf2051c7d88973d78bd9c11f3074801eb49694134650efda785a98f4b34e"
+    },
+    {
+      "model": "094",
+      "cohort": "project",
+      "publication": "76fafa538baba1feb54129675bfb34a4a3cba384",
+      "archive_sha256": "0d38e957b9404154ab2a40fa48f3b149e6c0fe051d0955d16acc86a52e36fa77"
+    },
+    {
+      "model": "095",
+      "cohort": "project",
+      "publication": "50fd7dc65ce341e44c28bad7f4aa948c0e27aba3",
+      "archive_sha256": "f0e85db1b8d4ce4b7aaabff650ff134571779c1e9e71dcc599f6a7b410a04205"
+    },
+    {
+      "model": "097",
+      "cohort": "project",
+      "publication": "aa847b4a0dfa3e96788b1b0a16f0fcd1578666a2",
+      "archive_sha256": "62c16bf7a0a666144826d6e7899371a5ea99064aedf48d0d578ea306b4a5bff3"
+    },
+    {
+      "model": "091",
+      "cohort": "native",
+      "publication": "98be0938724377e8e283d35c7aa55c73ea2a7ab3",
+      "archive_sha256": "5dfbc8516e1db1b42760df07452202e809cbe1c99d542cbdbeb227f2cea50d78"
+    }
+  ],
+  "rows_sha256": "597e5963f0c2626646956fe4342ebaf277504bde900cc2406d6a8f0ce88e5021"
+}
