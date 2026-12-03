@@ -69,6 +69,24 @@ def validate():
             assert current['record']==previous['record'] and current['label_mode']==previous['label_mode']
             if current['label_mode'] in ('retain','action'):
                 assert current['tokens']==previous['tokens'] and current['supervised_tokens']==previous['supervised_tokens']
+        attestation=path.parent/'audit-replay.json'
+        if attestation.exists():
+            audit=read(attestation)
+            first,repeat=read(registration),read(second)
+            assert audit['first_reported_protocol_sha256']==decision['first_reported_protocol_sha256']
+            assert audit['first_registered_protocol_sha256']==first['protocol_sha256']
+            assert audit['retry_reported_protocol_sha256']==training['protocol_sha256']==repeat['protocol_sha256']
+            assert audit['optimizer_inputs_sha256']==first['ids_sha256']==repeat['ids_sha256']
+            assert audit['optimizer_labels_sha256']==first['labels_sha256']==repeat['labels_sha256']
+            assert audit['same_weight_bytes']==(audit['first_weights_sha256']==audit['restored_retry_weights_sha256'])
+            assert audit['total_optimizer_updates_executed']==20 and audit['accepted_candidate_updates']==10
+            assert audit['retry_archive_sha256']==summary['archive_sha256'] and audit['restored_tensors']==summary['restored_tensors']
+            values=audit['tensor_comparison']
+            assert audit['comparison_worker_sha256']==sha256((HERE/'compare_tensors.py').read_bytes()).hexdigest()
+            assert values['tensors']==summary['restored_tensors'] and values['elements']==summary['trainable_parameters']
+            assert 0<=values['numerically_unequal_parameters']<=values['elements'] and 0<=values['numerically_unequal_tensors']<=values['tensors']
+            assert (values['numerically_unequal_parameters']==0)==(values['max_absolute_difference']==values['rms_difference']==0)
+            assert audit['training_record_count']==40 and audit['optimization_seconds'][1]==summary['training_seconds']
     for path in HERE.glob('results/*/paired-scores.csv'):
         scores=table(path)
         by={(r['suite'],r['slot'],r['model']):r for r in scores}
