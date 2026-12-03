@@ -1,5 +1,6 @@
 """Recompute enrollment and each paired result from the public anonymous records."""
 import csv
+from collections import Counter
 from hashlib import sha256
 import json
 import math
@@ -129,6 +130,24 @@ def validate():
             assert audit['code_changes']==code_changes(direct,retry)
             assert audit['outcomes_sha256']==sha256(folder.read_bytes()).hexdigest()
             assert audit['additional_model_calls']==0 and audit['eligible_pairs']==len(retry)//2
+        targets=folder.parent/'original-prompt-targets.json'
+        if targets.exists():
+            audit=read(targets)
+            training_rows={r['module']:r for r in direct if not r['reserved']}
+            fixed={r['module'] for r in retry if RULES['passed'](r)}
+            assert audit['attempts']==len(training_rows)==len(audit['rows'])
+            assert {r['module'] for r in audit['rows']}==set(training_rows)
+            for item in audit['rows']:
+                r=training_rows[item['module']]
+                expected='original_passing_student' if RULES['passed'](r) else 'verified_student_repair' if r['module'] in fixed else 'tested_source_reference'
+                assert item['source']==expected
+                if 'exclusion' not in item:
+                    assert item['prefix_sha256']==r['input_tokens_sha256'] and item['input_tokens']==r['input_tokens']
+                    assert 0<item['target_tokens']<=512 and all(re.fullmatch('[0-9a-f]{64}',item[k]) for k in ('ids_sha256','labels_sha256','target_ids_sha256'))
+            assert audit['admitted_by_source']==dict(Counter(r['source'] for r in audit['rows'] if 'exclusion' not in r))
+            assert audit['exclusions']==sum('exclusion' in r for r in audit['rows'])
+            assert audit['worker_sha256']==sha256((ROOT/'original_prompt_encoding.py').read_bytes()).hexdigest()
+            assert audit['optimizer_updates']==audit['additional_model_calls']==audit['reserved_in_export']==audit['official_final_accesses']==0
         assert all(len(v)==64 for v in summary['private_answer_archives_sha256'].values())
 
 
