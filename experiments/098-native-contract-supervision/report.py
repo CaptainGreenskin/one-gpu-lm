@@ -4,6 +4,7 @@ import csv
 from hashlib import sha256
 import json
 from pathlib import Path
+import runpy
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
@@ -50,6 +51,9 @@ def verify():
     assert Counter(r['target_source'] for r in selected)=={'tested_source_reference':5,'verified_student_repair':1,'original_passing_student':10}
     assert set(r['module'] for r in candidates.values() if r['disposition']=='unscheduled_retention_external_reference')=={'m18','m22'}
     assert design['held_source_probe']['tasks']==21 and design['held_source_probe']['changes_release_threshold'] is False
+    sibling_scores=HERE/'sibling-comparison.json'
+    if sibling_scores.exists():
+        assert read(sibling_scores)==runpy.run_path(str(HERE/'compare_siblings.py'))['compare']()
     for key,h in design['reused_code_sha256'].items():
         assert sha256((ROOT/key).read_bytes()).hexdigest()==h
     registration=HERE/'training-registration.json'

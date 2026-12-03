@@ -19,3 +19,5 @@
 [另留九题的字数上限与行为错误](results/2026-12-03-function-development/fresh-gap.md)
 
 [21 道原始题的独立重答](results/2026-12-03-source-fit/)
+
+[四种同起点训练配方的九题对照](sibling-comparison.md)
