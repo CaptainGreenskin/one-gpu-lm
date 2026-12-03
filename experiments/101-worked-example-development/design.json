@@ -1,0 +1,61 @@
+{
+  "cohorts": {
+    "paired": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "adapter_files_sha256": {
+        "065": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "065": "9500e0cf9df7ddfb74ccfe600d74130df02d58ecf8d09657110fe647fb49e0bb"
+      },
+      "inputs_sha256": "9603d921f3ccba3f6e307a0f019403ebcd4501c2f85a1cc92e758970a2641bc2",
+      "fixtures_sha256": "8651178a9fa5f93a2103f3b0d41076559e5714278cb8503c34c2737fd990bc2e",
+      "requests": {
+        "base": 48,
+        "065": 48
+      },
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "format_study.py": "a918d9f64df2d18d210571e0f29cf1f951734951d0a2854c8d43363a00a24f83",
+        "contract_wording.py": "340c752852ca9f5f1822828b85fe417737a8622526c9440ad6469a01eb098dc1",
+        "fit_study.py": "8e0287bd3abaca8af9b2387eb4d1411798f4d47eb9ccb74900960ba20d35f943",
+        "paired_study.py": "a93735d8bdcc4cad6202bd0b7713fe5aab06ce4ff9b2e350cc0c2e7105177325",
+        "example_recipe.py": "dd34115c06104a8677628e7e498be60e2f27d7aff307349c05f3f521bdb795ce"
+      },
+      "code_only_suffix": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests.",
+      "official_final_accesses": 0
+    }
+  },
+  "function_thresholds": {
+    "existing": 17,
+    "fresh": 7
+  },
+  "development_groups": {
+    "existing": 27,
+    "fresh": 9,
+    "transfer": 12
+  },
+  "new_model_calls": 96,
+  "example_recipe_sha256": "dd34115c06104a8677628e7e498be60e2f27d7aff307349c05f3f521bdb795ce",
+  "independent_token_encoding_sha256": "25994869ac74fd35e29d1a2b481d2138ff14aeb9c17b34a835a717da8a9daafb",
+  "source_only_control_commit": "7dad0e593f6d9a32f685fa17048d92e21b0617ec",
+  "original_scores_sha256": "25e7f56ce8c8b701b5f5ee068ad28135d03686eaee51536835e024b3e3f86b55",
+  "new_optimizer_updates": 0,
+  "official_final_accesses": 0,
+  "weights_public": false,
+  "budgets": {
+    "calls_per_task_and_model": 1,
+    "max_input_tokens": 8192,
+    "max_output_tokens": 512,
+    "decode": "greedy",
+    "native_replays_per_answer": 2
+  },
+  "protocol": "Same language-specific worked example on both endpoints for all 48 function tasks. Repository tool requests stay on the original identical bounded pipeline.",
+  "decision": "Report the matched wins and regressions and all historical source-only controls. Thresholds of 17/27 and 7/9 enable the 360 paired-arm repository rollouts. Require full development and an independently sealed final before a formal weight release."
+}
