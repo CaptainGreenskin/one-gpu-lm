@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+097 将十道训练错题的参考程序换成对原错误代码的已核验局部修正。原有函数题通过 18/27，另留函数题通过 6/9，未通过函数开发门槛。十道训练错题的独立重答从 095 的 1 道变为 1 道。 [开发对照](../experiments/097-localized-repair-targets/results/2026-12-03-function-development/) · [独立重答与曲线](../experiments/097-localized-repair-targets/results/2026-12-03-training-fit/)
+
 096 在 21 个经过双测试集准入的真实模块上采集到 5 组配对。通用复查修对 0 个，带一条真实失败信息修对 1 个。去重得到 1 个可复核修复示范。参数更新次数为零。[测量与曲线](../experiments/096-native-repair-transfer/results/2026-12-03-native-repairs/)
 
 095 用父模型实际写对的答卷自蒸馏。在相同预算下，原有题通过 13/27，另留题通过 6/9，迁移题通过 7/12，未通过函数开发门槛。七道保持题中，094 通过 5 道，095 通过 6 道。 [开发对照与曲线](../experiments/095-parent-answer-retention/results/2026-12-03-function-development/) · [保持与修复复测](../experiments/095-parent-answer-retention/results/2026-12-03-retention-and-reserved/)

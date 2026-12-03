@@ -19,3 +19,5 @@
 [逐题开发对照和曲线](results/2026-12-03-function-development/)。
 
 [另留九题的得失、输出上限和运行错误](results/2026-12-03-function-development/fresh-gap.md)
+
+[错题独立重答、保持题与预留题](results/2026-12-03-training-fit/)

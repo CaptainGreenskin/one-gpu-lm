@@ -1,0 +1,53 @@
+{
+  "passed": {
+    "repair": {
+      "091": 0,
+      "095": 1,
+      "097": 1
+    },
+    "retention": {
+      "091": 7,
+      "095": 6,
+      "097": 5
+    },
+    "reserved": {
+      "091": 3,
+      "095": 2,
+      "097": 3
+    }
+  },
+  "new_model_calls": 20,
+  "new_native_replays": 40,
+  "private_answer_archives_sha256": {
+    "091": "e5dfcf2051c7d88973d78bd9c11f3074801eb49694134650efda785a98f4b34e",
+    "095": "f0e85db1b8d4ce4b7aaabff650ff134571779c1e9e71dcc599f6a7b410a04205",
+    "097": "62c16bf7a0a666144826d6e7899371a5ea99064aedf48d0d578ea306b4a5bff3"
+  },
+  "hardware": {
+    "samples": 122,
+    "last_collector_samples": 122,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-03T00:51:27.769407+00:00",
+    "sampled_until_utc": "2026-12-03T01:01:37.846771+00:00",
+    "sample_span_seconds": 610.077364,
+    "median_gap_seconds": 5.04204,
+    "max_gap_seconds": 5.050013,
+    "sample_means": {
+      "temperature_c": 39.778688524590166,
+      "power_w": 179.9233606557377,
+      "utilization_percent": 30.975409836065573,
+      "memory_used_mib": 52689.53278688525
+    },
+    "peaks": {
+      "temperature_c": 44.0,
+      "power_w": 193.87,
+      "utilization_percent": 34.0,
+      "memory_used_mib": 53601.0
+    }
+  },
+  "started_utc": "2026-12-03T00:50:44.710075+00:00",
+  "finished_utc": "2026-12-03T01:01:42.565256+00:00",
+  "official_final_accesses": 0,
+  "weights_public": false
+}
