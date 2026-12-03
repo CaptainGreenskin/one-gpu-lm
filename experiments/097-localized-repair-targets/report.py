@@ -102,6 +102,28 @@ def validate():
             assert summary['candidate_vs'][group]=={m:{'gains':len(won['097']-won[m]),'regressions':len(won[m]-won['097'])} for m in MODELS[:-1]}
         assert summary['function_gate_passed']==all(summary['passed'][g]['097']>=v for g,v in rules['development']['function_gate'].items())
         assert summary['new_model_calls']==48 and summary['new_native_replays']==96 and summary['official_final_accesses']==0
+        gap=path.parent/'fresh-gap.json'
+        if gap.exists():
+            audit=read(gap)
+            records=table(path.parent/'fresh-gap.csv')
+            assert len(records)==audit['tasks']==9 and len({r['slot'] for r in records})==9
+            for row in records:
+                for model in ('095','097'):
+                    source=by['fresh',row['slot'],model]
+                    assert source['language']==row['language'] and source['passed']==row[model+'_passed']
+                    assert source['output_tokens']==row[model+'_output_tokens']
+                    if row[model+'_capped']=='True':
+                        assert int(source['output_tokens'])==rules['development']['max_output_tokens']
+                assert row['097_native_reason']==by['fresh',row['slot'],'097']['reason']
+                assert row['097_passed_cases']==by['fresh',row['slot'],'097']['passed_cases']
+            misses=[r for r in records if r['097_passed']=='False']
+            assert audit['candidate_passed']==9-len(misses)==summary['passed']['fresh']['097']
+            assert audit['capped_python_failures_with_parse_errors']==sum(r['097_capped']=='True' and r['language']=='python'
+                       and r['097_python_parse'] not in ('parsed','not_python') for r in misses)
+            assert audit['uncapped_failures']==sum(r['097_capped']=='False' for r in misses)
+            assert audit['gains_vs_095']==summary['candidate_vs']['fresh']['095']['gains']
+            assert audit['regressions_vs_095']==summary['candidate_vs']['fresh']['095']['regressions']
+            assert audit['new_model_calls']==audit['official_final_accesses']==0
     for path in HERE.glob('results/*/paired-retention.csv'):
         records=table(path)
         actual=read(path.parent/'summary.json')

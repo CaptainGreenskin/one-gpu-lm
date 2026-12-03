@@ -1,0 +1,10 @@
+slot,language,base_passed,095_passed,097_passed,095_output_tokens,097_output_tokens,095_capped,097_capped,095_python_parse,097_python_parse,097_cases,097_passed_cases,097_native_reason
+1,python,False,False,False,512,512,True,True,parsed,SyntaxError,5,0,runtime_error
+2,python,False,False,False,256,512,False,True,parsed,IndentationError,4,0,runtime_error
+3,python,True,True,True,115,149,False,False,parsed,parsed,4,4,ok
+4,javascript,True,True,True,303,295,False,False,not_python,not_python,5,5,ok
+5,javascript,False,True,True,165,188,False,False,not_python,not_python,4,4,ok
+6,javascript,True,True,True,173,173,False,False,not_python,not_python,4,4,ok
+7,cpp,True,True,False,157,223,False,False,not_python,not_python,6,2,runtime_error
+8,cpp,True,True,True,214,214,False,False,not_python,not_python,7,7,ok
+9,cpp,True,False,True,167,181,False,False,not_python,not_python,6,6,ok
