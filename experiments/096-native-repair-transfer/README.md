@@ -11,3 +11,5 @@
 [登记规则](design.json) · [配对提示与计数](protocol.py) · [原生评分](study.py) · [复算公开结果](report.py)
 
 [实测结果、配对曲线与匿名记录](results/2026-12-03-native-repairs/)
+
+对照重做的 5 道题中，有 5 道逐字交回了第一次失败的程序。看到真实报错后，有 2 道交回了不同的程序，其中 1 道通过两套测试。比较对象是从答卷提取出的源代码。[逐题哈希复算](results/2026-12-03-native-repairs/repair-changes.json)

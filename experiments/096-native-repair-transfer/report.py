@@ -34,6 +34,19 @@ def verify_curve(path, retry):
     assert actual == expected, 'The curve must reproduce each pair in the declared module order'
 
 
+def code_changes(baseline, retries):
+    originals = {r['module']: r['code_sha256'] for r in baseline}
+    counts = {arm: {'same_program': 0, 'changed_but_failed': 0, 'changed_and_passed': 0} for arm in ('review', 'feedback')}
+    for row in retries:
+        if row['code_sha256'] == originals[row['module']]:
+            counts[row['arm']]['same_program'] += 1
+        elif RULES['passed'](row):
+            counts[row['arm']]['changed_and_passed'] += 1
+        else:
+            counts[row['arm']]['changed_but_failed'] += 1
+    return counts
+
+
 def validate():
     rules=read(ROOT/'design.json')
     assert rules['max_input_tokens']==8192 and rules['max_output_tokens']==512 and rules['calls_per_attempt']==1
@@ -110,6 +123,12 @@ def validate():
                 arms=['feedback','review'] if RULES['feedback_first'](a['module']) else ['review','feedback']
                 assert a['module']==b['module'] and [a['arm'],b['arm']]==arms
         verify_curve(folder.parent/'paired-curve.csv',retry)
+        movement=folder.parent/'repair-changes.json'
+        if movement.exists():
+            audit=read(movement)
+            assert audit['code_changes']==code_changes(direct,retry)
+            assert audit['outcomes_sha256']==sha256(folder.read_bytes()).hexdigest()
+            assert audit['additional_model_calls']==0 and audit['eligible_pairs']==len(retry)//2
         assert all(len(v)==64 for v in summary['private_answer_archives_sha256'].values())
 
 
