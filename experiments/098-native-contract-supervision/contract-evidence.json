@@ -1,0 +1,395 @@
+{
+  "checks": [
+    {
+      "module": "m02",
+      "harness_sha256": "6848536cf0434edb099decaf26e5c5d7b942d0875765686d6fefc9545568ab73",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "15cdf2c78f02ec218eb63e167d10afcbf7021999f9b230f7ab30a9c3bfe50615",
+        "first": [
+          false,
+          true,
+          true
+        ],
+        "again": [
+          false,
+          true,
+          true
+        ]
+      },
+      "target": {
+        "source_sha256": "cfe33adfcedd520a26d38141ae9384c1f7da4a7ca5f2c0ae2da4fd1ab98b355d",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m04",
+      "harness_sha256": "6e954e31030dfc97359f08e701de7a01571d9587d176697ffe79ddf95dc1cfa3",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "5e22a86963a2aaa5dab6364c3cd61fd9e3223d4bb38954e00bb85cafac4ceda3",
+        "first": [
+          false,
+          false,
+          true
+        ],
+        "again": [
+          false,
+          false,
+          true
+        ]
+      },
+      "target": {
+        "source_sha256": "34eed350d15a3f0624718f04544839a308a0a892acccd950566d7c4081b030e1",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m06",
+      "harness_sha256": "1b4f7b3c349138b970ed9c055e4b5554e4a701403e4f238ad21d3b96d57d66c1",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "bd277152fc905bc82bad064021ec90da0b3ff71e1e0093a1ce2b8c3005b3e74e",
+        "first": [
+          false,
+          false,
+          false
+        ],
+        "again": [
+          false,
+          false,
+          false
+        ]
+      },
+      "target": {
+        "source_sha256": "6e954680e12a3bb141c1bc1109f25b0ced1ba17c9d2b5bdc9de8f7e7cef4ad7b",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m07",
+      "harness_sha256": "16b7ed36bdb57e2ad980acbea8974b2bbeeb0bfa532251cba7b72bb161127d40",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "f4db236855291c09bf13a14bcfc45516c6590fa3a67d3ab693829eb3a1f21520",
+        "first": [
+          false,
+          false,
+          false
+        ],
+        "again": [
+          false,
+          false,
+          false
+        ]
+      },
+      "target": {
+        "source_sha256": "7f1368405ef20a0bdb14ba74cd701d8ca58a0b21e9771f0bc70bf528231f555d",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m08",
+      "harness_sha256": "4c2fca09d0aa6e6e9c2e59fc0967d09640ca5a1691a3fc15003dcbc910a574ca",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "50a812c604e0fb5e579f9dac0e33cd4a1f30fbd5c135abafa5b4b01e50b1edf1",
+        "first": [
+          false,
+          false,
+          true
+        ],
+        "again": [
+          false,
+          false,
+          true
+        ]
+      },
+      "target": {
+        "source_sha256": "0584942d2eaa8426ee1e26fb8f689a82c431bee8e4379fe4d62fad13427e521c",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m14",
+      "harness_sha256": "61ab7dc01a8958774bc0741ae9a4e65689a0522f73a0636b3bcb417df5c485f4",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "b038de6b67664162f1a06549c6f898e59431c8dd37b66ce52515374ff53c11ea",
+        "first": [
+          false,
+          true,
+          true
+        ],
+        "again": [
+          false,
+          true,
+          true
+        ]
+      },
+      "target": {
+        "source_sha256": "a1c98b43a88868c87a6ef6d542e1dc6d5c9ab2153a6427b00906343fbdac3f6f",
+        "first": [
+          true,
+          true,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "module": "m17",
+      "harness_sha256": "d955c1556b039358cfa77701efb402ca91a43446227e4b4621718078a0128562",
+      "semantic_cases": 3,
+      "original": {
+        "source_sha256": "3f20bd24bbe417fd5c2f7e7d880ef59d18840906f6d802d2d78be738cfa41ade",
+        "first": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "again": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "target": {
+        "source_sha256": "5614c35e85a401c9c8d49359b6043233393bd6706d4a0f2313b9a1914e8c633f",
+        "first": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "again": [
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    }
+  ],
+  "dispositions": [
+    {
+      "module": "m02",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m03",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m04",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m05",
+      "role": "retention",
+      "language": "javascript",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m06",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m07",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m08",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m09",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m10",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m11",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m13",
+      "role": "retention",
+      "language": "cpp",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m14",
+      "role": "repair",
+      "language": "cpp",
+      "target_source": "verified_student_repair",
+      "disposition": "used",
+      "related_to_previous_contract": true
+    },
+    {
+      "module": "m15",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m16",
+      "role": "retention",
+      "language": "javascript",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m17",
+      "role": "repair",
+      "language": "python",
+      "target_source": "tested_source_reference",
+      "disposition": "punctuation_conflict",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m18",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "unscheduled_retention_external_reference",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m19",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m22",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "unscheduled_retention_external_reference",
+      "related_to_previous_contract": false
+    },
+    {
+      "module": "m23",
+      "role": "retention",
+      "language": "python",
+      "target_source": "original_passing_student",
+      "disposition": "used",
+      "related_to_previous_contract": false
+    }
+  ],
+  "checks_selected_after_096": true,
+  "two_096_reserved_excluded": true,
+  "096_decisions_unchanged": true,
+  "source_commit": "f90e0b86b64a72d52a86e731ee5581d8718a75c0",
+  "private_witness_packet_sha256": "2c5011d8a7d711b304105a0af30a736ae383baf58de30cfb76b6afa5ca5027f9",
+  "private_witness_receipt_sha256": "aeb4f52dbac61396c0dfb3dd050819cd7eb5b36e84f6caa369212afed850d7db",
+  "worker_sha256": "6ac15a28e2b588673e7dcfe7187b3b51dc3c6ce21da0ddeccc5bed9ab5ed780e",
+  "native_program_executions": 28,
+  "selected_function_sources": 16,
+  "observed_semantic_repairs": 6,
+  "model_calls": 0,
+  "official_final_accesses": 0
+}
