@@ -1,0 +1,77 @@
+{
+  "experiment": "100-cross-language-repair-retention",
+  "cohorts": {
+    "source": {
+      "model_id": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+      "inputs_sha256": "e5898078cfb98e97b309546153774d277b3f27b1e47cc36551dfa73ff9382580",
+      "fixtures_sha256": "dc81f7bbe62db2cbdff0f225b66e62f1d5b85f68c71d1aaf202da71a96b207a8",
+      "worker_sha256": {
+        "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+        "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+        "aligned_study.py": "248a182953cf96984ba2b26c15eb265209f5241dd68f713fdf21bfaba1dd98d9",
+        "study_report.py": "89e757813df62a1006fa59830f22c06f78e5a30bc93a64cc8425ee539c4a80e3",
+        "fit_study.py": "f1aa0c7e2779735bdeceb84de57b4ae72a9a8c8a3880b6bee5eb0d6085d78516"
+      },
+      "collection_model": "098",
+      "population": 20,
+      "requests": {
+        "098": 20
+      },
+      "official_final_accesses": 0,
+      "adapter_files_sha256": {
+        "098": {
+          "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+          "adapter_model.safetensors": "78faed26a75eceae6f278a326ada8a9ecc481777a49a6953a1d8f74169acf901"
+        }
+      },
+      "comparison_protocol_sha256": {
+        "098": "f127b9e1a6f8021f563d0acdb34928c67b71d1cd0a3d39772ca869a227b40291"
+      }
+    }
+  },
+  "budget": {
+    "calls": 1,
+    "input_tokens": 8192,
+    "output_tokens": 512,
+    "native_replays": 2
+  },
+  "worker_paths": {
+    "recorded_073.py": "experiments/073-native-module-rollouts/generate.py",
+    "protocol.py": "experiments/073-native-module-rollouts/protocol.py",
+    "aligned_study.py": "experiments/084-serving-aligned-functions/study.py",
+    "study_report.py": "experiments/084-serving-aligned-functions/report.py",
+    "fit_study.py": "experiments/093-diverse-function-collection/collection.py"
+  },
+  "optimizer_excluded_slots_093": [
+    1,
+    11,
+    17
+  ],
+  "parent": "098",
+  "parent_development_commit": "111296ea6ee63bf0284dfc706563d94afa9e8444",
+  "python_edited_witness_commit": "d72fc0fe66aa9f5c75c9a9430f458cab31ed35c1",
+  "enrolled_sequence_corrections": [
+    2,
+    7,
+    8
+  ],
+  "repair_rule": "Use every verified 099 correction. Fill seven additional exposures with actual wrong nonreserved JavaScript and C++ answers from this 098 collection. Alternate languages when possible. Use a same-prompt native-passing peer in order 091, 097, 095, 094, then the independently verified authored reference. Within a language, order by SHA-256 of 100/language/slot and cycle only after eligible sources have been used. Verify both original suites twice. Omit duplicate or unverified code pairs. If neither language supplies a verified correction, halt before training.",
+  "retention_rule": "Select ten distinct passing 098 answers from enrolled, nonreserved 093, 096 and 099 training sources. Aim for 2 Python, 4 JavaScript and 4 C++ answers, then fill any shortfall from the least represented available language; break ties by SHA-256 of the source identifier. Prefer an answer the parent recovered from an observed prior mistake. Exclude 096 m17/m18/m22 and all reserved sources. Keep the ten original repository action examples and their order from 098.",
+  "optimizer_rule": "Start from 098. Reuse its optimizer, ten updates and forty example presentations: ten whole repairs plus ten edit-focused views of the same repairs, ten retention answers, and ten repository actions. Define the exact payload and hash all material before optimization.",
+  "function_gate": {
+    "existing": [
+      17,
+      27
+    ],
+    "fresh": [
+      7,
+      9
+    ],
+    "transfer_reported": 12
+  },
+  "controls": "Restore the identical base, 097 and 098 numeric measurements. A function pass opens the paired repository development evaluation. Only the full preregistered development and release criteria can authorize a new independent final.",
+  "official_final_accesses": 0,
+  "weights_public": false
+}

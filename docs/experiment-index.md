@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 100 · 多语言纠错与保持 | [原题重答、样本规则与开发门槛](../experiments/100-cross-language-repair-retention/) |
 | 099 · 输出上限与连续操作 | [两份新训练来源的预算校准](../experiments/099-sequence-contract-calibration/) |
 | 098 · 原生契约与真实错答 | [逐题行为核验、同预算训练和开发对照](../experiments/098-native-contract-supervision/) |
 | 097 · 用验证过的局部修正做正例 | [十道错题、单变量训练与开发对照](../experiments/097-localized-repair-targets/) |
