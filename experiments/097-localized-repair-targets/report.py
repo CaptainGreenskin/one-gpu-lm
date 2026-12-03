@@ -1,5 +1,6 @@
 """Check the source edits, changed token budget, restored checkpoint and paired measurements."""
 import csv
+from hashlib import sha256
 import json
 from pathlib import Path
 
@@ -42,9 +43,23 @@ def validate():
         labels=dict(prior['tokens_by_label_mode'],whole=counts['localized_tokens'],edit=counts['localized_interval'])
         assert labels==actual['tokens_by_label_mode'] and sum(labels.values())==actual['supervised_tokens']
         assert actual['input_tokens']==prior['input_tokens']+2*(counts['localized_tokens']-counts['reference_tokens'])
+    recovery=HERE/'audit-recovery.json'
+    if recovery.exists():
+        decision=read(recovery)
+        assert decision['original_trainer_sha256']==sha256((HERE/'train.py').read_bytes()).hexdigest()
+        assert decision['retry_trainer_sha256']==sha256((HERE/'retry.py').read_bytes()).hexdigest()
+        assert decision['first_completed_updates']==10 and decision['first_observed_records']==40
+        assert decision['first_development_calls']==decision['first_final_accesses']==0
+        assert decision['first_reported_protocol_sha256']!=decision['first_registered_protocol_sha256']==read(registration)['protocol_sha256']
+    second=HERE/'retry-training-registration.json'
+    if second.exists():
+        before,after=read(registration),read(second)
+        assert after['protocol_sha256']!=before['protocol_sha256']
+        assert all(before[k]==after[k] for k in before if k!='protocol_sha256')
     for path in HERE.glob('results/*/training-evidence.json'):
         training=read(path)
         summary=read(path.parent/'summary.json')
+        assert training['protocol_sha256']==read(second)['protocol_sha256']
         assert len(training['updates'])==rules['updates'] and len(training['records'])==40
         assert summary['independent_restore'] and summary['saved_reload_greedy_ids_equal'] and summary['restored_tensors']==992
         assert summary['trainable_parameters']==58363904 and not summary['official_final_accesses']
