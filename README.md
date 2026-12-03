@@ -4,7 +4,7 @@
 
 *Train and evaluate coding models on one workstation GPU. Rebuild the paired results from public measurements.*
 
-[CPU 快速复算](#cpu-快速复算) · [27B 发布进度](docs/modelscope-release.md) · [实验索引](docs/experiment-index.md) · [如何贡献](#如何贡献)
+[ModelScope 技术预览](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview) · [CPU 快速复算](#cpu-快速复算) · [27B 发布进度](docs/modelscope-release.md) · [实验索引](docs/experiment-index.md) · [如何贡献](#如何贡献)
 
 ## 公开结果
 

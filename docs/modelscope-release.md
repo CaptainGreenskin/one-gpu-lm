@@ -1,5 +1,7 @@
 # 27B 编码模型发布目标
 
+**2026-12-03 已发布技术预览。** 从 ModelScope 下载后，在 CPU 上运行 `python3 reproduce.py` 即可复核 065 的仓库修复增益和 098 的逐题函数得失。已在未登录状态重新下载版本 `d7c3014939127942f8862c5f30132effec545740` 并完成复算。预览提供模型卡、实测曲线及匿名成绩，合格的适配器参数随后发布。[ModelScope 技术预览](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview)
+
 098 从实际错答中确认六个行为错误，独立重做后通过 2/6。原有函数开发题通过 18/27，另留题通过 6/9，迁移题通过 8/12。 [开发对照](../experiments/098-native-contract-supervision/results/2026-12-03-function-development/) · [来源题复测](../experiments/098-native-contract-supervision/results/2026-12-03-source-fit/)
 
 097 将十道训练错题的参考程序换成对原错误代码的已核验局部修正。原有函数题通过 18/27，另留函数题通过 6/9，未通过函数开发门槛。十道训练错题的独立重答从 095 的 1 道变为 1 道。 [开发对照](../experiments/097-localized-repair-targets/results/2026-12-03-function-development/) · [独立重答与曲线](../experiments/097-localized-repair-targets/results/2026-12-03-training-fit/)
@@ -64,7 +66,7 @@
 
 此前的 058 在 24 道新留出题上净增 3 道，出现 1 道退步。9 道函数回归中两组各通过 7 道，058 的权重保持私有。[058 最终结果](../experiments/058-read-history-replay/results/2026-11-28-final/)
 
-首个发布物是通过验收的 27B 编码 LoRA，发布到 ModelScope 国际站的 CaptainGreenskin 账号。认证、发布与公开下载均使用该账号所在站点。代码、评测协议、匿名曲线和复现入口保存在 `one-gpu-lm`。模型卡固定底座及 adapter 的版本、许可、依赖和加载命令。合并权重另经导出与加载验证。[ModelScope 发布账号](https://www.modelscope.ai/profile/CaptainGreenskin) · [官方站点说明](https://www.modelscope.cn/skills/modelscope/ms-hub)
+首个计划发布的权重是通过验收的 27B 编码 LoRA，发布到 ModelScope 国际站的 CaptainGreenskin 账号。认证、发布与公开下载均使用该账号所在站点。代码、评测协议、匿名曲线和复现入口保存在 `one-gpu-lm`。模型卡固定底座及 adapter 的版本、许可、依赖和加载命令。合并权重另经导出与加载验证。[ModelScope 发布账号](https://www.modelscope.ai/profile/CaptainGreenskin) · [官方站点说明](https://www.modelscope.cn/skills/modelscope/ms-hub)
 
 | 阶段 | 验收证据 |
 |---|---|
