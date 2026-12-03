@@ -1,0 +1,64 @@
+{
+  "artifact": "The unmerged 065 LoRA for bounded single-file repository repair.",
+  "scope": "A new, prospectively assessed repository-repair specialist distribution. The historical 065 general release failed its legacy-function guard.",
+  "base_model": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "adapter_weights_sha256": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d",
+  "specialist_development_requirements": {
+    "original_six_family_gate_must_pass": true,
+    "prospective_eight_task_protocol_must_pass": true,
+    "paired_pilot_registration_commit": "2c127345ee9d38aeb2a4e811140cd8e806f4cfe3",
+    "use_101_function_results_in_specialist_promotion": false
+  },
+  "final_source_order_registration_commit": "e4bd592796ace8460dfa11edeb6d0e82b6631053",
+  "source_metadata_only_sha256": "599169a7901d01b0bddbc0360971c67a22b3bd503f3f7753473963750bf1133a",
+  "reserve_counts": {
+    "javascript": 10,
+    "python": 5
+  },
+  "prospective_final": {
+    "fresh_distinct_single_file_tasks": 24,
+    "families_per_language": 2,
+    "tasks_per_family": 6,
+    "languages": [
+      "python",
+      "javascript"
+    ],
+    "independent_arms": [
+      "base",
+      "065"
+    ],
+    "repetitions_per_task_and_arm": 1,
+    "source_selection": "After the specialist development gate passes, use the already pinned family ranking per language. Exclude every previously used family and alias including all 102 candidates. Select the first two families per language with six eligible distinct fixes. Within each, use descending commit date and then commit ID, for ordinary one-parent functional fixes to exactly one implementation file with changed native upstream tests. Require parent failure twice and fixed plus fresh grader passes. No model scores during admission. Permanently bind the full roster before inference.",
+    "no_replacement_after_scoring": true,
+    "budget_per_task_and_model": {
+      "max_model_calls": 12,
+      "max_generated_tokens_per_call": 512,
+      "max_total_generated_tokens": 6144,
+      "max_input_tokens": 8192,
+      "max_task_seconds": 900,
+      "max_tool_seconds": 60,
+      "max_tool_output_chars": 2400
+    },
+    "minimum_net_fresh_gain": 3,
+    "maximum_regressed_fresh_tasks": 0,
+    "native_format_failure_rate_not_higher": true,
+    "all_pairs_audited_and_complete": true
+  },
+  "reporting": "Report all four paired outcomes, family and language counts, budgets, time, data lineage and limitations. The old 48-task historical and 9-function results remain visible as prior measurements. The new specialist claim is restricted to the registered repository task.",
+  "distribution_requires": [
+    "passing specialist development and new independent specialist final",
+    "verified base and training data rights with upstream notices",
+    "complete secret and restricted-content scan",
+    "matching private backup, tensor manifest and adapter SHA-256",
+    "actual greedy save-and-reload equivalence",
+    "public model card with intended use, single-seed limits, and original general-gate outcome",
+    "anonymous download and verification of the exact published adapter and load instructions"
+  ],
+  "registration_state": {
+    "102_scored_model_rollouts": 0,
+    "new_final_prompt_reads": 0,
+    "new_final_test_executions": 0,
+    "weight_uploads": 0
+  }
+}
