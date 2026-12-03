@@ -1,0 +1,207 @@
+{
+  "training_programs": 6,
+  "semantic_checks": 18,
+  "091_passed_checks": 6,
+  "098_passed_checks": 11,
+  "098_passed_all_targeted_checks": 2,
+  "098_passed_both_full_suites": 2,
+  "untrained_punctuation_conflict": {
+    "module": "m17",
+    "trained": false,
+    "language": "python",
+    "semantic_cases": 3,
+    "091_correct": 3,
+    "098_correct": 3,
+    "091_all": true,
+    "098_all": true,
+    "strict_098_all": false,
+    "098_per_check": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "091_per_check": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "external_case_hash": "d955c1556b039358cfa77701efb402ca91a43446227e4b4621718078a0128562",
+    "candidate_code_sha256": "3f20bd24bbe417fd5c2f7e7d880ef59d18840906f6d802d2d78be738cfa41ade"
+  },
+  "rows": [
+    {
+      "module": "m02",
+      "trained": true,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 2,
+      "098_correct": 2,
+      "091_all": false,
+      "098_all": false,
+      "strict_098_all": false,
+      "098_per_check": [
+        false,
+        true,
+        true
+      ],
+      "091_per_check": [
+        false,
+        true,
+        true
+      ],
+      "external_case_hash": "6848536cf0434edb099decaf26e5c5d7b942d0875765686d6fefc9545568ab73",
+      "candidate_code_sha256": "cef47dfa059b32f2a598e9b27139d1bd6e1041ca578828504090c2208a0cd98f"
+    },
+    {
+      "module": "m04",
+      "trained": true,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 1,
+      "098_correct": 2,
+      "091_all": false,
+      "098_all": false,
+      "strict_098_all": false,
+      "098_per_check": [
+        true,
+        false,
+        true
+      ],
+      "091_per_check": [
+        false,
+        false,
+        true
+      ],
+      "external_case_hash": "6e954e31030dfc97359f08e701de7a01571d9587d176697ffe79ddf95dc1cfa3",
+      "candidate_code_sha256": "91b7b8f94a768e6dfde766e4ed0981e3b9873e00a20e186d2abda5111959cf00"
+    },
+    {
+      "module": "m06",
+      "trained": true,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 0,
+      "098_correct": 0,
+      "091_all": false,
+      "098_all": false,
+      "strict_098_all": false,
+      "098_per_check": [
+        false,
+        false,
+        false
+      ],
+      "091_per_check": [
+        false,
+        false,
+        false
+      ],
+      "external_case_hash": "1b4f7b3c349138b970ed9c055e4b5554e4a701403e4f238ad21d3b96d57d66c1",
+      "candidate_code_sha256": "bd277152fc905bc82bad064021ec90da0b3ff71e1e0093a1ce2b8c3005b3e74e"
+    },
+    {
+      "module": "m07",
+      "trained": true,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 0,
+      "098_correct": 3,
+      "091_all": false,
+      "098_all": true,
+      "strict_098_all": true,
+      "098_per_check": [
+        true,
+        true,
+        true
+      ],
+      "091_per_check": [
+        false,
+        false,
+        false
+      ],
+      "external_case_hash": "16b7ed36bdb57e2ad980acbea8974b2bbeeb0bfa532251cba7b72bb161127d40",
+      "candidate_code_sha256": "e87006d30c120c120bc9016f049ec03a06097a4028bb470c00dc489769b6a1ad"
+    },
+    {
+      "module": "m08",
+      "trained": true,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 1,
+      "098_correct": 1,
+      "091_all": false,
+      "098_all": false,
+      "strict_098_all": false,
+      "098_per_check": [
+        false,
+        false,
+        true
+      ],
+      "091_per_check": [
+        false,
+        false,
+        true
+      ],
+      "external_case_hash": "4c2fca09d0aa6e6e9c2e59fc0967d09640ca5a1691a3fc15003dcbc910a574ca",
+      "candidate_code_sha256": "680f899143ba792e6a8c625d8f8c8bb7ffdc498fa5bac2506fb270a47e1e4ebc"
+    },
+    {
+      "module": "m14",
+      "trained": true,
+      "language": "cpp",
+      "semantic_cases": 3,
+      "091_correct": 2,
+      "098_correct": 3,
+      "091_all": false,
+      "098_all": true,
+      "strict_098_all": true,
+      "098_per_check": [
+        true,
+        true,
+        true
+      ],
+      "091_per_check": [
+        false,
+        true,
+        true
+      ],
+      "external_case_hash": "61ab7dc01a8958774bc0741ae9a4e65689a0522f73a0636b3bcb417df5c485f4",
+      "candidate_code_sha256": "0e5d6f76fad92f9bd47318375836828c48721014bc0d469ee0fe3ec0d0f28ac6"
+    },
+    {
+      "module": "m17",
+      "trained": false,
+      "language": "python",
+      "semantic_cases": 3,
+      "091_correct": 3,
+      "098_correct": 3,
+      "091_all": true,
+      "098_all": true,
+      "strict_098_all": false,
+      "098_per_check": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "091_per_check": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "external_case_hash": "d955c1556b039358cfa77701efb402ca91a43446227e4b4621718078a0128562",
+      "candidate_code_sha256": "3f20bd24bbe417fd5c2f7e7d880ef59d18840906f6d802d2d78be738cfa41ade"
+    }
+  ],
+  "registered_witness_sha256": "6ac15a28e2b588673e7dcfe7187b3b51dc3c6ce21da0ddeccc5bed9ab5ed780e",
+  "outputs_sha256": "4f5a39b8d2b20c7e040514536d0749d9b6617088060862a2a3ba6a1be51370e7",
+  "new_native_program_executions": 28,
+  "new_model_generations": 0,
+  "official_final_accesses": 0
+}

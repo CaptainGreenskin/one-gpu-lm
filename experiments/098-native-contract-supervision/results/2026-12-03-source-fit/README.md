@@ -13,3 +13,5 @@
 ![两套权重在五组来源题上的表现](source-fit.png)
 
 [匿名逐题记录](source-fit.csv) · [硬件与计数](summary.json) · [训练来源与私有备份核验](source-inventory.json)
+
+[训练前固定的 18 个行为检查在新答卷上的结果](observed-contracts.md)
