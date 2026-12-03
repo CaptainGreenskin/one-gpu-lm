@@ -58,6 +58,42 @@ def verify():
         assert bound["registered_updates"] == 10 and bound["training_records"] == 40
         assert bound["optimizer_updates_at_registration"] == bound["official_final_accesses"] == 0
         assert all(bound["tokens_by_label_mode"][m] > 0 for m in ("whole", "edit", "retain", "action"))
+    for measured in HERE.glob("results/*/training-evidence.json"):
+        frozen = read(token_file)
+        physical = read(measured)
+        assert physical["protocol_sha256"] == frozen["protocol_sha256"] and not physical["final_test_opened"]
+        with (measured.parent / "records.csv").open(newline="") as stream:
+            records = list(csv.DictReader(stream))
+        assert [row["label_mode"] for row in records] == ["whole", "edit", "retain", "action"] * 10
+        assert sum(int(row["tokens"]) for row in records) == frozen["input_tokens"]
+        assert sum(int(row["supervised_tokens"]) for row in records) == frozen["supervised_tokens"]
+    for measured in HERE.glob("results/*/paired-scores.csv"):
+        with measured.open(newline="") as stream:
+            measurements = list(csv.DictReader(stream))
+        arms = ("base", "097", "098", "100")
+        by_task = {}
+        for row in measurements:
+            key = (row["suite"], int(row["slot"]))
+            answers = by_task.setdefault(key, {})
+            assert row["model"] not in answers
+            answers[row["model"]] = row
+        assert len(by_task) == 48 and all(set(v) == set(arms) for v in by_task.values())
+        summary = read(measured.parent / "summary.json")
+        for group, suites, n in (("existing", ("initial", "composed", "independent"), 27),
+                                 ("fresh", ("fresh",), 9), ("transfer", ("transfer",), 12)):
+            tasks = {t for t in by_task if t[0] in suites}
+            assert len(tasks) == n
+            solved = {}
+            for arm in arms:
+                solved[arm] = {t for t in tasks if by_task[t][arm]["passed"] == "True"
+                               and by_task[t][arm]["native_replay_agrees"] == "True"}
+            assert summary["passed"][group] == {arm: len(passed) for arm, passed in solved.items()}
+            for arm in arms[:-1]:
+                assert summary["candidate_vs"][group][arm] == {"gains": len(solved["100"]-solved[arm]),
+                                                               "regressions": len(solved[arm]-solved["100"])}
+        assert summary["function_gate_passed"] == (summary["passed"]["existing"]["100"] >= 17
+                                                   and summary["passed"]["fresh"]["100"] >= 7)
+        assert (summary["new_model_calls"], summary["new_native_replays"], summary["official_final_accesses"]) == (48, 96, 0)
 
 
 if __name__ == "__main__":
