@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from one_gpu_lm.common.receipts import sha256
+from one_gpu_lm.models.release_notices import payload_paths
 
 
 EXP = Path(__file__).resolve().parents[1]/'experiments/039-release-development'
@@ -82,6 +83,25 @@ class ModelScopePublishTests(unittest.TestCase):
                     hub._create_repo_exist_ok(self.repo,'model')
             hub._create_repo_exist_ok(self.repo,'model')
             self.assertEqual(lookup.call_count,3)
+
+    def test_file_attributions_travel_with_the_reviewed_source_revision(self):
+        revision = 'a'*40
+        sources = {'owner/lib': {'revisions': [{'revision': revision}]}}
+        original = f'supplemental-file-attributions/owner--lib/{revision}/lib/sort.cpp.txt'
+        target = f'training-source-notices/owner--lib/{revision}/file-attributions/lib/sort.cpp.txt'
+        body = b'Original authors and copyright notice\n'
+        mapped = payload_paths({original: body}, sources)
+        self.assertEqual(mapped, {target: body})
+        dest = self.payload/target
+        dest.parent.mkdir(parents=True)
+        dest.write_bytes(body)
+        self.files[target] = {'bytes':len(body), 'sha256':sha256(dest)}
+        self.evidence_path.write_text(json.dumps(self.evidence))
+        self.assertEqual(release.approved_package(self.root)[0], self.manifest)
+        with self.assertRaisesRegex(ValueError, 'reviewed source'):
+            payload_paths({original:body}, {})
+        with self.assertRaisesRegex(ValueError, 'same release path'):
+            payload_paths({target:body, original:body}, sources)
 
     def test_private_commit_and_public_readback_resume_after_remote_writes(self):
         state_path = self.root/'modelscope-release.json'
