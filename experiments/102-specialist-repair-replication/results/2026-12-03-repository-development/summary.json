@@ -1,0 +1,70 @@
+{
+  "outcomes": {
+    "base_passed": 2,
+    "candidate_passed": 4,
+    "candidate_only": 2,
+    "base_only": 0,
+    "both_failed": 4,
+    "both_passed": 2,
+    "families_with_gain": 2,
+    "pilot_supported": true
+  },
+  "arms": {
+    "base": {
+      "calls": 79,
+      "input_tokens": 253113,
+      "output_tokens": 6991,
+      "no_edit": 4,
+      "correct_without_submission": 1,
+      "timeout_recovered": 0,
+      "actor_seconds": 636.7866578370449
+    },
+    "065": {
+      "calls": 72,
+      "input_tokens": 227508,
+      "output_tokens": 6419,
+      "no_edit": 2,
+      "correct_without_submission": 0,
+      "timeout_recovered": 0,
+      "actor_seconds": 1049.1983929300332
+    }
+  },
+  "eight_distinct_tasks": true,
+  "complete_pairs": 8,
+  "physical_rollouts": 16,
+  "verified_model_requests": 151,
+  "official_final_accesses": 0,
+  "optimizer_updates": 0,
+  "weights_public": false,
+  "registration_commit": "f8ad24b3d0bb5f697c98596c0b36481ae744c967",
+  "roster_commit": "2c127345ee9d38aeb2a4e811140cd8e806f4cfe3",
+  "private_evaluation_receipt_sha256": "fcde67383ef957d4aecd83e84853d6573cf38903b964f13949b1dfc6838ccc55",
+  "started_utc": "2026-12-03T06:08:10.188081+00:00",
+  "gpu_finished_utc": "2026-12-03T06:39:33.240827+00:00",
+  "audited_utc": "2026-12-03T06:39:34.322792+00:00",
+  "gpu_worker_seconds": 1883.052746,
+  "wall_seconds_including_audit": 1884.134711,
+  "hardware": {
+    "samples": 365,
+    "last_collector_samples": 365,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-03T06:08:52.894609+00:00",
+    "sampled_until_utc": "2026-12-03T06:39:28.511000+00:00",
+    "sample_span_seconds": 1835.616391,
+    "median_gap_seconds": 5.0429285,
+    "max_gap_seconds": 5.068203,
+    "sample_means": {
+      "temperature_c": 48.3013698630137,
+      "power_w": 224.30912328767124,
+      "utilization_percent": 37.295890410958904,
+      "memory_used_mib": 55808.531506849315
+    },
+    "peaks": {
+      "temperature_c": 60.0,
+      "power_w": 551.83,
+      "utilization_percent": 100.0,
+      "memory_used_mib": 61691.0
+    }
+  }
+}
