@@ -1,0 +1,38 @@
+{
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "fixtures_sha256": "4ca6eedcacdf375e12fac6148027056605bfc7ff7517981b4a253fc86096e622",
+  "inputs_sha256": "8878cc03428e10d2aaea3a0a586db536a4d32490567f2eacf349ad6d0fba3e64",
+  "conditions": {
+    "original": "",
+    "code_only": "\n\nReturn only the complete source code. Omit explanations, Markdown fences, examples, and tests."
+  },
+  "evaluation_profile_sha256": "3f8c4cc5577958be255f60249936edc8958db2817ce80cc5af062475d48af4be",
+  "requests": {
+    "100": 48
+  },
+  "adapter_files_sha256": {
+    "100": {
+      "adapter_config.json": "36191837a2c4fa259a77b971a3b862324b946627765d11ccf14d5fa91a1d8f8b",
+      "adapter_model.safetensors": "3fe87773ac895918eb7edca08f799fc97d87534d3fc1344866908ce0450249ff"
+    }
+  },
+  "comparison_protocol_sha256": {
+    "100": "6742fe8615ab5f66285b4a6c3665ad93d2a914cfe78e8ccc601c72a59da321aa"
+  },
+  "worker_sha256": {
+    "recorded_073.py": "e6c56e45d69ca8df1944943c5025fbe42905d78f07482e64cb97356c09bb7b08",
+    "protocol.py": "65b9f13afcd4456a3253b79f68854eedd7b2b2c26d3f45ba2f97b577a812b6a5",
+    "format_study.py": "a918d9f64df2d18d210571e0f29cf1f951734951d0a2854c8d43363a00a24f83",
+    "previous_retention_dev.py": "db3bd05802084624d7fc599b191d36c860e1ef04bda9b214e404c23ef8191563",
+    "current_dev.py": "2a4d4151547463563b4a9a7f64dbc67a42ec01aa1f5bc78045949a3b8bbfa230"
+  },
+  "training_commit": "66d0600dbad9033ccdd59a0f71328c1d875e9016",
+  "matched_control_rows_sha256": "e778004a6da70e141d9448fc4379f2aa565b1c9dc7c887b0208567c369733263",
+  "restored_controls": 144,
+  "calls_per_function": 1,
+  "max_input_tokens": 8192,
+  "max_output_tokens": 512,
+  "condition": "code_only",
+  "official_final_accesses": 0
+}
