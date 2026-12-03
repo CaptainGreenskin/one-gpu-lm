@@ -15,3 +15,5 @@ printf '%s\n' 'Implement a Python function that returns the length of a list.' |
 `report.py` 使用 Python 3.10+、Node.js 和 C++17 编译器运行三个示例及其反例，并从匿名逐题表重新计算配对结果。模型输入、生成文本和测试夹具保存在私有实验环境中。源码和公开数据可用于核对提示格式、运行预算和通过率。
 
 [已验证的仓库修复成绩与模型卡](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview) · [原始无示例对照](../078-function-format-transfer/)
+
+[48 道开发题的逐题配对、图表和实际卡时](results/2026-12-03-function-development/)。

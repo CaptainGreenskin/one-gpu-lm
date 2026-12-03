@@ -1,0 +1,114 @@
+{
+  "panels": {
+    "existing": {
+      "tasks": 27,
+      "source_only": {
+        "base": 16,
+        "065": 17
+      },
+      "worked_example": {
+        "base": 15,
+        "065": 18
+      },
+      "gains": 4,
+      "regressions": 1,
+      "prompt_changes": {
+        "base": {
+          "gains": 3,
+          "regressions": 4
+        },
+        "065": {
+          "gains": 3,
+          "regressions": 2
+        }
+      }
+    },
+    "fresh": {
+      "tasks": 9,
+      "source_only": {
+        "base": 6,
+        "065": 5
+      },
+      "worked_example": {
+        "base": 6,
+        "065": 5
+      },
+      "gains": 0,
+      "regressions": 1,
+      "prompt_changes": {
+        "base": {
+          "gains": 0,
+          "regressions": 0
+        },
+        "065": {
+          "gains": 1,
+          "regressions": 1
+        }
+      }
+    },
+    "transfer": {
+      "tasks": 12,
+      "source_only": {
+        "base": 7,
+        "065": 8
+      },
+      "worked_example": {
+        "base": 6,
+        "065": 8
+      },
+      "gains": 3,
+      "regressions": 1,
+      "prompt_changes": {
+        "base": {
+          "gains": 1,
+          "regressions": 2
+        },
+        "065": {
+          "gains": 2,
+          "regressions": 2
+        }
+      }
+    }
+  },
+  "function_gate_passed": false,
+  "new_model_calls": 96,
+  "new_native_replays": 192,
+  "official_final_accesses": 0,
+  "new_optimizer_updates": 0,
+  "weights_public": false,
+  "disagreeing_native_replays": 0,
+  "token_limit_hits": {
+    "base": 15,
+    "065": 11
+  },
+  "prefix_groups_verified": 48,
+  "original_scores_sha256": "25e7f56ce8c8b701b5f5ee068ad28135d03686eaee51536835e024b3e3f86b55",
+  "registration_commit": "bf04c8295b37993a8b328382e6a80c127cde3b70",
+  "started_utc": "2026-12-03T05:05:12.847038+00:00",
+  "finished_utc": "2026-12-03T06:07:31.779474+00:00",
+  "gpu_worker_seconds": 3738.932436,
+  "hardware": {
+    "samples": 733,
+    "last_collector_samples": 733,
+    "last_collector_errors": 0,
+    "nominal_interval_seconds": 5,
+    "sampled_from_utc": "2026-12-03T05:05:56.126164+00:00",
+    "sampled_until_utc": "2026-12-03T06:07:27.178812+00:00",
+    "sample_span_seconds": 3691.052648,
+    "median_gap_seconds": 5.0425465,
+    "max_gap_seconds": 5.048704,
+    "sample_means": {
+      "temperature_c": 47.7980900409277,
+      "power_w": 217.52521145975444,
+      "utilization_percent": 37.95907230559345,
+      "memory_used_mib": 53234.44065484311
+    },
+    "peaks": {
+      "temperature_c": 60.0,
+      "power_w": 294.36,
+      "utilization_percent": 65.0,
+      "memory_used_mib": 53709.0
+    }
+  },
+  "archive_sha256": "c749cd313ad4866351cff85e9015c8fcf9a361c5c814b6f916b9adb78dd4bbeb"
+}
