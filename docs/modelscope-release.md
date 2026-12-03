@@ -1,6 +1,8 @@
 # 27B 编码模型发布目标
 
-**2026-12-03 已发布技术预览。** 从 ModelScope 下载后，在 CPU 上运行 `python3 reproduce.py` 即可复核 065 的仓库修复增益和 098 的逐题函数得失。已在未登录状态重新下载版本 `5502cdf7cad35dddb3ed8c51fe522ba680776826` 并使用模型卡中的国际站下载命令完成复算。预览提供模型卡、实测曲线及匿名成绩，合格的适配器参数随后发布。[ModelScope 技术预览](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview)
+**2026-12-03 已发布技术预览。** 从 ModelScope 下载后，在 CPU 上运行 `python3 reproduce.py` 即可复核 065 的仓库修复增益和 098 的逐题函数得失。已在未登录状态重新下载版本 `f4e54532a2b3ef83c0b6ef3ddab9986acbeda0cf` 并使用模型卡中的国际站下载命令完成复算。预览提供模型卡、实测曲线及匿名成绩，合格的适配器参数随后发布。[ModelScope 技术预览](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview)
+
+100 从 098 继续训练 10 步。在相同的 48 个请求上，原有函数题通过 15/27，另留题通过 5/9，迁移题通过 7/12。底座分别通过 16、6、7 道，100 未通过函数开发门槛。 [配对曲线和逐题得失](../experiments/100-cross-language-repair-retention/results/2026-12-03-function-development/)
 
 098 从实际错答中确认六个行为错误，独立重做后通过 2/6。原有函数开发题通过 18/27，另留题通过 6/9，迁移题通过 8/12。 [开发对照](../experiments/098-native-contract-supervision/results/2026-12-03-function-development/) · [来源题复测](../experiments/098-native-contract-supervision/results/2026-12-03-source-fit/)
 

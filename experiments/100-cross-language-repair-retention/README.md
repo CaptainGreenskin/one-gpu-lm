@@ -13,3 +13,5 @@
 从工作站外的备份恢复适配器后，逐个校验了 145 份许可及署名文件。17 个仓库涉及训练记录，另有两个库用于独立计算测试的期望输出。[权重恢复与来源说明核验](notice-readiness.json)
 
 [逐题开发对照和曲线](results/2026-12-03-function-development/)。
+
+本轮的负结果已收录至编码模型技术预览。页面同时给出 065 在仓库修复上与底座的独立对照，两种评测分别计算。[ModelScope 技术预览](https://www.modelscope.ai/models/CaptainGreenskin/one-gpu-lm-27b-coding-preview)
