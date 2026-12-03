@@ -1,5 +1,6 @@
 """Check the fixed sampling population, budgets, optimizer exclusions and gates."""
 from hashlib import sha256
+import csv
 import json
 from pathlib import Path
 
@@ -31,6 +32,32 @@ def verify():
     assert registration["function_gate"] == {"existing": [17, 27], "fresh": [7, 9], "transfer_reported": 12}
     assert plan["official_final_accesses"] == registration["official_final_accesses"] == 0
     assert registration["weights_public"] is False
+    if (HERE / "design.json").exists():
+        design = read(HERE / "design.json")
+        assert design["parent_checkpoint"] == "098-native-contract-supervision"
+        assert design["parent_adapter_sha256"] == candidate["adapter_files_sha256"]["098"]
+        assert (design["updates"], design["total_records"], design["repository_actions"]) == (10, 40, 10)
+        assert sum(design["distinct_training_programs"]["retain"].values()) == 10
+        assert design["distinct_training_programs"]["repair"]["python"] == 3
+        assert design["development"]["function_gate"] == {"existing": 17, "fresh": 7}
+        assert design["official_final_accesses"] == 0 and not design["weights_public"]
+        scores = HERE / "parent-collection.csv"
+        assert sha256(scores.read_bytes()).hexdigest() == design["parent_collection_results_sha256"]
+        with scores.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        assert [int(r["slot"]) for r in rows] == list(range(1, 21))
+        for row in rows:
+            if int(row["slot"]) in excluded:
+                assert row["optimizer_role"] == "excluded"
+            if row["optimizer_role"] in ("repair", "retain"):
+                assert row["replay_agrees"] == "True" and row["hit_limit"] == "False"
+                assert (row["parent_passed"] == "True") == (row["optimizer_role"] == "retain")
+    token_file = HERE / "training-registration.json"
+    if token_file.exists():
+        bound = read(token_file)
+        assert bound["registered_updates"] == 10 and bound["training_records"] == 40
+        assert bound["optimizer_updates_at_registration"] == bound["official_final_accesses"] == 0
+        assert all(bound["tokens_by_label_mode"][m] > 0 for m in ("whole", "edit", "retain", "action"))
 
 
 if __name__ == "__main__":

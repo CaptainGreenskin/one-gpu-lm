@@ -5,3 +5,5 @@
 先让 098 在 093 收集的二十个原始题面上各答一次。每份程序都分别在两次独立的原生运行中接受原有用例和追加用例。训练只取事先划为可训练的来源。三道预留题只计诊断，保留它们原来的用途。
 
 [采集、入选规则和验收门槛](collection.json) · [从原错误程序得到的三个 Python 修正](../099-sequence-contract-calibration/results/2026-12-03-paired-calibration/edited-witnesses.md) · [098 开发结果](../098-native-contract-supervision/results/2026-12-03-function-development/)
+
+[二十份原始答卷的成绩与入选情况](parent-collection.csv) · [锁定的训练配方](design.json)
