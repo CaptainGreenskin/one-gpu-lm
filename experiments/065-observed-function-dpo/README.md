@@ -33,3 +33,5 @@ python3 experiments/065-observed-function-dpo/report.py
 ```bash
 python3 experiments/065-observed-function-dpo/report.py --figures ./figures-065
 ```
+
+[单文件修复按不同题目复算：三次中至少两次成功，原版 7/44，065 为 15/44](single-file-evidence.md)。
