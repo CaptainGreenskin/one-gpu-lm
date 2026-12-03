@@ -1,0 +1,29 @@
+{
+  "scope": "Development replication of bounded single-file repository repair. Both endpoints must edit production source, pass the clean upstream tests and explicitly submit.",
+  "claim": "Compare the unmodified base and the restored 065 LoRA only on the enrolled repository tasks.",
+  "base": "Qwen/Qwen3.8-27B",
+  "base_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "adapter_weights_sha256": "7670a8b4cede2173dc4e636b788ef9f68808fed3b59092ff0592b0e7ae7ab90d",
+  "stage": "new development cases only",
+  "candidate_families": {
+    "python": ["tartley/colorama", "grantjenks/python-sortedcontainers", "PyCQA/mccabe", "pydanny/cached-property", "docopt/docopt"],
+    "javascript": ["lukeed/clsx", "hughsk/flat", "lukeed/ms", "developit/mitt", "sindresorhus/escape-string-regexp"]
+  },
+  "selection": "Resolve each repository to its canonical numeric GitHub ID, freeze its head commit, and exclude earlier training, development and registered final-reserve families. Walk ordinary one-parent commits in descending commit date, then by commit ID. Only consider changes to exactly one existing implementation file and changed upstream tests. Exclude security, infrastructure, performance-only and build changes. Inspect at most 40 eligible commits per family. Enroll the first two families per language with at least two reproducible distinct fixes. Within each admitted family use its first two admitted fixes.",
+  "controls": "Before model inference, the original parent implementation must fail an upstream assertion twice and the fixed implementation must pass twice. Bind the protected clean grader, source snapshots, runtime and test identities. Reject duplicate fix and test content. Freeze the complete roster before either endpoint runs.",
+  "tasks": 8,
+  "arms": ["base", "065"],
+  "repetitions": 1,
+  "max_model_calls": 12,
+  "max_generated_tokens_per_call": 512,
+  "max_total_generated_tokens": 6144,
+  "max_input_tokens": 8192,
+  "max_task_seconds": 600,
+  "max_tool_seconds": 60,
+  "max_tool_output_chars": 2400,
+  "tools_and_prompt": "Use the original 065 repository repair tool-use policy, prompt and decoding configuration for both checkpoints.",
+  "primary_endpoint": "Number of complete task pairs where only 065 succeeded minus the number where only the base succeeded. Show both counts, paired task outcomes, and the two absolute success rates.",
+  "interpretation": "Pilot support requires eight complete pairs, at least two additional repairs, no base-only repairs, and gains on at least two families. Report every result. A shortfall in reproducible tasks is an incomplete cohort, with no replacement after observing scores. This small development cohort cannot itself authorize distribution of weights.",
+  "training_updates": 0,
+  "formal_final_accesses": 0
+}

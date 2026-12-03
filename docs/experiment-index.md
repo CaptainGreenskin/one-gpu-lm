@@ -6,6 +6,7 @@
 
 | 实验 | 公开记录 |
 | --- | --- |
+| 102 · 新仓库单文件修复 | [历史修复取样、受保护测试和同预算配对](../experiments/102-specialist-repair-replication/) |
 | 101 · 可执行示例与 065 | [同一提示下的底座对照](../experiments/101-worked-example-development/) |
 | 100 · 多语言纠错与保持 | [原题重答、样本规则与开发门槛](../experiments/100-cross-language-repair-retention/) · [48 道开发题对照](../experiments/100-cross-language-repair-retention/results/2026-12-03-function-development/) |
 | 099 · 输出上限与连续操作 | [两份新训练来源的预算校准](../experiments/099-sequence-contract-calibration/) |
